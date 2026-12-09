@@ -1,0 +1,176 @@
+source_id,pdf_page,table_no,row_label,column_label,cell_a,cell_b,parsed_equal,kind
+narsnet2023,30,6,cefoxitin,blood,4538 55 53.7-56.6,4538 55 53.7-56.6,True,match
+narsnet2023,30,6,cefoxitin,osbf,650 45 41.1-48.8,650 45 41.1-48.8,True,match
+narsnet2023,30,6,cefoxitin,pa,10146 54 53.0-55.0,10146 54 53.0-55.0,True,match
+narsnet2023,30,6,ciprofloxacin,blood,4519 54 52.2-55.1,4519 54 52.2-55.1,True,match
+narsnet2023,30,6,ciprofloxacin,osbf,625 57 53.0-60.9,625 57 53.0-60.9,True,match
+narsnet2023,30,6,ciprofloxacin,pa,9473 69 67.6-69.5,9473 69 67.6-69.5,True,match
+narsnet2023,30,6,clindamycin,blood,5074 38 37.1-39.8,5074 38 37.1-39.8,True,match
+narsnet2023,30,6,clindamycin,osbf,692 30 26.6-33.5,692 30 26.6-33.5,True,match
+narsnet2023,30,6,clindamycin,pa,10853 28 27.6-29.3,10853 28 27.6-29.3,True,match
+narsnet2023,30,6,doxycycline,blood,4553 10 9.5-11.3,4553 10 9.5-11.3,True,match
+narsnet2023,30,6,doxycycline,osbf,612 12 9.8-15.2,612 12 9.8-15.2,True,match
+narsnet2023,30,6,doxycycline,pa,9097 8 7.9-9.1,9097 8 7.9-9.1,True,match
+narsnet2023,30,6,erythromycin,blood,4878 64 62.2-64.9,4878 64 62.2-64.9,True,match
+narsnet2023,30,6,erythromycin,osbf,682 54 50.4-58.0,682 54 50.4-58.0,True,match
+narsnet2023,30,6,erythromycin,pa,10258 54 53.0-54.9,10258 54 53.0-54.9,True,match
+narsnet2023,30,6,gentamicin,blood,4484 20 19.2-21.5,4484 20 19.2-21.5,True,match
+narsnet2023,30,6,gentamicin,osbf,654 22 19.4-25.9,654 22 19.4-25.9,True,match
+narsnet2023,30,6,gentamicin,pa,9574 21 20.3-22.0,9574 21 20.3-22.0,True,match
+narsnet2023,30,6,linezolid*,blood,4896 0 0.1-0.4,4896 0 0.1-0.4,True,match
+narsnet2023,30,6,linezolid*,osbf,702 0 0.0-0.7,702 0 0.0-0.7,True,match
+narsnet2023,30,6,linezolid*,pa,10673 0.02 0-0.1,10673 0.02 0-0.1,True,match
+narsnet2023,30,6,teicoplanin,blood,943 4 3.1-5.8,943 4 3.1-5.8,True,match
+narsnet2023,30,6,teicoplanin,osbf,147 3 1.3-8.2,147 3 1.3-8.2,True,match
+narsnet2023,30,6,teicoplanin,pa,1565 6 4.8-7.3,1565 6 4.8-7.3,True,match
+narsnet2023,30,6,tmp/smx,blood,4206 28 26.5-29.2,4206 28 26.5-29.2,True,match
+narsnet2023,30,6,tmp/smx,osbf,589 27 23.2-30.5,589 27 23.2-30.5,True,match
+narsnet2023,30,6,tmp/smx,pa,8839 19 18.5-20.2,8839 19 18.5-20.2,True,match
+narsnet2023,38,8,amikacin,blood,2489 33 31.0-34.8,2489 33 31.0-34.8,True,match
+narsnet2023,38,8,amikacin,osbf,1622 26 24.0-28.3,1622 26 24.0-28.3,True,match
+narsnet2023,38,8,amikacin,pa,8041 28 24.1-28.0,8041 28 24.1-28.0,True,match
+narsnet2023,38,8,amikacin,urine,25503 22 21.9-23.0,25503 22 21.9-23.0,True,match
+narsnet2023,38,8,amox/clav,blood,1678 70 67.4-71.8,1678 70 67.4-71.8,True,match
+narsnet2023,38,8,amox/clav,osbf,1088 73 70.0-75.4,1088 73 70.0-75.4,True,match
+narsnet2023,38,8,amox/clav,pa,6048 69 66.6-71.2,6048 69 66.6-71.2,True,match
+narsnet2023,38,8,amox/clav,urine,19583 56 55.0-56.4,19583 56 55.0-56.4,True,match
+narsnet2023,38,8,ampicillin,blood,1901 87 85.9-88.9,1901 87 85.9-88.9,True,match
+narsnet2023,38,8,ampicillin,osbf,1484 88 86.4-89.7,1484 88 86.4-89.7,True,match
+narsnet2023,38,8,ampicillin,pa,7372 88 87.9-90.7,7372 88 87.9-90.7,True,match
+narsnet2023,38,8,ampicillin,urine,24992 86 85.7-86.5,24992 86 85.7-86.5,True,match
+narsnet2023,38,8,cefepime,blood,2430 67 65.5-69.2,2430 67 65.5-69.2,True,match
+narsnet2023,38,8,cefepime,osbf,1646 64 61.8-66.5,1646 64 61.8-66.5,True,match
+narsnet2023,38,8,cefepime,pa,8239 64 59.7-64.6,8239 64 59.7-64.6,True,match
+narsnet2023,38,8,cefepime,urine,27750 56 55.3-56.5,27750 56 55.3-56.5,True,match
+narsnet2023,38,8,cefotaxime,blood,1986 82 80.3-83.7,1986 82 80.3-83.7,True,match
+narsnet2023,38,8,cefotaxime,osbf,1495 82 79.8-83.8,1495 82 79.8-83.8,True,match
+narsnet2023,38,8,cefotaxime,pa,7728 81 79.8-84.3,7728 81 79.8-84.3,True,match
+narsnet2023,38,8,cefotaxime,urine,27068 75 74.9-76.0,27068 75 74.9-76.0,True,match
+narsnet2023,38,8,ceftriaxone,blood,1114 80 77.4-82.2,1114 80 77.4-82.2,True,match
+narsnet2023,38,8,ceftriaxone,osbf,705 81 77.9-83.8,705 81 77.9-83.8,True,match
+narsnet2023,38,8,ceftriaxone,pa,3945 76 73.8-77.2,3945 76 73.8-77.2,True,match
+narsnet2023,38,8,ceftriaxone,urine,11107 70 68.7-70.4,11107 70 68.7-70.4,True,match
+narsnet2023,38,8,ciprofloxacin,blood,2427 72 70.0-73.6,2427 72 70.0-73.6,True,match
+narsnet2023,38,8,ciprofloxacin,osbf,1620 80 77.5-81.5,1620 80 77.5-81.5,True,match
+narsnet2023,38,8,ciprofloxacin,pa,7797 78 75.7-79.3,7797 78 75.7-79.3,True,match
+narsnet2023,38,8,ciprofloxacin,urine,28791 76 75.4-76.4,28791 76 75.4-76.4,True,match
+narsnet2023,38,8,colistin,blood,1858 0.16 0-0.5,1858 0.16 0-0.5,True,match
+narsnet2023,38,8,colistin,osbf,1255 0.48 0.2-1.1,1255 0.48 0.2-1.1,True,match
+narsnet2023,38,8,colistin,pa,5333 0.0 0.0-0.1,5333 0.0 0.0-0.1,True,match
+narsnet2023,38,8,colistin,urine,12069 0.10 0.1-0.2,12069 0.10 0.1-0.2,True,match
+narsnet2023,38,8,doxycycline,blood,,,True,match
+narsnet2023,38,8,doxycycline,osbf,524 48 43.7-52.5,524 48 43.7-52.5,True,match
+narsnet2023,38,8,doxycycline,pa,2080 41 37.5-42.8,2080 41 37.5-42.8,True,match
+narsnet2023,38,8,doxycycline,urine,x,x,True,match
+narsnet2023,38,8,ertapenem,blood,1007 47 43.8-50.0,1007 47 43.8-50.0,True,match
+narsnet2023,38,8,ertapenem,osbf,617 44 40.5-48.4,617 44 40.5-48.4,True,match
+narsnet2023,38,8,ertapenem,pa,2594 38 34.5-43,2594 38 34.5-43,True,match
+narsnet2023,38,8,ertapenem,urine,11009 27 26.1-27.8,11009 27 26.1-27.8,True,match
+narsnet2023,38,8,fosfomycin,blood,x,x,True,match
+narsnet2023,38,8,fosfomycin,osbf,x,x,True,match
+narsnet2023,38,8,fosfomycin,pa,x,x,True,match
+narsnet2023,38,8,fosfomycin,urine,12771 4 3.7-4.4,12771 4 3.7-4.4,True,match
+narsnet2023,38,8,gentamicin,blood,2266 40 38.3-42.3,2266 40 38.3-42.3,True,match
+narsnet2023,38,8,gentamicin,osbf,1400 35 32.3-37.4,1400 35 32.3-37.4,True,match
+narsnet2023,38,8,gentamicin,pa,7088 36 31.1-38.7,7088 36 31.1-38.7,True,match
+narsnet2023,38,8,gentamicin,urine,20430 30 28.9-30.2,20430 30 28.9-30.2,True,match
+narsnet2023,38,8,imipenem,blood,2314 39 37.1-41.1,2314 39 37.1-41.1,True,match
+narsnet2023,38,8,imipenem,osbf,1576 33 30.3-35.0,1576 33 30.3-35.0,True,match
+narsnet2023,38,8,imipenem,pa,7443 28 26.2-31.6,7443 28 26.2-31.6,True,match
+narsnet2023,38,8,imipenem,urine,27319 21 20.6-21.6,27319 21 20.6-21.6,True,match
+narsnet2023,38,8,meropenem,blood,1907 36 34.3-38.7,1907 36 34.3-38.7,True,match
+narsnet2023,38,8,meropenem,osbf,1187 29 26.2-31.4,1187 29 26.2-31.4,True,match
+narsnet2023,38,8,meropenem,pa,6345 25 22.7-28.4,6345 25 22.7-28.4,True,match
+narsnet2023,38,8,meropenem,urine,19903 17 16.4-17.5,19903 17 16.4-17.5,True,match
+narsnet2023,38,8,nitrofurantoin,blood,X,X,True,match
+narsnet2023,38,8,nitrofurantoin,osbf,x,x,True,match
+narsnet2023,38,8,nitrofurantoin,pa,x,x,True,match
+narsnet2023,38,8,nitrofurantoin,urine,30769 16 15.9-16.7,30769 16 15.9-16.7,True,match
+narsnet2023,38,8,pip/taz,blood,2317 48 46.0-50.1,2317 48 46.0-50.1,True,match
+narsnet2023,38,8,pip/taz,osbf,1428 45 42.6-47.9,1428 45 42.6-47.9,True,match
+narsnet2023,38,8,pip/taz,pa,7240 44 38.9-46.8,7240 44 38.9-46.8,True,match
+narsnet2023,38,8,pip/taz,urine,21645 30 29.4-30.6,21645 30 29.4-30.6,True,match
+narsnet2023,38,8,tmp/smx,blood,2176 57 54.6-58.8,2176 57 54.6-58.8,True,match
+narsnet2023,38,8,tmp/smx,osbf,1447 60 57.5-62.7,1447 60 57.5-62.7,True,match
+narsnet2023,38,8,tmp/smx,pa,7268 58 55.2-59.5,7268 58 55.2-59.5,True,match
+narsnet2023,38,8,tmp/smx,urine,27596 57 56.2-57.4,27596 57 56.2-57.4,True,match
+amrsn2023,60,2.7,amikacin,icu,291 / 447 (65.1%),291 / 447 (65.1%),True,match
+amrsn2023,60,2.7,amikacin,opd,277 / 367 (75.5%),277 / 367 (75.5%),True,match
+amrsn2023,60,2.7,amikacin,ward,768 / 1120 (68.6%),768 / 1120 (68.6%),True,match
+amrsn2023,60,2.7,ceftriaxone,icu,63 / 329 (19.1%),63 / 329 (19.1%),True,match
+amrsn2023,60,2.7,ceftriaxone,opd,70 / 235 (29.8%),70 / 235 (29.8%),True,match
+amrsn2023,60,2.7,ceftriaxone,ward,147 / 713 (20.6%),147 / 713 (20.6%),True,match
+amrsn2023,60,2.7,ciprofloxacin,icu,64 / 445 (14.4%),64 / 445 (14.4%),True,match
+amrsn2023,60,2.7,ciprofloxacin,opd,62 / 369 (16.8%),62 / 369 (16.8%),True,match
+amrsn2023,60,2.7,ciprofloxacin,ward,170 / 1111 (15.3%),170 / 1111 (15.3%),True,match
+amrsn2023,60,2.7,colistin,icu,239 / 240 (99.6%),239 / 240 (99.6%),True,match
+amrsn2023,60,2.7,colistin,opd,166 / 168 (98.8%),166 / 168 (98.8%),True,match
+amrsn2023,60,2.7,colistin,ward,482 / 482 (100.0%),482 / 482 (100.0%),True,match
+amrsn2023,60,2.7,ertapenem,icu,245 / 398 (61.6%),245 / 398 (61.6%),True,match
+amrsn2023,60,2.7,ertapenem,opd,232 / 302 (76.8%),232 / 302 (76.8%),True,match
+amrsn2023,60,2.7,ertapenem,ward,673 / 929 (72.4%),673 / 929 (72.4%),True,match
+amrsn2023,60,2.7,fosfomycin,icu,30 / 30 (100%),30 / 30 (100%),True,match
+amrsn2023,60,2.7,fosfomycin,opd,30 / 31 (96.8%),30 / 31 (96.8%),True,match
+amrsn2023,60,2.7,fosfomycin,ward,71 / 73 (97.3%),71 / 73 (97.3%),True,match
+amrsn2023,60,2.7,imipenem,icu,241 / 431 (55.9%),241 / 431 (55.9%),True,match
+amrsn2023,60,2.7,imipenem,opd,273 / 361 (75.6%),273 / 361 (75.6%),True,match
+amrsn2023,60,2.7,imipenem,ward,775 / 1088 (71.2%),775 / 1088 (71.2%),True,match
+amrsn2023,60,2.7,levofloxacin,icu,27 / 195 (13.8%),27 / 195 (13.8%),True,match
+amrsn2023,60,2.7,levofloxacin,opd,35 / 183 (19.1%),35 / 183 (19.1%),True,match
+amrsn2023,60,2.7,levofloxacin,ward,104 / 511 (20.4%),104 / 511 (20.4%),True,match
+amrsn2023,60,2.7,meropenem,icu,265 / 443 (59.8%),265 / 443 (59.8%),True,match
+amrsn2023,60,2.7,meropenem,opd,283 / 364 (77.7%),283 / 364 (77.7%),True,match
+amrsn2023,60,2.7,meropenem,ward,800 / 1104 (72.5%),800 / 1104 (72.5%),True,match
+amrsn2023,60,2.7,minocycline,icu,217 / 242 (89.7%),217 / 242 (89.7%),True,match
+amrsn2023,60,2.7,minocycline,opd,186 / 211 (88.2%),186 / 211 (88.2%),True,match
+amrsn2023,60,2.7,minocycline,ward,503 / 618 (81.4%),503 / 618 (81.4%),True,match
+amrsn2023,60,2.7,piperacillin-tazobactam,icu,215 / 443 (48.5%),215 / 443 (48.5%),True,match
+amrsn2023,60,2.7,piperacillin-tazobactam,opd,207 / 364 (56.9%),207 / 364 (56.9%),True,match
+amrsn2023,60,2.7,piperacillin-tazobactam,ward,537 / 1111 (48.3%),537 / 1111 (48.3%),True,match
+amrsn2023,60,2.7,trimethoprim-sulfamethoxazole,icu,52 / 101 (51.5%),52 / 101 (51.5%),True,match
+amrsn2023,60,2.7,trimethoprim-sulfamethoxazole,opd,29 / 68 (42.6%),29 / 68 (42.6%),True,match
+amrsn2023,60,2.7,trimethoprim-sulfamethoxazole,ward,102 / 201 (50.7%),102 / 201 (50.7%),True,match
+amrsn2023,172,7.5,cefoxitin,cons,412 / 2581 (16),412 / 2581 (16),True,match
+amrsn2023,172,7.5,cefoxitin,mrsa,0 / 557 (-),0 / 557 (-),True,match
+amrsn2023,172,7.5,cefoxitin,mssa,589 / 589 (100.0),589 / 589 (100.0),True,match
+amrsn2023,172,7.5,cefoxitin,s. aureus,599 / 1146 (52.3),599 / 1146 (52.3),True,match
+amrsn2023,172,7.5,ciprofloxacin,cons,1519 / 5672 (26.8),1519 / 5672 (26.8),True,match
+amrsn2023,172,7.5,ciprofloxacin,mrsa,136 / 778 (17.5),136 / 778 (17.5),True,match
+amrsn2023,172,7.5,ciprofloxacin,mssa,308 / 699 (44.06),308 / 699 (44.06),True,match
+amrsn2023,172,7.5,ciprofloxacin,s. aureus,444 / 1472 (30.2),444 / 1472 (30.2),True,match
+amrsn2023,172,7.5,clindamycin,cons,1758 / 5672 (31),1758 / 5672 (31),True,match
+amrsn2023,172,7.5,clindamycin,mrsa,456 / 783 (58.2),456 / 783 (58.2),True,match
+amrsn2023,172,7.5,clindamycin,mssa,584 / 699 (83.5),584 / 699 (83.5),True,match
+amrsn2023,172,7.5,clindamycin,s. aureus,1040 / 1467 (70.9),1040 / 1467 (70.9),True,match
+amrsn2023,172,7.5,erythromycin,cons,442 / 3696 (12),442 / 3696 (12),True,match
+amrsn2023,172,7.5,erythromycin,mrsa,152 / 690 (22.0),152 / 690 (22.0),True,match
+amrsn2023,172,7.5,erythromycin,mssa,358 / 673 (53.2),358 / 673 (53.2),True,match
+amrsn2023,172,7.5,erythromycin,s. aureus,510 / 1337 (38.1),510 / 1337 (38.1),True,match
+amrsn2023,172,7.5,linezolid,cons,5643 / 5672 (99.5),5643 / 5672 (99.5),True,match
+amrsn2023,172,7.5,linezolid,mrsa,769 / 773 (99.5),769 / 773 (99.5),True,match
+amrsn2023,172,7.5,linezolid,mssa,699 / 699 (100.0),699 / 699 (100.0),True,match
+amrsn2023,172,7.5,linezolid,s. aureus,1468 / 1472 (99.7),1468 / 1472 (99.7),True,match
+amrsn2023,172,7.5,oxacillin,cons,390 / 3250 (12),390 / 3250 (12),True,match
+amrsn2023,172,7.5,oxacillin,mrsa,0 / 405 (-),0 / 405 (-),True,match
+amrsn2023,172,7.5,oxacillin,mssa,277 / 277 (100.0),277 / 277 (100.0),True,match
+amrsn2023,172,7.5,oxacillin,s. aureus,289 / 682 (42.4),289 / 682 (42.4),True,match
+amrsn2023,172,7.5,teicoplanin,cons,2605 / 2605 (100),2605 / 2605 (100),True,match
+amrsn2023,172,7.5,teicoplanin,mrsa,454 / 454 (100),454 / 454 (100),True,match
+amrsn2023,172,7.5,teicoplanin,mssa,444 / 444 (100.0),444 / 444 (100.0),True,match
+amrsn2023,172,7.5,teicoplanin,s. aureus,898 / 898 (100),898 / 898 (100),True,match
+amrsn2023,172,7.5,tetracycline,cons,1208 / 2833 (42.6),1208 / 2833 (42.6),True,match
+amrsn2023,172,7.5,tetracycline,mrsa,438 / 565 (77.5),438 / 565 (77.5),True,match
+amrsn2023,172,7.5,tetracycline,mssa,502 / 542 (92.6),502 / 542 (92.6),True,match
+amrsn2023,172,7.5,tetracycline,s. aureus,940 / 1103 (85.2),940 / 1103 (85.2),True,match
+amrsn2023,172,7.5,tigecycline,cons,-,-,True,match
+amrsn2023,172,7.5,tigecycline,mrsa,248 / 248 (100),248 / 248 (100),True,match
+amrsn2023,172,7.5,tigecycline,mssa,230 / 230 (100),230 / 230 (100),True,match
+amrsn2023,172,7.5,tigecycline,s. aureus,478 / 478 (100),478 / 478 (100),True,match
+amrsn2023,172,7.5,trimethoprim-sulfamethoxazole,cons,3078 / 5672 (54.3),3078 / 5672 (54.3),True,match
+amrsn2023,172,7.5,trimethoprim-sulfamethoxazole,mrsa,455 / 778 (58.5),455 / 778 (58.5),True,match
+amrsn2023,172,7.5,trimethoprim-sulfamethoxazole,mssa,591 / 699 (84.5),591 / 699 (84.5),True,match
+amrsn2023,172,7.5,trimethoprim-sulfamethoxazole,s. aureus,1046 / 1472 (71.1),1046 / 1472 (71.1),True,match
+amrsn2023,172,7.5,vancomycin,cons,5672 / 5672 (100),5672 / 5672 (100),True,match
+amrsn2023,172,7.5,vancomycin,mrsa,773/ 773 (100),773/ 773 (100),True,match
+amrsn2023,172,7.5,vancomycin,mssa,699 / 699 (100),699 / 699 (100),True,match
+amrsn2023,172,7.5,vancomycin,s. aureus,1472 / 1472 (100),1472 / 1472 (100),True,match

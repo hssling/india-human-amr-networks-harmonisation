@@ -2,12 +2,12 @@
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** in preparation. The analysis plan is released here before any outcome is analysed; that
+**Status:** v0.1.0 = pre-registration (analysis plan frozen 9 Dec 2026, `docs/ANALYSIS_PLAN.md`). The analysis plan is released here before any outcome is analysed; that
 release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases.
 
 ## Data
 
-NCDC NARS-Net and ICMR AMRSN annual reports, India's national action plans on AMR, and WHO Global Health Observatory SDG 3.d.2 values (published documents and open data). Unit-level survey files are not redistributed; obtain them from the original provider.
+NCDC NARS-Net and ICMR AMRSN annual reports, India's national action plans on AMR, and WHO Global Health Observatory SDG 3.d.2 values (published documents and open data). The reports are not redistributed: `data/source_register.csv` identifies each one (address, access date, SHA-256), and `python -I src/01_register_sources.py` re-fetches them.
 Only code and aggregate outputs are kept here.
 
 ## Layout
