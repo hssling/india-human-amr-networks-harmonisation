@@ -49,3 +49,11 @@ def test_unmapped_names_are_marked_not_dropped():
     assert len(out) == 1
     assert out.iloc[0]["antibiotic"] == ""
     assert "unmapped antibiotic" in out.iloc[0]["key_flag"]
+
+
+def test_amrsn_sample_wise_columns_give_the_specimen():
+    inv = {"network": "amrsn", "report_year": 2019, "organism_raw": "A. baumannii", "specimen_raw": "",
+           "layout": "specimen"}
+    out = add_keys(rows(("Amikacin", "Blood"), ("Amikacin", "Urine"), ("Amikacin", "LRT")), inv)
+    assert list(out["matched_specimen"]) == ["blood", "urine", "lrt"]
+    assert set(out["location"]) == {"all"}

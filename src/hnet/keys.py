@@ -19,6 +19,12 @@ NARSNET_SPECIMEN = {"blood": "blood", "pa": "pus", "osbf": "osbf", "urine": "uri
                     "blood+pa+osbf": NON_URINE, "pa+osbf": "pus+osbf"}
 
 
+AMRSN_SPECIMEN_COLUMNS = {"blood": "blood", "urine": "urine", "csf": "csf", "lrt": "lrt", "pus": "pus",
+                          "pus/exudate": "pus", "pus/exudates": "pus", "faeces": "faeces", "stool": "faeces",
+                          "superficialinfection": "superficial infection", "deepinfection": "deep infection",
+                          "sterilesites": "sterile sites", "sterilebodyfluids": "sterile body fluids"}
+
+
 def _amrsn_specimen(specimen_raw: str) -> str:
     s = str(specimen_raw).lower()
     if s.startswith("blood"):
@@ -69,6 +75,9 @@ def add_keys(df: pd.DataFrame, inv: dict) -> pd.DataFrame:
         location = LOCATIONS.get(col.lower(), "all")
         if inv["network"] == "narsnet":
             spec = NARSNET_SPECIMEN.get(col.lower().replace(" ", ""), "unstated")
+        elif col.lower().replace(" ", "") in AMRSN_SPECIMEN_COLUMNS:
+            # sample-wise tables: the column is the specimen
+            spec = AMRSN_SPECIMEN_COLUMNS[col.lower().replace(" ", "")]
         else:
             spec = _amrsn_specimen(inv.get("specimen_raw", ""))
         keys.append({"network": inv["network"], "report_year": report_year, "data_year": data_year,

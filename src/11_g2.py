@@ -31,7 +31,7 @@ def summarise(m: pd.DataFrame, label: str) -> dict:
 
 
 def main() -> int:
-    vals = pd.read_csv(OUT / "values_all.csv", dtype=str, keep_default_na=False)
+    vals = pd.read_csv(OUT / ("values_final.csv" if (OUT / "values_final.csv").exists() else "values_all.csv"), dtype=str, keep_default_na=False)
     nar, amr = narsnet_cells(vals), amrsn_cells(vals)
     m = match_cells(nar, amr)
     m.to_csv(OUT / "g2_cells.csv", index=False)

@@ -22,7 +22,7 @@ IND = {"AMR_INFECT_ECOLI": ("Escherichia coli", ["ceftriaxone", "cefotaxime"]),
 
 
 def main() -> int:
-    vals = pd.read_csv(REPO_ROOT / "outputs" / "values_all.csv", dtype=str, keep_default_na=False)
+    vals = pd.read_csv(REPO_ROOT / "outputs" / ("values_final.csv" if (REPO_ROOT / "outputs" / "values_final.csv").exists() else "values_all.csv"), dtype=str, keep_default_na=False)
     sdg = pd.read_csv(REPO_ROOT / "data" / "sdg_values.csv")
     nar = narsnet_cells(vals)
     amr = amrsn_cells(vals)

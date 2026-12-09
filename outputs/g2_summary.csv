@@ -1,4 +1,4 @@
 set,cells,direct,R_exceeds_NS,NS_exceeds_R,consistent,within_5pp,within_10pp,median_diff_pp,years
-primary,367,103,94,258,15,0.3406,0.564,6.07,2018-2024
-"S1 direct, first-published only",77,77,37,32,8,0.5065,0.7662,-0.37,2020-2024
-S2 >= 30 isolates in both,366,103,94,257,15,0.3415,0.5656,6.05,2018-2024
+primary,387,107,106,266,15,0.3618,0.5866,4.75,2018-2024
+"S1 direct, first-published only",80,80,40,32,8,0.5375,0.7875,-0.47,2020-2024
+S2 >= 30 isolates in both,386,107,106,265,15,0.3627,0.5881,4.73,2018-2024
