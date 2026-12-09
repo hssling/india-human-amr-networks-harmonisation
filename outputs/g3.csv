@@ -8,7 +8,7 @@ AMR_INFECT_ECOLI,2019,80.8,80.81,cefotaxime,NARS-Net,does not reproduce,81.65048
 AMR_INFECT_ECOLI,2020,86.8,86.81,ceftriaxone,none,not reconstructable from published data,,,,,,
 AMR_INFECT_ECOLI,2020,86.8,86.81,cefotaxime,NARS-Net,does not reproduce,79.65895249695494,79.65895249695494,821.0,does not reproduce,does not reproduce,narsnet2020 p33 T8
 AMR_INFECT_ECOLI,2021,77.6,77.59,ceftriaxone,none,not reconstructable from published data,,,,,,
-AMR_INFECT_ECOLI,2021,77.6,77.59,cefotaxime,NARS-Net,does not reproduce,57.7536231884058,57.7536231884058,1380.0,does not reproduce,does not reproduce,narsnet2021 p29 T6
+AMR_INFECT_ECOLI,2021,77.6,77.59,cefotaxime,NARS-Net,does not reproduce,76.52173913043478,77.46376811594203,1380.0,does not reproduce,does not reproduce,narsnet2021 p29 T6
 AMR_INFECT_ECOLI,2022,77.5,77.53,ceftriaxone,AMRSN (upper bound),consistent with (upper bound),,78.02547770700637,942.0,,consistent with (upper bound),amrsn2022 p56 T2.7
 AMR_INFECT_ECOLI,2022,77.5,77.53,cefotaxime,NARS-Net,does not reproduce,75.53304904051173,76.49253731343283,1876.0,does not reproduce,does not reproduce,narsnet2022 p44 T7
 AMR_INFECT_ECOLI,2023,80.1,80.1,ceftriaxone,NARS-Net,reproduces,79.53321364452424,80.43087971274686,1114.0,reproduces,reproduces,narsnet2023 p38 T8

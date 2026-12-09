@@ -57,3 +57,26 @@ def test_amrsn_sample_wise_columns_give_the_specimen():
     out = add_keys(rows(("Amikacin", "Blood"), ("Amikacin", "Urine"), ("Amikacin", "LRT")), inv)
     assert list(out["matched_specimen"]) == ["blood", "urine", "lrt"]
     assert set(out["location"]) == {"all"}
+
+
+# ---- audit fixes (C1, I2, I3) -------------------------------------------------------------------------------------
+def test_mrsa_trend_table_is_keyed_mrsa_not_s_aureus():
+    inv = {"network": "amrsn", "report_year": 2023, "organism_raw": "MRSA", "specimen_raw": "all samples",
+           "layout": "trend"}
+    out = add_keys(rows(("Linezolid", "Year-2019"),), inv)
+    assert out.iloc[0]["organism"] == "MRSA"
+
+
+def test_all_samples_except_faeces_includes_urine_so_is_not_non_urine():
+    inv = {"network": "amrsn", "report_year": 2024, "organism_raw": "A. baumannii",
+           "specimen_raw": "all samples (except faeces)", "layout": "trend"}
+    out = add_keys(rows(("Amikacin", "Year-2021"),), inv)
+    assert out.iloc[0]["matched_specimen"] == "all except faeces"
+
+
+def test_misspelt_names_now_map():
+    inv = {"network": "amrsn", "report_year": 2022, "organism_raw": "Klebsellia pneumoniae", "specimen_raw": "urine",
+           "layout": "location"}
+    out = add_keys(rows(("Piperacillin/ Tazobactam", "OPD"), ("Trimethoprim/ Sulfamethoxazole", "OPD")), inv)
+    assert set(out["organism"]) == {"Klebsiella pneumoniae"}
+    assert list(out["antibiotic"]) == ["piperacillin-tazobactam", "trimethoprim-sulfamethoxazole"]

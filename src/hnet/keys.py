@@ -10,7 +10,7 @@ import re
 
 import pandas as pd
 
-from hnet.gate import NON_URINE, clean_organisms
+from hnet.gate import _TAIL, NON_URINE
 from hnet.matching import normalise_antibiotic, normalise_organism
 
 LOCATIONS = {"opd": "OPD", "ward": "Ward", "icu": "ICU", "total": "Total"}
@@ -33,10 +33,11 @@ def _amrsn_specimen(specimen_raw: str) -> str:
         return "urine"
     if s.startswith("pus") or "exudate" in s:
         return "pus"
-    if "faec" in s or "fecal" in s or s.startswith("stool"):
-        return "faeces" if "except" not in s else NON_URINE
     if "except" in s and "urine" in s:
         return NON_URINE
+    if "faec" in s or "fecal" in s or s.startswith("stool"):
+        # "all samples (except faeces)" still contains urine: not comparable with non-urine non-faecal
+        return "faeces" if "except" not in s else "all except faeces"
     return s or "unstated"
 
 
@@ -47,7 +48,10 @@ def _organism(column: str, organism_raw: str) -> tuple[str, str]:
         except KeyError:
             return "", f"unmapped organism {column!r}"
     try:
-        orgs = clean_organisms(organism_raw)
+        # keys use the organism as named (MRSA stays MRSA, staphylococci stay a group); the S. aureus alias in
+        # gate.clean_organisms is for availability only (final review of the audit, C1)
+        orgs = [normalise_organism(_TAIL.sub("", p).strip(" ,"))
+                for p in re.split(r"\s+and\s+|,\s*", str(organism_raw).replace("*", "").strip()) if p.strip(" ,")]
     except KeyError:
         return "", f"unmapped organism {organism_raw!r}"
     if len(orgs) != 1:

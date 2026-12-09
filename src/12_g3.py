@@ -41,7 +41,10 @@ def main() -> int:
                 iv = (r["r_lo"], r["r_hi"])
                 rows.append(base | {"candidate": "NARS-Net", "lo": float(iv[0]), "hi": float(iv[1]),
                                     "n": int(r["n_tested"]), "outcome": narsnet_outcome(s.value, 1, iv),
-                                    "S3_wider": "reproduces" if reproduces(s.value, 0, iv) else "does not reproduce",
+                                    # S3: the SDG value's range widened by one extra half-unit (+/-0.10)
+                                    "S3_wider": "reproduces" if reproduces(s.value, 1, (iv[0] - Fraction(5, 100),
+                                                                                         iv[1] + Fraction(5, 100)))
+                                    else "does not reproduce",
                                     "S4_numeric": narsnet_outcome(s.numeric_value, 2, iv), "source": r["source"]})
             if len(a):
                 r = a.iloc[0]

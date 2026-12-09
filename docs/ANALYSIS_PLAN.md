@@ -16,8 +16,8 @@ Frozen files (SHA-256 of the file with line endings normalised to LF):
 | `src/hnet/matching.py` | organism, antibiotic and specimen matching | 62d5b96d684de71e5cae59c73da8b0e64ebe5ac2865bcfd5c64d486fe5b0dc25 |
 | `src/hnet/gate.py` | availability and stop rules | 7e16853ef7caed91a2ce1de2f54202506dcf510219bc665be9c8688d9268f85b |
 | `data/specimen_map.csv` | matched specimen groups | ed7e20e68b776077baeb19db42046f661294834bedd92483e766dd1b64501912 |
-| `data/organism_synonyms.csv` | organism names and levels | eab6549f7a521ea9f616f45e276c91f00d9804f06ce20e7d8e5e2f29eb433035 |
-| `data/antibiotic_synonyms.csv` | antibiotic names | ce359e004e7a34e20cc5f008a7652857dbddf2f1dd13dcfe8787e8bf0f10357f |
+| `data/organism_synonyms.csv` | organism names and levels | 23705d01495b40096f08081bdedbf418131ae96d9b290361d36269e195924199 (DEV-7; v0.1.0: eab6549f7a52) |
+| `data/antibiotic_synonyms.csv` | antibiotic names | aa875ff4d808cd789d8b3f5c9ba4c603b3119b7ddf463786f242b6528c8172e3 (DEV-7; v0.1.0: ce359e004e7a) |
 
 A name seen in Phase 2 that is not in a synonym file is added by a dated DEVIATIONS row (a name addition only; no
 rule changes without a deviation either).

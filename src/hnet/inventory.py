@@ -62,6 +62,9 @@ def caption_lines(page_text: str) -> list[str]:
             if i + 1 < len(lines) and not re.match(r"^\s*Table\b", lines[i + 1], re.I):
                 out.append(re.sub(r"\s+", " ", f"{ln} {lines[i + 1]}").strip())
         elif parse_caption(ln):
+            # a caption that ends inside a bracket ("all samples (except") continues on the next line
+            if ln.count("(") > ln.count(")") and i + 1 < len(lines) and not re.match(r"^\s*Table\b", lines[i + 1], re.I):
+                ln = f"{ln} {lines[i + 1]}"
             out.append(re.sub(r"\s+", " ", ln).strip())
     return [c for c in out if parse_caption(c)]
 

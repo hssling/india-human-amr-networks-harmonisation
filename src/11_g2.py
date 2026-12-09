@@ -14,6 +14,10 @@ from hnet import REPO_ROOT  # noqa: E402
 from hnet.analysis import amrsn_cells, match_cells, narsnet_cells  # noqa: E402
 
 OUT = REPO_ROOT / "outputs"
+# WHO GLASS early-implementation priority pathogens (2015): E. coli, K. pneumoniae, A. baumannii, S. aureus,
+# S. pneumoniae, Salmonella spp., Shigella spp., N. gonorrhoeae (matched by genus: S7, DEV-6)
+GLASS_GENERA = {"Escherichia", "Klebsiella", "Acinetobacter", "Staphylococcus", "Streptococcus", "Salmonella",
+                "Shigella", "Neisseria"}
 G3 = {("Escherichia coli", "ceftriaxone"), ("Escherichia coli", "cefotaxime"),
       ("Staphylococcus aureus", "cefoxitin"), ("Staphylococcus aureus", "oxacillin"), ("MRSA", "cefoxitin")}
 
@@ -36,9 +40,13 @@ def main() -> int:
     m = match_cells(nar, amr)
     m.to_csv(OUT / "g2_cells.csv", index=False)
     small = (m["n_narsnet"] < 30) | (m["n_amrsn"] < 30)
+    m5 = match_cells(nar, amrsn_cells(vals, locations=("OPD", "Ward")))
+    glass = m["organism_narsnet"].str.split().str[0].isin(GLASS_GENERA)
     rows = [summarise(m, "primary"),
             summarise(m[(m["pair_type"] == "direct") & ~m["restated"]], "S1 direct, first-published only"),
-            summarise(m[~small], "S2 >= 30 isolates in both")]
+            summarise(m[~small], "S2 >= 30 isolates in both"),
+            summarise(m5, "S5 AMRSN location tables pooled OPD+Ward"),
+            summarise(m[glass], "S7 GLASS early-implementation pathogens only")]
     pd.DataFrame(rows).to_csv(OUT / "g2_summary.csv", index=False)
     # analysed pages: every page holding a matched cell or a G3 input
     refs = set()

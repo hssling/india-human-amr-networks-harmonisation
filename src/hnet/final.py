@@ -13,6 +13,7 @@ import pandas as pd
 
 from hnet.cells import parse_amrsn, parse_narsnet
 from hnet.extract import amrsn_order
+from hnet.keys import AMRSN_SPECIMEN_COLUMNS, LOCATIONS, NARSNET_SPECIMEN
 from hnet.matching import normalise_antibiotic
 
 PARSED = ["status", "n_s", "n_tested", "n_r", "pct_s_printed", "pct_s_calc", "pct_r_printed", "pct_decimals",
@@ -74,6 +75,17 @@ def build_final(values: pd.DataFrame, resolved: pd.DataFrame) -> pd.DataFrame:
                    read_resolution=how, key_flag="")
         if not len(same_col):
             row["column_label"] = r.column
+            # keys that the column carries (specimen, location, year) come from this column, not the template row
+            col = str(r.column).lower().replace(" ", "")
+            if row["network"] == "amrsn" and col in AMRSN_SPECIMEN_COLUMNS:
+                row.update(matched_specimen=AMRSN_SPECIMEN_COLUMNS[col], location="all")
+            elif row["network"] == "narsnet" and col in NARSNET_SPECIMEN:
+                row.update(matched_specimen=NARSNET_SPECIMEN[col], location="all")
+            elif col in LOCATIONS:
+                row["location"] = LOCATIONS[col]
+            m = re.match(r"^year-?(20\d\d)$", col)
+            if m:
+                row.update(data_year=m.group(1), restated=str(int(m.group(1)) < int(row["report_year"])))
         row.update(_parse(r.final_raw, row["network"]))
         extra.append(row)
     for i in v.index:

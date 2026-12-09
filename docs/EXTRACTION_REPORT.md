@@ -42,3 +42,14 @@ Date: 9 Dec 2026.
   Puducherry, Pune, Srinagar) was compared by hand: no institution appears in both networks
   (`data/site_matches_checked.csv` empty by decision; `outputs/site_overlap.csv`). NARS-Net 2020's site list is printed
   only as an image (recorded "site list not published" in the text layer).
+
+## Update after the independent audit (10 Dec 2026)
+
+The audit (re-derivation of headline numbers, spot-check of 15 G2 rows and all 13 G3 NARS-Net rows against the
+pages: all matched) led to the corrections in DEV-5 to DEV-8. Name additions brought four further pages into the
+analysed set (amrsn2021 p62, amrsn2022 p63 and p82, amrsn2023 p65); they were second-read in the same way, so 76
+pages were second-read in total. Final comparison: 3,772 keyed cells, 3,448 agreed (91.4%); image read taken for 176
+(table misread 148, missed by script 21, wrapped digits 7); 148 script-only fragments discarded. All image-resolved
+cells were re-checked by the third read (203 cells on 15 pages, including 4 cells whose antibiotic name was later
+normalised): every one matched the image read or differed only in spacing. Unresolved: 0. The author check (300
+cells, 9 Dec) was drawn before these corrections; its cells are a subset of the final analysed set.

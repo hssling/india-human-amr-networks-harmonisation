@@ -108,3 +108,10 @@ def test_has_counts_tested_resistant_layout_with_commas():
 def test_has_counts_number_and_percent_sign_layout_2018():
     from hnet.inventory import _has_counts
     assert _has_counts("Antibiotic tested\nNumber\n%R\nCefoxitin\n10607\n63%\n6645\n60%\n3962\n69%\n", "narsnet")
+
+
+def test_caption_with_unclosed_bracket_is_joined_with_next_line():
+    from hnet.inventory import caption_lines
+    page = "Table 2.7: Susceptibility of E. coli isolated from all samples (except\nfaeces and urine)\nAMA\n"
+    assert caption_lines(page) == ["Table 2.7: Susceptibility of E. coli isolated from all samples (except faeces "
+                                   "and urine)"]

@@ -15,7 +15,8 @@ from hnet.g3 import narsnet_outcome  # noqa: E402
 
 OUT = REPO_ROOT / "outputs"
 vals = pd.read_csv(OUT / "values_final.csv", dtype=str, keep_default_na=False)
-g5 = restatements(vals)
+g5 = restatements(vals, min_later_report=2023)  # plan: later reports 2023-2024; 2019-2022 in study 04
+restatements(vals).to_csv(OUT / "g5_all_later_reports.csv", index=False)
 g5.to_csv(OUT / "g5.csv", index=False)
 print("G5:", len(g5), "restated cells;", int(g5["changed"].sum()) if len(g5) else 0, "changed")
 nar6, amr = narsnet_cells(vals, use_counts=False), amrsn_cells(vals)

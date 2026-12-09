@@ -85,3 +85,45 @@ def test_g5_restatements_detects_changed_counts():
     out = restatements(df).set_index("antibiotic")
     assert bool(out.loc["amikacin", "changed"]) and not bool(out.loc["meropenem", "changed"])
     assert out.loc["amikacin", "later_report"] == 2024
+
+
+# ---- audit fixes (I1, C1/I6, minor) -------------------------------------------------------------------------------
+def test_corrupt_count_column_uses_printed_percent():
+    rows = []
+    for i, abx in enumerate(["amikacin", "cefotaxime", "meropenem"]):
+        r = v("narsnet", "Escherichia coli", abx, "blood", 2021, n=1000, n_r=100 + i, pct=77, table="6")
+        r.update(flag="printed 77 != computed 10.0", column_label="Blood")
+        rows.append(r)
+    c = narsnet_cells(pd.DataFrame(rows)).set_index("antibiotic")
+    assert c.loc["cefotaxime", "r_lo"] < 77 < c.loc["cefotaxime", "r_hi"]
+    assert "corrupt count column" in c.loc["cefotaxime", "flag"]
+
+
+def test_isolated_count_inconsistency_keeps_counts():
+    a = v("narsnet", "Escherichia coli", "amikacin", "blood", 2020, n=1000, n_r=100, pct=10, table="5")
+    b = v("narsnet", "Escherichia coli", "doxycycline", "blood", 2020, n=1000, n_r=24, pct=12, table="5")
+    a.update(column_label="Blood")
+    b.update(column_label="Blood", flag="printed 12 != computed 2.4")
+    c = narsnet_cells(pd.DataFrame([a, b])).set_index("antibiotic")
+    assert c.loc["doxycycline", "r_lo"] == c.loc["doxycycline", "r_hi"] == Fraction(2400, 1000)
+
+
+def test_g5_skips_keys_with_two_different_first_values_and_respects_scope():
+    from hnet.analysis import restatements
+    df = pd.DataFrame([
+        v("amrsn", "MRSA", "linezolid", "all", 2019, location="all", n_s=10, n=20, table="6.6"),
+        v("amrsn", "MRSA", "linezolid", "all", 2019, location="all", n_s=12, n=20, table="6.9"),
+        v("amrsn", "MRSA", "linezolid", "all", 2019, location="all", n_s=11, n=20, report_year=2024, restated=True),
+        v("amrsn", "MRSA", "amikacin", "all", 2019, location="all", n_s=5, n=10),
+        v("amrsn", "MRSA", "amikacin", "all", 2019, location="all", n_s=6, n=10, report_year=2021, restated=True),
+    ])
+    out = restatements(df, min_later_report=2023)
+    assert out.empty
+
+
+def test_s5_pools_opd_and_ward_only():
+    df = pd.DataFrame([v("amrsn", "Escherichia coli", "ceftriaxone", "blood", 2023, "OPD", n_s=70, n=235),
+                       v("amrsn", "Escherichia coli", "ceftriaxone", "blood", 2023, "Ward", n_s=147, n=713),
+                       v("amrsn", "Escherichia coli", "ceftriaxone", "blood", 2023, "ICU", n_s=63, n=329)])
+    c = amrsn_cells(df, locations=("OPD", "Ward")).iloc[0]
+    assert (c["n_s"], c["n_tested"]) == (217, 948)
