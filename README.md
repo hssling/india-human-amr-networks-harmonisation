@@ -2,7 +2,9 @@
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** v0.1.0 = pre-registration (analysis plan frozen 9 Dec 2026, `docs/ANALYSIS_PLAN.md`). The analysis plan is released here before any outcome is analysed; that
+**Status:** v0.1.0 = pre-registration (analysis plan frozen 9 Dec 2026, `docs/ANALYSIS_PLAN.md`).
+
+Pre-registration DOI (v0.1.0): https://doi.org/10.5281/zenodo.25017921 (all versions: https://doi.org/10.5281/zenodo.25017920). The analysis plan is released here before any outcome is analysed; that
 release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases.
 
 ## Data
