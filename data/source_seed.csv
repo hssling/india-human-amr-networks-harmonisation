@@ -1,0 +1,34 @@
+source_id,title,owner,side,jurisdiction,version_date,url,fetch_method,local_path,expect,notes
+narsnet2017,National AMR Surveillance Network (NARS-Net): AMR data for year 2017,NCDC,narsnet,India,2017,https://ncdc.mohfw.gov.in/uploads/pdf/amr39.pdf,local,feas_A/amr39.pdf,pdf,NCDC AMR page link text 'NARS-Net Annual Report 2017'
+narsnet2018,NARS-Net Annual Report 2018,NCDC,narsnet,India,2018,https://ncdc.mohfw.gov.in/uploads/pdf/amr38.pdf,local,feas_A/amr38.pdf,pdf,
+narsnet2019,NARS-Net Annual Report 2019,NCDC,narsnet,India,2019,https://ncdc.mohfw.gov.in/uploads/pdf/amr37.pdf,local,feas_A/amr37.pdf,pdf,
+narsnet2020,NARS-Net Annual Report 2020,NCDC,narsnet,India,2020,https://ncdc.mohfw.gov.in/uploads/pdf/amr36.pdf,local,feas_A/amr36.pdf,pdf,
+narsnet2021,NARS-Net Annual Report 2021,NCDC,narsnet,India,2021,https://ncdc.mohfw.gov.in/uploads/pdf/amr35.pdf,local,feas_A/amr35.pdf,pdf,
+narsnet2022,NARS-Net Annual Report 2022,NCDC,narsnet,India,2022,https://ncdc.mohfw.gov.in/uploads/pdf/amr34.pdf,local,feas_A/amr34.pdf,pdf,
+narsnet2023,NARS-Net Annual Report 2023,NCDC,narsnet,India,2023,https://ncdc.mohfw.gov.in/uploads/pdf/amr32.pdf,local,feas_A/amr32.pdf,pdf,
+narsnet2024,NARS-Net Annual Report 2024,NCDC,narsnet,India,2024,https://ncdc.mohfw.gov.in/uploads/pdf/amr30.pdf,local,feas_A/amr30.pdf,pdf,
+narsnet2025,NARS-Net Annual Report 2025,NCDC,narsnet,India,2025,https://ncdc.mohfw.gov.in/uploads/pdf/amr301.pdf,local,feas_A/amr301.pdf,pdf,
+narsnet_bull_2023h1,AMR Semi Annual Bulletin Issue 01 (Jan-June 2023),NCDC,narsnet,India,2023-06,https://ncdc.mohfw.gov.in/uploads/pdf/amr20.pdf,script,,pdf,
+narsnet_bull_2023h2,AMR Semi Annual Bulletin Issue 02 (Jul-Dec 2023),NCDC,narsnet,India,2023-12,https://ncdc.mohfw.gov.in/uploads/pdf/amr21.pdf,script,,pdf,
+narsnet_bull_2024h1,AMR Semi Annual Bulletin Issue 03 (Jan-June 2024),NCDC,narsnet,India,2024-06,https://ncdc.mohfw.gov.in/uploads/pdf/amr22.pdf,script,,pdf,
+narsnet_bull_2024h2,AMR Semi Annual Bulletin Issue 04 (Jul-Dec 2024),NCDC,narsnet,India,2024-12,https://ncdc.mohfw.gov.in/uploads/pdf/amr23.pdf,script,,pdf,
+narsnet_bull_2025h1,AMR Semi Annual Bulletin Issue 05 (Jan-June 2025),NCDC,narsnet,India,2025-06,https://ncdc.mohfw.gov.in/uploads/pdf/amr24.pdf,script,,pdf,
+narsnet_bull_2025h2,AMR Semi Annual Bulletin Issue 06 (Jul-Dec 2025),NCDC,narsnet,India,2025-12,https://ncdc.mohfw.gov.in/uploads/pdf/amr25.pdf,local,feas_A/amr25.pdf,pdf,
+narsnet_bull_2026h1,AMR Semi Annual Bulletin Issue 07 (Jan-June 2026),NCDC,narsnet,India,2026-06,https://ncdc.mohfw.gov.in/uploads/pdf/SemiAnnual_Bulletin_January-June_2026.pdf,local,feas_A/bull07.pdf,pdf,
+narsnet_sop_2023,AMR Surveillance SOP 2023 NCDC Version 2,NCDC,narsnet,India,2023,https://ncdc.mohfw.gov.in/uploads/pdf/amr9.pdf,local,feas_A/amr9.pdf,pdf,
+narsnet_whonet_sop,WHONET Data Entry & Reporting SOP,NCDC,narsnet,India,,https://ncdc.mohfw.gov.in/uploads/pdf/amr7.pdf,local,feas_A/amr7.pdf,pdf,
+glass_notification_2017,NCDC notified as National Coordinating Centre for Surveillance of AMR and for giving AMR data to GLASS (MoHFW notification July 2017),MoHFW,government,India,2017-07,https://ncdc.mohfw.gov.in/uploads/pdf/amr42.pdf,local,feas_A/amr42.pdf,pdf,
+glass_enrolment_ncdc,GLASS enrolment of NCDC,NCDC,government,India,,https://ncdc.mohfw.gov.in/uploads/pdf/amr43.pdf,script,,pdf,
+napamr_2017,National Action Plan on Antimicrobial Resistance (NAP-AMR) 2017-2021,Government of India,government,India,2017-04,https://ncdc.mohfw.gov.in/uploads/pdf/amr11.pdf,script,,pdf,
+napamr_2_0,National Action Plan on Antimicrobial Resistance (NAP-AMR) 2.0,Government of India,government,India,2025,https://ncdc.mohfw.gov.in/uploads/pdf/amr10.pdf,local,feas_A/amr10.pdf,pdf,
+amrsn2017,AMRSN Annual Report 2017 (Jan 2017-Dec 2017),ICMR,amrsn,India,2017,,author,,pdf,ICMR AMRSN site refuses automated access (403 on 9 Dec 2026); old URL icmr.nic.in/sites/default/files/reports/annual_report_amr_jan2017-18.pdf unreachable and not in the Internet Archive
+amrsn2018,AMRSN Annual Report 2018,ICMR,amrsn,India,2018,,author,,pdf,ICMR AMRSN site refuses automated access (403 on 9 Dec 2026); the 2024 report's trend tables cover 2017-2024
+amrsn2019,AMRSN Annual Report 2019,ICMR,amrsn,India,2019,https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Final_AMRSN_Annual_Report_2019_29072020.pdf,local,study04/amrsn_2019.pdf,pdf,copy held by study 04
+amrsn2020,AMRSN Annual Report 2020,ICMR,amrsn,India,2020,https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/AMRSN_annual_report_2020_1.pdf,local,study04/amrsn_2020.pdf,pdf,copy held by study 04
+amrsn2021,AMRSN Annual Report 2021,ICMR,amrsn,India,2021,https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/AMR_Annual_Report_2021.pdf,local,study04/amrsn_2021.pdf,pdf,copy held by study 04
+amrsn2022,AMRSN Annual Report 2022,ICMR,amrsn,India,2022,https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/AMRSN_Annual_Report_2022.pdf,local,study04/amrsn_2022.pdf,pdf,copy held by study 04
+amrsn2023,AMRSN Annual Report 2023,ICMR,amrsn,India,2023,,local,feas_A/amrsn2023.pdf,pdf,downloaded in the 5 Dec 2026 screen; origin URL not recorded; ICMR AMRSN site refuses automated access (403 on 9 Dec 2026)
+amrsn2024,AMRSN Annual Report 2024,ICMR,amrsn,India,2024,,local,feas_A/amrsn2024.pdf,pdf,downloaded in the 5 Dec 2026 screen; origin URL not recorded; ICMR AMRSN site refuses automated access (403 on 9 Dec 2026)
+amrsn_sop_2019,Standard Operating Procedures Bacteriology 2nd edition 2019 (AMRSN),ICMR,amrsn,India,2019,https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Bacteriology_SOP_2nd_Ed_2019.pdf,script,,pdf,
+gho_amr_infect_ecoli,WHO GHO indicator AMR_INFECT_ECOLI (SDG 3.d.2) for India,WHO,who,India,,https://ghoapi.azureedge.net/api/AMR_INFECT_ECOLI?$filter=SpatialDim%20eq%20'IND',script,,json,
+gho_amr_infect_mrsa,WHO GHO indicator AMR_INFECT_MRSA (SDG 3.d.2) for India,WHO,who,India,,https://ghoapi.azureedge.net/api/AMR_INFECT_MRSA?$filter=SpatialDim%20eq%20'IND',script,,json,
