@@ -90,3 +90,45 @@ if __name__ == "__main__":
     fig2()
     fig3()
     print("ok")
+
+
+def fig1() -> None:
+    """Named sites per report year in each network (lower panel) and the events that frame India's GLASS reporting
+    (upper strip)."""
+    s = pd.read_csv(OUT / "site_overlap.csv")
+    sdg = pd.read_csv(REPO_ROOT / "data" / "sdg_values.csv")
+    fig, (top, ax) = plt.subplots(2, 1, figsize=(7.0, 4.6), sharex=True, gridspec_kw={"height_ratios": [1, 3.2]})
+    w = 0.38
+    n = s.dropna(subset=["narsnet_named_sites"])
+    a = s.dropna(subset=["amrsn_named_sites"])
+    ax.bar(n["year"] - w / 2, n["narsnet_named_sites"], width=w, color=BLUE, label="NARS-Net (NCDC)")
+    ax.bar(a["year"] + w / 2, a["amrsn_named_sites"], width=w, color=ORANGE, label="AMRSN (ICMR)")
+    for y, v in zip(n["year"], n["narsnet_named_sites"]):
+        ax.text(y - w / 2, v + 0.8, "list as\nimage" if v == 0 else f"{int(v)}", ha="center", fontsize=6.5, color=INK)
+    for y, v in zip(a["year"], a["amrsn_named_sites"]):
+        ax.text(y + w / 2, v + 0.8, f"{int(v)}", ha="center", fontsize=6.5, color=INK)
+    ax.set_ylim(0, 66)
+    ax.set_ylabel("Named participating sites")
+    ax.set_xlabel("Report year")
+    ax.legend(frameon=False, fontsize=7.5, loc="upper left", title="Shared institutions in any year: none",
+              title_fontsize=7.5, alignment="left")
+    y0, y1 = int(sdg["year"].min()), int(sdg["year"].max())
+    top.plot([y0 - 0.4, y1 + 0.4], [0.3, 0.3], color=INK, lw=4, solid_capstyle="butt")
+    top.text(y0 - 0.4, 0.55, f"India SDG 3.d.2 values in the WHO Global Health Observatory ({y0}-{y1})", fontsize=7,
+             color=INK)
+    for x, lab in ((2017.25, "Apr-Jul 2017: NAP-AMR;\nNCDC named GLASS coordinating centre"),
+                   (2025.85, "Nov 2025:\nNAP-AMR 2.0")):
+        top.plot([x], [0.95], marker="v", color=INK, ms=6)
+        top.text(x + 0.12, 0.95, lab, fontsize=6.5, color=INK, va="center")
+    top.set_ylim(0, 1.3)
+    top.axis("off")
+    ax.set_xlim(2016.4, 2026.9)
+    ax.set_xticks(range(2017, 2026))
+    fig.tight_layout(h_pad=0.2)
+    for ext in ("png", "pdf"):
+        fig.savefig(FIG / f"fig1_timeline.{ext}", dpi=300)
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    fig1()
