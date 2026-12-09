@@ -53,3 +53,8 @@ pages were second-read in total. Final comparison: 3,772 keyed cells, 3,448 agre
 cells were re-checked by the third read (203 cells on 15 pages, including 4 cells whose antibiotic name was later
 normalised): every one matched the image read or differed only in spacing. Unresolved: 0. The author check (300
 cells, 9 Dec) was drawn before these corrections; its cells are a subset of the final analysed set.
+
+## Cut-off re-check (DEV-1)
+
+10 Dec 2026: every registered source with an address (29) was re-fetched and re-hashed; all 29 unchanged
+(`outputs/cutoff_recheck.csv`).
