@@ -1,0 +1,198 @@
+source_id,pdf_page,table_no,antibiotic,column,script,image_read,image
+amrsn2019,68,4.6,amikacin,blood,,616/850 (72.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,amikacin,csf,,41/84 (48.8),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,amikacin,deepinfection,,637/950 (67.1),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,amikacin,lrt,,2729/3493 (78.1),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,amikacin,superficialinfection,,2489/3787 (65.7),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,amikacin,urine,,873/1708 (51.1),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,cefepime,blood,,567/835 (67.9),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,cefepime,csf,,56/101 (55.4),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,cefepime,deepinfection,,563/894 (63),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,cefepime,lrt,,2413/3368 (71.6),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,cefepime,superficialinfection,,2344/3695 (63.4),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,cefepime,urine,,769/1655 (46.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ceftazidime,blood,,571/846 (67.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ceftazidime,csf,,53/100 (53),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ceftazidime,deepinfection,,583/929 (62.8),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ceftazidime,lrt,,2443/3418 (71.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ceftazidime,superficialinfection,,2285/3646 (62.7),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ceftazidime,urine,,679/1579 (43),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ciprofloxacin,blood,,425/644 (66),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ciprofloxacin,csf,,34/82 (41.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ciprofloxacin,deepinfection,,543/921 (59),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ciprofloxacin,lrt,,1814/2695 (67.3),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ciprofloxacin,superficialinfection,,2076/3587 (57.9),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,ciprofloxacin,urine,,692/1676 (41.3),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,colistin,blood,,180/194 (92.8),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,colistin,csf,,20/20 (100),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,colistin,deepinfection,,145/149 (97.3),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,colistin,lrt,,418/437 (95.7),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,colistin,superficialinfection,,528/583 (90.6),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,colistin,urine,,224/237 (94.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,gentamicin,blood,,480/674 (71.2),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,gentamicin,csf,,29/78 (37.2),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,gentamicin,deepinfection,,423/646 (65.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,gentamicin,lrt,,1600/2242 (71.4),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,gentamicin,superficialinfection,,1853/3060 (60.6),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,gentamicin,urine,,757/1566 (48.3),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,imipenem,blood,,431/635 (67.9),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,imipenem,csf,,50/93 (53.8),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,imipenem,deepinfection,,481/706 (68.1),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,imipenem,lrt,,1623/2463 (65.9),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,imipenem,superficialinfection,,2226/3410 (65.3),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,imipenem,urine,,815/1623 (50.2),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,levofloxacin,blood,,505/758 (66.6),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,levofloxacin,csf,,40/87 (46),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,levofloxacin,deepinfection,,416/753 (55.2),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,levofloxacin,lrt,,2168/3212 (67.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,levofloxacin,superficialinfection,,1818/3325 (54.7),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,levofloxacin,urine,,544/1451 (37.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,meropenem,blood,,613/855 (71.7),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,meropenem,csf,,55/101 (54.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,meropenem,deepinfection,,642/940 (68.3),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,meropenem,lrt,,2476/3395 (72.9),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,meropenem,superficialinfection,,2644/3785 (69.9),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,meropenem,urine,,838/1682 (49.8),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,piperacillin-tazobactam,blood,,598/805 (74.3),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,piperacillin-tazobactam,csf,,63/94 (67),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,piperacillin-tazobactam,deepinfection,,598/854 (70),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,piperacillin-tazobactam,lrt,,2569/3262 (78.8),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,piperacillin-tazobactam,superficialinfection,,2580/3420 (75.4),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,piperacillin-tazobactam,urine,,966/1622 (59.6),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,tobramycin,blood,,306/428 (71.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,tobramycin,csf,,35/62 (56.5),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,tobramycin,deepinfection,,262/420 (62.4),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,tobramycin,lrt,,1733/2149 (80.6),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,tobramycin,superficialinfection,,1451/2244 (64.7),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2019,68,4.6,tobramycin,urine,,322/691 (46.6),data_local/second_read/pages/amrsn2019_p068.png
+amrsn2021,61,2.6,amikacin,year-2020,6451/793 5 (81.3),6451/7935 (81.3),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,amikacin,year-2021,10326/1320 9 (78.2),10326/13209 (78.2),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,cefotaxime,year-2020,1063/683 5 (15.6),1063/6835 (15.6),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,ciprofloxacin,year-2016,,151/745 (20.3),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,ciprofloxacin,year-2017,,1028/5368 (19.2),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,ciprofloxacin,year-2018,,1889/8451 (22.4),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,ciprofloxacin,year-2019,,2427/11700 (20.7),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,ciprofloxacin,year-2020,,1580/7092 (22.3),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,ciprofloxacin,year-2021,,2287/12013 (19),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,ertapenem,year-2020,4067/572 9 (71),4067/5729 (71),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,imipenem,year-2020,5176/719 1 (72),5176/7191 (72),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,meropenem,year-2020,5683/749 9 (75.8),5683/7499 (75.8),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2021,61,2.6,piperacillin-tazobactam,year-2020,4211/789 0 (53.4),4211/7890 (53.4),data_local/second_read/pages/amrsn2021_p061.png
+amrsn2023,100,3.17,fosfomycin,year-2017,3556/4025 (82.2),678/825 (82.2),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,fosfomycin,year-2018,8389/9745 (88.3),2739/3103 (88.3),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,fosfomycin,year-2019,13892/16727 (97.5),7466/7657 (97.5),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,fosfomycin,year-2020,6572/7935 (97.5),3599/3691 (97.5),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,fosfomycin,year-2021,7490/9064 (97.1),4192/4319 (97.1),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,fosfomycin,year-2022,9282 / 10287 (96.6),6862 / 7101 (96.6),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,fosfomycin,year-2023,4289 / 4999 (93.7),3477 / 3711 (93.7),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,nitrofurantoin,year-2017,(88.3),3556/4025 (88.3),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,nitrofurantoin,year-2018,(86.1),8389/9745 (86.1),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,nitrofurantoin,year-2019,(83.1),13892/16727 (83.1),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,nitrofurantoin,year-2020,(82.8),6572/7935 (82.8),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,nitrofurantoin,year-2021,(82.6),7490/9064 (82.6),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,nitrofurantoin,year-2022,(90.2),9282 / 10287 (90.2),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,nitrofurantoin,year-2023,(85.8),4289 / 4999 (85.8),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2017,,1396/3946 (35.4),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2018,,3486/8807 (39.6),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2019,,6569/15285 (43),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2020,,2863/6656 (43),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2021,,3621/8509 (42.6),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2022,,4433 / 10383 (42.7),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2023,,2334 / 4954 (47.1),data_local/second_read/pages/amrsn2023_p100.png
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2017,,443/1291 (34.3),data_local/second_read/pages/amrsn2023_p101.png
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2018,,969/2417 (40.1),data_local/second_read/pages/amrsn2023_p101.png
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2019,,1962/4545 (43.2),data_local/second_read/pages/amrsn2023_p101.png
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2020,,946/2330 (40.6),data_local/second_read/pages/amrsn2023_p101.png
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2021,,1258/3117 (40.4),data_local/second_read/pages/amrsn2023_p101.png
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2022,,1406 / 3427 (41),data_local/second_read/pages/amrsn2023_p101.png
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2023,,689 / 1722 (40.0),data_local/second_read/pages/amrsn2023_p101.png
+amrsn2024,149,6.5,cefoxitin,cons,579/2740 (24.4),323/1326 (24.4),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,cefoxitin,mrsa,0/347 (0.0),0/328 (0.0),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,cefoxitin,mssa,351/351 (100.0),378/378 (100.0),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,cefoxitin,s.aureus,367/698 (55),388/706 (55),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,ciprofloxacin,cons,1220/3897 (28.5),1111/3897 (28.5),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,ciprofloxacin,mrsa,326/506 (9.8),50/508 (9.8),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,ciprofloxacin,mssa,458/554 (35.4),197/557 (35.4),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,ciprofloxacin,s.aureus,784/1061 (23.2),247/1065 (23.2),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,clindamycin,cons,(31.3),1220/3897 (31.3),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,clindamycin,mrsa,(64.4),326/506 (64.4),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,clindamycin,mssa,(82.7),458/554 (82.7),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,clindamycin,s.aureus,(73.9),784/1061 (73.9),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,erythromycin,cons,503/1412 (13.1),252/1929 (13.1),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,erythromycin,mrsa,247/299 (27.1),137/506 (27.1),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,erythromycin,mssa,314/340 (50.0),278/556 (50.0),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,erythromycin,s.aureus,561/639 (39),415/1063 (39),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,linezolid,cons,(98.6),3843/3897 (98.6),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,linezolid,mrsa,(96.7),491/508 (96.7),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,linezolid,mssa,(97.3),542/557 (97.3),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,linezolid,s.aureus,(96.8),1033/1067 (96.8),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,oxacillin,cons,3897/3897 (21.1),579/2740 (21.1),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,oxacillin,mrsa,508/508 (0),0/347 (0),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,oxacillin,mssa,557/557 (100.0),351/351 (100.0),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,oxacillin,s.aureus,1065/1065 (52.6),367/698 (52.6),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,teicoplanin,cons,252/1929 (100),901/901 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,teicoplanin,mrsa,137/506 (100),265/265 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,teicoplanin,mssa,278/556 (100),316/316 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,teicoplanin,s.aureus,415/1063 (100),581/581 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,tetracycline,cons,(35.6),503/1412 (35.6),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,tetracycline,mrsa,147/147 (82.6),247/299 (82.6),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,tetracycline,mssa,213/213 (92.4),314/340 (92.4),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,tetracycline,s.aureus,360/360 (87.8),561/639 (87.8),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,tigecycline,mrsa,50/508 (100),147/147 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,tigecycline,mssa,197/557 (100),213/213 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,tigecycline,s.aureus,247/1065 (100),360/360 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,trimethoprim-sulfamethoxazole,cons,1907/3897 (48.9) 3843/3897,1907/3897 (48.9),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,trimethoprim-sulfamethoxazole,mrsa,321/508 (63.2) 491/508,321/508 (63.2),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,trimethoprim-sulfamethoxazole,mssa,444/557 (79.7) 542/557,444/557 (79.7),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,trimethoprim-sulfamethoxazole,s.aureus,765/1065 (71.8) 1033/1067,765/1065 (71.8),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,vancomycin,cons,901/901 (100),3897/3897 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,vancomycin,mrsa,265/265 (100),508/508 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,vancomycin,mssa,316/316 (100),557/557 (100),data_local/second_read/pages/amrsn2024_p149.png
+amrsn2024,149,6.5,vancomycin,s.aureus,581/581 (100),1065/1065 (100),data_local/second_read/pages/amrsn2024_p149.png
+narsnet2018,10,6,trimethoprim-sulfamethoxazole,blood,,392 56%,data_local/second_read/pages/narsnet2018_p010.png
+narsnet2018,10,6,trimethoprim-sulfamethoxazole,blood+pa+osbf+urine,,12821 66%,data_local/second_read/pages/narsnet2018_p010.png
+narsnet2018,10,6,trimethoprim-sulfamethoxazole,pa+osbf,,1128 69%,data_local/second_read/pages/narsnet2018_p010.png
+narsnet2018,10,6,trimethoprim-sulfamethoxazole,urine,,11301 66%,data_local/second_read/pages/narsnet2018_p010.png
+narsnet2018,11,7,trimethoprim-sulfamethoxazole,blood,,1065 64%,data_local/second_read/pages/narsnet2018_p011.png
+narsnet2018,11,7,trimethoprim-sulfamethoxazole,blood+pa+osbf+urine,,5595 65%,data_local/second_read/pages/narsnet2018_p011.png
+narsnet2018,11,7,trimethoprim-sulfamethoxazole,pa+osbf,,1072 69%,data_local/second_read/pages/narsnet2018_p011.png
+narsnet2018,11,7,trimethoprim-sulfamethoxazole,urine,,3458 64%,data_local/second_read/pages/narsnet2018_p011.png
+narsnet2019,38,9,piperacillin/tazobactam,blood,,"1,000 228 23",data_local/second_read/pages/narsnet2019_p038.png
+narsnet2019,38,9,piperacillin/tazobactam,blood+urine+pa+osbf,,"6,515 2,007 31",data_local/second_read/pages/narsnet2019_p038.png
+narsnet2019,38,9,piperacillin/tazobactam,pa+osbf,,"3,098 991 32",data_local/second_read/pages/narsnet2019_p038.png
+narsnet2019,38,9,piperacillin/tazobactam,urine,,"2,417 766 32",data_local/second_read/pages/narsnet2019_p038.png
+narsnet2020,35,9,piperacillin/tazobactam,blood,,"2,274 1,558 69",data_local/second_read/pages/narsnet2020_p035.png
+narsnet2020,35,9,piperacillin/tazobactam,pa+osbf,,"2,840 1,805 64",data_local/second_read/pages/narsnet2020_p035.png
+narsnet2020,35,9,piperacillin/tazobactam,urine,,"2,354 960 41",data_local/second_read/pages/narsnet2020_p035.png
+narsnet2021,32,7,amoxicillin-clavulanate,blood,,1451 988 68,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,amoxicillin-clavulanate,osbf,,300 197 66,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,amoxicillin-clavulanate,pa,,2815 1887 67,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,amoxicillin-clavulanate,urine,,3042 1754 58,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,piperacillin/tazobactam,blood,,2809 1677 60,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,piperacillin/tazobactam,osbf,,613 344 56,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,piperacillin/tazobactam,pa,,5646 3169 56,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,piperacillin/tazobactam,urine,,4809 1833 38,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,trimethoprim-sulfamethoxazole,blood,,2633 1529 58,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,trimethoprim-sulfamethoxazole,osbf,,631 381 60,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,trimethoprim-sulfamethoxazole,pa,,5229 3131 60,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,32,7,trimethoprim-sulfamethoxazole,urine,,6629 3775 57,data_local/second_read/pages/narsnet2021_p032.png
+narsnet2021,38,10,piperacillin/tazobactam,blood,,2994 1498 50,data_local/second_read/pages/narsnet2021_p038.png
+narsnet2021,38,10,piperacillin/tazobactam,osbf,,719 393 55,data_local/second_read/pages/narsnet2021_p038.png
+narsnet2021,38,10,piperacillin/tazobactam,pa,,2438 1462 60,data_local/second_read/pages/narsnet2021_p038.png
+narsnet2021,38,10,piperacillin/tazobactam,urine,,1451 458 32,data_local/second_read/pages/narsnet2021_p038.png
+narsnet2021,38,10,trimethoprim-sulfamethoxazole,blood,,1942 1004 52,data_local/second_read/pages/narsnet2021_p038.png
+narsnet2021,38,10,trimethoprim-sulfamethoxazole,osbf,,486 258 53,data_local/second_read/pages/narsnet2021_p038.png
+narsnet2021,38,10,trimethoprim-sulfamethoxazole,pa,,1840 1162 63,data_local/second_read/pages/narsnet2021_p038.png
+narsnet2021,38,10,trimethoprim-sulfamethoxazole,urine,,1118 493 44,data_local/second_read/pages/narsnet2021_p038.png
+narsnet2022,53,10,piperacillin/tazobactam,blood,,2224 (18) 16.7-20.0,data_local/second_read/pages/narsnet2022_p053.png
+narsnet2022,53,10,piperacillin/tazobactam,osbf,,1067 22 19.6-24.7,data_local/second_read/pages/narsnet2022_p053.png
+narsnet2022,53,10,piperacillin/tazobactam,pa,,6043 (22) 21.2-23.3,data_local/second_read/pages/narsnet2022_p053.png
+narsnet2022,53,10,piperacillin/tazobactam,urine,,3895 24 22.6-25.3,data_local/second_read/pages/narsnet2022_p053.png
+narsnet2022,56,11,piperacillin/tazobactam,blood,,4235 (55) 53.6-56.7,data_local/second_read/pages/narsnet2022_p056.png
+narsnet2022,56,11,piperacillin/tazobactam,osbf,,1136 (59) 56.5-62.3,data_local/second_read/pages/narsnet2022_p056.png
+narsnet2022,56,11,piperacillin/tazobactam,pa,,3093 (66) 64.1-67.5,data_local/second_read/pages/narsnet2022_p056.png
+narsnet2022,56,11,piperacillin/tazobactam,urine,,1835 (37) 34.6-39.1,data_local/second_read/pages/narsnet2022_p056.png
+narsnet2023,47,11,piperacillin/ tazobactam,blood,,2687 22 20.3-23.5,data_local/second_read/pages/narsnet2023_p047.png
+narsnet2023,47,11,piperacillin/ tazobactam,osbf,,1097 20 17.7-22.5,data_local/second_read/pages/narsnet2023_p047.png
+narsnet2023,47,11,piperacillin/ tazobactam,pa,,5741 25 24.4-26.6,data_local/second_read/pages/narsnet2023_p047.png
+narsnet2023,47,11,piperacillin/ tazobactam,urine,,4214 28 26.4-29.1,data_local/second_read/pages/narsnet2023_p047.png

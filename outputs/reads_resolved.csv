@@ -270,12 +270,12 @@ amrsn2021,61,2.6,ceftazidime,year-2018,1398/5956 (23.5),1398/5956 (23.5),match,1
 amrsn2021,61,2.6,ceftazidime,year-2019,1501/7540 (19.9),1501/7540 (19.9),match,1501/7540 (19.9),agreed
 amrsn2021,61,2.6,ceftazidime,year-2020,943/5072 (18.6),943/5072 (18.6),match,943/5072 (18.6),agreed
 amrsn2021,61,2.6,ceftazidime,year-2021,1220/6786 (18),1220/6786 (18),match,1220/6786 (18),agreed
-amrsn2021,61,2.6,ciprofloxaci,year-2016,151/745,,missing_in_image_read,151/745,unresolved
-amrsn2021,61,2.6,ciprofloxaci,year-2017,1028/5368,,missing_in_image_read,1028/5368,unresolved
-amrsn2021,61,2.6,ciprofloxaci,year-2018,1889/8451,,missing_in_image_read,1889/8451,unresolved
-amrsn2021,61,2.6,ciprofloxaci,year-2019,2427/11700,,missing_in_image_read,2427/11700,unresolved
-amrsn2021,61,2.6,ciprofloxaci,year-2020,1580/709,,missing_in_image_read,1580/709,unresolved
-amrsn2021,61,2.6,ciprofloxaci,year-2021,2287/12013,,missing_in_image_read,2287/12013,unresolved
+amrsn2021,61,2.6,ciprofloxaci,year-2016,151/745,,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,ciprofloxaci,year-2017,1028/5368,,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,ciprofloxaci,year-2018,1889/8451,,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,ciprofloxaci,year-2019,2427/11700,,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,ciprofloxaci,year-2020,1580/709,,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,ciprofloxaci,year-2021,2287/12013,,missing_in_image_read,,discarded: script label fragment
 amrsn2021,61,2.6,ciprofloxacin,year-2016,,151/745 (20.3),missing_in_script,151/745 (20.3),image: table misread by script
 amrsn2021,61,2.6,ciprofloxacin,year-2017,,1028/5368 (19.2),missing_in_script,1028/5368 (19.2),image: table misread by script
 amrsn2021,61,2.6,ciprofloxacin,year-2018,,1889/8451 (22.4),missing_in_script,1889/8451 (22.4),image: table misread by script
@@ -306,12 +306,12 @@ amrsn2021,61,2.6,meropenem,year-2018,5873/8404 (69.9),5873/8404 (69.9),match,587
 amrsn2021,61,2.6,meropenem,year-2019,9110/12167 (74.9),9110/12167 (74.9),match,9110/12167 (74.9),agreed
 amrsn2021,61,2.6,meropenem,year-2020,5683/749 9 (75.8),5683/7499 (75.8),value_differs,5683/7499 (75.8),image: wrapped digits
 amrsn2021,61,2.6,meropenem,year-2021,8872/12774 (69.5),8872/12774 (69.5),match,8872/12774 (69.5),agreed
-amrsn2021,61,2.6,n,year-2016,(20.3),,missing_in_image_read,(20.3),unresolved
-amrsn2021,61,2.6,n,year-2017,(19.2),,missing_in_image_read,(19.2),unresolved
-amrsn2021,61,2.6,n,year-2018,(22.4),,missing_in_image_read,(22.4),unresolved
-amrsn2021,61,2.6,n,year-2019,(20.7),,missing_in_image_read,(20.7),unresolved
-amrsn2021,61,2.6,n,year-2020,2 (22.3),,missing_in_image_read,2 (22.3),unresolved
-amrsn2021,61,2.6,n,year-2021,(19),,missing_in_image_read,(19),unresolved
+amrsn2021,61,2.6,n,year-2016,(20.3),,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,n,year-2017,(19.2),,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,n,year-2018,(22.4),,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,n,year-2019,(20.7),,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,n,year-2020,2 (22.3),,missing_in_image_read,,discarded: script label fragment
+amrsn2021,61,2.6,n,year-2021,(19),,missing_in_image_read,,discarded: script label fragment
 amrsn2021,61,2.6,piperacillin-tazobactam,year-2016,607/1009 (60.2),607/1009 (60.2),match,607/1009 (60.2),agreed
 amrsn2021,61,2.6,piperacillin-tazobactam,year-2017,3424/6030 (56.8),3424/6030 (56.8),match,3424/6030 (56.8),agreed
 amrsn2021,61,2.6,piperacillin-tazobactam,year-2018,4857/8961 (54.2),4857/8961 (54.2),match,4857/8961 (54.2),agreed
@@ -930,13 +930,13 @@ amrsn2023,100,3.17,imipenem,year-2020,6206/7785 (79.7),6206/7785 (79.7),match,62
 amrsn2023,100,3.17,imipenem,year-2021,7398/9595 (77.1),7398/9595 (77.1),match,7398/9595 (77.1),agreed
 amrsn2023,100,3.17,imipenem,year-2022,9105 / 11577 (78.6),9105 / 11577 (78.6),match,9105 / 11577 (78.6),agreed
 amrsn2023,100,3.17,imipenem,year-2023,4055 / 5630 (72.0),4055 / 5630 (72.0),match,4055 / 5630 (72.0),agreed
-amrsn2023,100,3.17,le,year-2017,678/825,,missing_in_image_read,678/825,unresolved
-amrsn2023,100,3.17,le,year-2018,2739/3103,,missing_in_image_read,2739/3103,unresolved
-amrsn2023,100,3.17,le,year-2019,7466/7657,,missing_in_image_read,7466/7657,unresolved
-amrsn2023,100,3.17,le,year-2020,3599/3691,,missing_in_image_read,3599/3691,unresolved
-amrsn2023,100,3.17,le,year-2021,4192/4319,,missing_in_image_read,4192/4319,unresolved
-amrsn2023,100,3.17,le,year-2022,6862 / 7101,,missing_in_image_read,6862 / 7101,unresolved
-amrsn2023,100,3.17,le,year-2023,3477 / 3711,,missing_in_image_read,3477 / 3711,unresolved
+amrsn2023,100,3.17,le,year-2017,678/825,,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,le,year-2018,2739/3103,,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,le,year-2019,7466/7657,,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,le,year-2020,3599/3691,,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,le,year-2021,4192/4319,,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,le,year-2022,6862 / 7101,,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,le,year-2023,3477 / 3711,,missing_in_image_read,,discarded: script label fragment
 amrsn2023,100,3.17,levofloxacin,year-2017,675/2375 (28.4),675/2375 (28.4),match,675/2375 (28.4),agreed
 amrsn2023,100,3.17,levofloxacin,year-2018,1700/6440 (26.4),1700/6440 (26.4),match,1700/6440 (26.4),agreed
 amrsn2023,100,3.17,levofloxacin,year-2019,2166/8348 (25.9),2166/8348 (25.9),match,2166/8348 (25.9),agreed
@@ -965,13 +965,13 @@ amrsn2023,100,3.17,piperacillin-tazobactam,year-2020,5184/7660 (67.7),5184/7660 
 amrsn2023,100,3.17,piperacillin-tazobactam,year-2021,6110/9648 (63.3),6110/9648 (63.3),match,6110/9648 (63.3),agreed
 amrsn2023,100,3.17,piperacillin-tazobactam,year-2022,6600 / 11723 (56.3),6600 / 11723 (56.3),match,6600 / 11723 (56.3),agreed
 amrsn2023,100,3.17,piperacillin-tazobactam,year-2023,3277 / 5845 (56.1),3277 / 5845 (56.1),match,3277 / 5845 (56.1),agreed
-amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2017,1396/3946 (35.4),,missing_in_image_read,1396/3946 (35.4),unresolved
-amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2018,3486/8807 (39.6),,missing_in_image_read,3486/8807 (39.6),unresolved
-amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2019,6569/15285 (43),,missing_in_image_read,6569/15285 (43),unresolved
-amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2020,2863/6656 (43),,missing_in_image_read,2863/6656 (43),unresolved
-amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2021,3621/8509 (42.6),,missing_in_image_read,3621/8509 (42.6),unresolved
-amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2022,4433 / 10383 (42.7),,missing_in_image_read,4433 / 10383 (42.7),unresolved
-amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2023,2334 / 4954 (47.1),,missing_in_image_read,2334 / 4954 (47.1),unresolved
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2017,1396/3946 (35.4),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2018,3486/8807 (39.6),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2019,6569/15285 (43),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2020,2863/6656 (43),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2021,3621/8509 (42.6),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2022,4433 / 10383 (42.7),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,100,3.17,trimethoprim-sulfamethoxazo,year-2023,2334 / 4954 (47.1),,missing_in_image_read,,discarded: script label fragment
 amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2017,,1396/3946 (35.4),missing_in_script,1396/3946 (35.4),image: table misread by script
 amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2018,,3486/8807 (39.6),missing_in_script,3486/8807 (39.6),image: table misread by script
 amrsn2023,100,3.17,trimethoprim-sulfamethoxazole,year-2019,,6569/15285 (43),missing_in_script,6569/15285 (43),image: table misread by script
@@ -1056,13 +1056,13 @@ amrsn2023,101,3.18,piperacillin-tazobactam,year-2020,1241/2655 (46.7),1241/2655 
 amrsn2023,101,3.18,piperacillin-tazobactam,year-2021,1405/3403 (41.3),1405/3403 (41.3),match,1405/3403 (41.3),agreed
 amrsn2023,101,3.18,piperacillin-tazobactam,year-2022,1396 / 3806 (36.7),1396 / 3806 (36.7),match,1396 / 3806 (36.7),agreed
 amrsn2023,101,3.18,piperacillin-tazobactam,year-2023,671 / 1998 (33.6),671 / 1998 (33.6),match,671 / 1998 (33.6),agreed
-amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2017,443/1291 (34.3),,missing_in_image_read,443/1291 (34.3),unresolved
-amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2018,969/2417 (40.1),,missing_in_image_read,969/2417 (40.1),unresolved
-amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2019,1962/4545 (43.2),,missing_in_image_read,1962/4545 (43.2),unresolved
-amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2020,946/2330 (40.6),,missing_in_image_read,946/2330 (40.6),unresolved
-amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2021,1258/3117 (40.4),,missing_in_image_read,1258/3117 (40.4),unresolved
-amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2022,1406 / 3427 (41),,missing_in_image_read,1406 / 3427 (41),unresolved
-amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2023,689 / 1722 (40.0),,missing_in_image_read,689 / 1722 (40.0),unresolved
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2017,443/1291 (34.3),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2018,969/2417 (40.1),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2019,1962/4545 (43.2),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2020,946/2330 (40.6),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2021,1258/3117 (40.4),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2022,1406 / 3427 (41),,missing_in_image_read,,discarded: script label fragment
+amrsn2023,101,3.18,trimethoprim-sulfamethoxazo le,year-2023,689 / 1722 (40.0),,missing_in_image_read,,discarded: script label fragment
 amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2017,,443/1291 (34.3),missing_in_script,443/1291 (34.3),image: missed by script
 amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2018,,969/2417 (40.1),missing_in_script,969/2417 (40.1),image: missed by script
 amrsn2023,101,3.18,trimethoprim-sulfamethoxazole,year-2019,,1962/4545 (43.2),missing_in_script,1962/4545 (43.2),image: missed by script
@@ -1627,14 +1627,14 @@ amrsn2023,81,3.6,piperacillin-tazobactam,year-2020,4211/7890 (53.4),4211/7890 (5
 amrsn2023,81,3.6,piperacillin-tazobactam,year-2021,6126/12935 (47.4),6126/12935 (47.4),match,6126/12935 (47.4),agreed
 amrsn2023,81,3.6,piperacillin-tazobactam,year-2022,5170 / 14729 (35.10),5170 / 14729 (35.10),match,5170 / 14729 (35.10),agreed
 amrsn2023,81,3.6,piperacillin-tazobactam,year-2023,3205 / 7559 (42.4),3205 / 7559 (42.4),match,3205 / 7559 (42.4),agreed
-amrsn2024,106,3.6,ama,year-2017,N=3359 (S%),,missing_in_image_read,N=3359 (S%),unresolved
-amrsn2024,106,3.6,ama,year-2018,N=4549 (S%),,missing_in_image_read,N=4549 (S%),unresolved
-amrsn2024,106,3.6,ama,year-2019,N= 8531 (S%),,missing_in_image_read,N= 8531 (S%),unresolved
-amrsn2024,106,3.6,ama,year-2020,N=6849 (S%),,missing_in_image_read,N=6849 (S%),unresolved
-amrsn2024,106,3.6,ama,year-2021,N= 12393 (S%),,missing_in_image_read,N= 12393 (S%),unresolved
-amrsn2024,106,3.6,ama,year-2022,N= 12142 (S%),,missing_in_image_read,N= 12142 (S%),unresolved
-amrsn2024,106,3.6,ama,year-2023,N= 11948 (S%),,missing_in_image_read,N= 11948 (S%),unresolved
-amrsn2024,106,3.6,ama,year-2024,N= 10351 (S%),,missing_in_image_read,N= 10351 (S%),unresolved
+amrsn2024,106,3.6,ama,year-2017,N=3359 (S%),,missing_in_image_read,,discarded: script label fragment
+amrsn2024,106,3.6,ama,year-2018,N=4549 (S%),,missing_in_image_read,,discarded: script label fragment
+amrsn2024,106,3.6,ama,year-2019,N= 8531 (S%),,missing_in_image_read,,discarded: script label fragment
+amrsn2024,106,3.6,ama,year-2020,N=6849 (S%),,missing_in_image_read,,discarded: script label fragment
+amrsn2024,106,3.6,ama,year-2021,N= 12393 (S%),,missing_in_image_read,,discarded: script label fragment
+amrsn2024,106,3.6,ama,year-2022,N= 12142 (S%),,missing_in_image_read,,discarded: script label fragment
+amrsn2024,106,3.6,ama,year-2023,N= 11948 (S%),,missing_in_image_read,,discarded: script label fragment
+amrsn2024,106,3.6,ama,year-2024,N= 10351 (S%),,missing_in_image_read,,discarded: script label fragment
 amrsn2024,106,3.6,amikacin,year-2017,638/3312 (19.3),638/3312 (19.3),match,638/3312 (19.3),agreed
 amrsn2024,106,3.6,amikacin,year-2018,877/3795 (23.1),877/3795 (23.1),match,877/3795 (23.1),agreed
 amrsn2024,106,3.6,amikacin,year-2019,1429/7016 (20.4),1429/7016 (20.4),match,1429/7016 (20.4),agreed
@@ -2111,10 +2111,10 @@ amrsn2024,87,2.18,trimethoprim-sulfamethoxazole,year-2021,1258/3117 (40.4),1258/
 amrsn2024,87,2.18,trimethoprim-sulfamethoxazole,year-2022,1406 / 3427 (41),1406 / 3427 (41),match,1406 / 3427 (41),agreed
 amrsn2024,87,2.18,trimethoprim-sulfamethoxazole,year-2023,689 / 1722 (40.0),689 / 1722 (40.0),match,689 / 1722 (40.0),agreed
 amrsn2024,87,2.18,trimethoprim-sulfamethoxazole,year-2024,1537 / 3417 (45.0),1537 / 3417 (45.0),match,1537 / 3417 (45.0),agreed
-narsnet2018,10,6,"abbreviations: osbf, other",blood,Pus aspirates; Sensitivity of,,missing_in_image_read,Pus aspirates; Sensitivity of,unresolved
-narsnet2018,10,6,"abbreviations: osbf, other",blood+pa+osbf+urine,"sterile body fluids; PA,",,missing_in_image_read,"sterile body fluids; PA,",unresolved
-narsnet2018,10,6,"abbreviations: osbf, other",pa+osbf,tested using broth,,missing_in_image_read,tested using broth,unresolved
-narsnet2018,10,6,"abbreviations: osbf, other",urine,E.coli against colistin is not,,missing_in_image_read,E.coli against colistin is not,unresolved
+narsnet2018,10,6,"abbreviations: osbf, other",blood,Pus aspirates; Sensitivity of,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,10,6,"abbreviations: osbf, other",blood+pa+osbf+urine,"sterile body fluids; PA,",,missing_in_image_read,,discarded: script label fragment
+narsnet2018,10,6,"abbreviations: osbf, other",pa+osbf,tested using broth,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,10,6,"abbreviations: osbf, other",urine,E.coli against colistin is not,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,10,6,ampicillin,blood,509 86%,509 86%,match,509 86%,agreed
 narsnet2018,10,6,ampicillin,blood+pa+osbf+urine,6585 92%,6585 92%,match,6585 92%,agreed
 narsnet2018,10,6,ampicillin,pa+osbf,1285 89%,1285 89%,match,1285 89%,agreed
@@ -2147,14 +2147,14 @@ narsnet2018,10,6,trimethoprim-sulfamethoxazole,blood,,392 56%,missing_in_script,
 narsnet2018,10,6,trimethoprim-sulfamethoxazole,blood+pa+osbf+urine,,12821 66%,missing_in_script,12821 66%,image: table misread by script
 narsnet2018,10,6,trimethoprim-sulfamethoxazole,pa+osbf,,1128 69%,missing_in_script,1128 69%,image: table misread by script
 narsnet2018,10,6,trimethoprim-sulfamethoxazole,urine,,11301 66%,missing_in_script,11301 66%,image: table misread by script
-narsnet2018,10,6,trimethoprim/sul famethoxazole,blood,392 56%,,missing_in_image_read,392 56%,unresolved
-narsnet2018,10,6,trimethoprim/sul famethoxazole,blood+pa+osbf+urine,12821 66%,,missing_in_image_read,12821 66%,unresolved
-narsnet2018,10,6,trimethoprim/sul famethoxazole,pa+osbf,1128 69%,,missing_in_image_read,1128 69%,unresolved
-narsnet2018,10,6,trimethoprim/sul famethoxazole,urine,11301 66%,,missing_in_image_read,11301 66%,unresolved
-narsnet2018,11,7,"abbreviations: osbf, other",blood,aspirates; Sensitivity of,,missing_in_image_read,aspirates; Sensitivity of,unresolved
-narsnet2018,11,7,"abbreviations: osbf, other",blood+pa+osbf+urine,"sterile body fluids; PA, Pus",,missing_in_image_read,"sterile body fluids; PA, Pus",unresolved
-narsnet2018,11,7,"abbreviations: osbf, other",pa+osbf,is not tested using broth,,missing_in_image_read,is not tested using broth,unresolved
-narsnet2018,11,7,"abbreviations: osbf, other",urine,Klebsiella spp. against colistin,,missing_in_image_read,Klebsiella spp. against colistin,unresolved
+narsnet2018,10,6,trimethoprim/sul famethoxazole,blood,392 56%,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,10,6,trimethoprim/sul famethoxazole,blood+pa+osbf+urine,12821 66%,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,10,6,trimethoprim/sul famethoxazole,pa+osbf,1128 69%,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,10,6,trimethoprim/sul famethoxazole,urine,11301 66%,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,"abbreviations: osbf, other",blood,aspirates; Sensitivity of,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,"abbreviations: osbf, other",blood+pa+osbf+urine,"sterile body fluids; PA, Pus",,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,"abbreviations: osbf, other",pa+osbf,is not tested using broth,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,"abbreviations: osbf, other",urine,Klebsiella spp. against colistin,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,11,7,cefepime,blood,923 75%,923 75%,match,923 75%,agreed
 narsnet2018,11,7,cefepime,blood+pa+osbf+urine,3431 75%,3431 75%,match,3431 75%,agreed
 narsnet2018,11,7,cefepime,pa+osbf,1287 78%,1287 78%,match,1287 78%,agreed
@@ -2179,21 +2179,21 @@ narsnet2018,11,7,nitrofurantoin,blood,,,match,,agreed
 narsnet2018,11,7,nitrofurantoin,blood+pa+osbf+urine,4019 48%,4019 48%,match,4019 48%,agreed
 narsnet2018,11,7,nitrofurantoin,pa+osbf,,,match,,agreed
 narsnet2018,11,7,nitrofurantoin,urine,3799 46%,3799 46%,match,3799 46%,agreed
-narsnet2018,11,7,sulfamethoxazole,blood,,,missing_in_image_read,,unresolved
-narsnet2018,11,7,sulfamethoxazole,blood+pa+osbf+urine,,,missing_in_image_read,,unresolved
-narsnet2018,11,7,sulfamethoxazole,pa+osbf,,,missing_in_image_read,,unresolved
-narsnet2018,11,7,sulfamethoxazole,urine,,,missing_in_image_read,,unresolved
+narsnet2018,11,7,sulfamethoxazole,blood,,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,sulfamethoxazole,blood+pa+osbf+urine,,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,sulfamethoxazole,pa+osbf,,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,sulfamethoxazole,urine,,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,11,7,trimethoprim-sulfamethoxazole,blood,,1065 64%,missing_in_script,1065 64%,image: table misread by script
 narsnet2018,11,7,trimethoprim-sulfamethoxazole,blood+pa+osbf+urine,,5595 65%,missing_in_script,5595 65%,image: table misread by script
 narsnet2018,11,7,trimethoprim-sulfamethoxazole,pa+osbf,,1072 69%,missing_in_script,1072 69%,image: table misread by script
 narsnet2018,11,7,trimethoprim-sulfamethoxazole,urine,,3458 64%,missing_in_script,3458 64%,image: table misread by script
-narsnet2018,11,7,trimethoprim/,blood,1065 64%,,missing_in_image_read,1065 64%,unresolved
-narsnet2018,11,7,trimethoprim/,blood+pa+osbf+urine,5595 65%,,missing_in_image_read,5595 65%,unresolved
-narsnet2018,11,7,trimethoprim/,pa+osbf,1072 69%,,missing_in_image_read,1072 69%,unresolved
-narsnet2018,11,7,trimethoprim/,urine,3458 64%,,missing_in_image_read,3458 64%,unresolved
-narsnet2018,16,9,"abbreviations: osbf, other sterile body fluids;",blood,colistin is not,,missing_in_image_read,colistin is not,unresolved
-narsnet2018,16,9,"abbreviations: osbf, other sterile body fluids;",blood+pa+osbf,"Sensitivity PA, Pus aspirates;",,missing_in_image_read,"Sensitivity PA, Pus aspirates;",unresolved
-narsnet2018,16,9,"abbreviations: osbf, other sterile body fluids;",pa+osbf,of Acinetobacter spp. against,,missing_in_image_read,of Acinetobacter spp. against,unresolved
+narsnet2018,11,7,trimethoprim/,blood,1065 64%,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,trimethoprim/,blood+pa+osbf+urine,5595 65%,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,trimethoprim/,pa+osbf,1072 69%,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,11,7,trimethoprim/,urine,3458 64%,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,16,9,"abbreviations: osbf, other sterile body fluids;",blood,colistin is not,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,16,9,"abbreviations: osbf, other sterile body fluids;",blood+pa+osbf,"Sensitivity PA, Pus aspirates;",,missing_in_image_read,,discarded: script label fragment
+narsnet2018,16,9,"abbreviations: osbf, other sterile body fluids;",pa+osbf,of Acinetobacter spp. against,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,16,9,amikacin,blood,1636 61%,1636 61%,match,1636 61%,agreed
 narsnet2018,16,9,amikacin,blood+pa+osbf,3272 68%,3272 68%,match,3272 68%,agreed
 narsnet2018,16,9,amikacin,pa+osbf,1636 74%,1636 74%,match,1636 74%,agreed
@@ -2218,9 +2218,9 @@ narsnet2018,16,9,piperacillin/tazobactam,pa+osbf,1674 74%,1674 74%,match,1674 74
 narsnet2018,16,9,tetracycline,blood,300 51%,300 51%,match,300 51%,agreed
 narsnet2018,16,9,tetracycline,blood+pa+osbf,524 50%,524 50%,match,524 50%,agreed
 narsnet2018,16,9,tetracycline,pa+osbf,224 49%,224 49%,match,224 49%,agreed
-narsnet2018,7,4,"abbreviations: osbf, other sterile body fluids;",blood,,,missing_in_image_read,,unresolved
-narsnet2018,7,4,"abbreviations: osbf, other sterile body fluids;",blood+pa+osbf,"PA, Pus aspirates;",,missing_in_image_read,"PA, Pus aspirates;",unresolved
-narsnet2018,7,4,"abbreviations: osbf, other sterile body fluids;",pa+osbf,,,missing_in_image_read,,unresolved
+narsnet2018,7,4,"abbreviations: osbf, other sterile body fluids;",blood,,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,7,4,"abbreviations: osbf, other sterile body fluids;",blood+pa+osbf,"PA, Pus aspirates;",,missing_in_image_read,,discarded: script label fragment
+narsnet2018,7,4,"abbreviations: osbf, other sterile body fluids;",pa+osbf,,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,7,4,cefoxitin,blood,3962 69%,3962 69%,match,3962 69%,agreed
 narsnet2018,7,4,cefoxitin,blood+pa+osbf,10607 63%,10607 63%,match,10607 63%,agreed
 narsnet2018,7,4,cefoxitin,pa+osbf,6645 60%,6645 60%,match,6645 60%,agreed
@@ -2251,10 +2251,10 @@ narsnet2018,7,4,trimethoprim-sulfamethoxazole,pa+osbf,5614 29%,5614 29%,match,56
 narsnet2018,7,4,vancomycin,blood,3 0,3 0,match,3 0,agreed
 narsnet2018,7,4,vancomycin,blood+pa+osbf,14 0%,14 0%,match,14 0%,agreed
 narsnet2018,7,4,vancomycin,pa+osbf,11 0,11 0,match,11 0,agreed
-narsnet2018,7,5,"abbreviations: osbf, other",blood,,,missing_in_image_read,,unresolved
-narsnet2018,7,5,"abbreviations: osbf, other",blood+pa+osbf+urine,"sterile body fluids; PA,",,missing_in_image_read,"sterile body fluids; PA,",unresolved
-narsnet2018,7,5,"abbreviations: osbf, other",pa+osbf,Pus aspirates,,missing_in_image_read,Pus aspirates,unresolved
-narsnet2018,7,5,"abbreviations: osbf, other",urine,,,missing_in_image_read,,unresolved
+narsnet2018,7,5,"abbreviations: osbf, other",blood,,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,7,5,"abbreviations: osbf, other",blood+pa+osbf+urine,"sterile body fluids; PA,",,missing_in_image_read,,discarded: script label fragment
+narsnet2018,7,5,"abbreviations: osbf, other",pa+osbf,Pus aspirates,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,7,5,"abbreviations: osbf, other",urine,,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,7,5,ampicillin,blood,556 58%,556 58%,match,556 58%,agreed
 narsnet2018,7,5,ampicillin,blood+pa+osbf+urine,3447 58%,3447 58%,match,3447 58%,agreed
 narsnet2018,7,5,ampicillin,pa+osbf,536 50%,536 50%,match,536 50%,agreed
@@ -2375,10 +2375,10 @@ narsnet2019,38,9,imipenem,blood,"1,033 312 30","1,033 312 30",match,"1,033 312 3
 narsnet2019,38,9,imipenem,blood+urine+pa+osbf,"6,551 2,502 38","6,551 2,502 38",match,"6,551 2,502 38",agreed
 narsnet2019,38,9,imipenem,pa+osbf,"3,199 1,219 38","3,199 1,219 38",match,"3,199 1,219 38",agreed
 narsnet2019,38,9,imipenem,urine,"2,319 983 42","2,319 983 42",match,"2,319 983 42",agreed
-narsnet2019,38,9,piperacillin/ tazobactam,blood,"1,000 228 23",,missing_in_image_read,"1,000 228 23",unresolved
-narsnet2019,38,9,piperacillin/ tazobactam,blood+urine+pa+osbf,"6,515 2,007 31",,missing_in_image_read,"6,515 2,007 31",unresolved
-narsnet2019,38,9,piperacillin/ tazobactam,pa+osbf,"3,098 991 32",,missing_in_image_read,"3,098 991 32",unresolved
-narsnet2019,38,9,piperacillin/ tazobactam,urine,"2,417 766 32",,missing_in_image_read,"2,417 766 32",unresolved
+narsnet2019,38,9,piperacillin/ tazobactam,blood,"1,000 228 23",,missing_in_image_read,,discarded: script label fragment
+narsnet2019,38,9,piperacillin/ tazobactam,blood+urine+pa+osbf,"6,515 2,007 31",,missing_in_image_read,,discarded: script label fragment
+narsnet2019,38,9,piperacillin/ tazobactam,pa+osbf,"3,098 991 32",,missing_in_image_read,,discarded: script label fragment
+narsnet2019,38,9,piperacillin/ tazobactam,urine,"2,417 766 32",,missing_in_image_read,,discarded: script label fragment
 narsnet2019,38,9,piperacillin/tazobactam,blood,,"1,000 228 23",missing_in_script,"1,000 228 23",image: missed by script
 narsnet2019,38,9,piperacillin/tazobactam,blood+urine+pa+osbf,,"6,515 2,007 31",missing_in_script,"6,515 2,007 31",image: missed by script
 narsnet2019,38,9,piperacillin/tazobactam,pa+osbf,,"3,098 991 32",missing_in_script,"3,098 991 32",image: missed by script
@@ -2458,9 +2458,9 @@ narsnet2020,35,9,imipenem,urine,"3,346 1,008 30","3,346 1,008 30",match,"3,346 1
 narsnet2020,35,9,meropenem,blood,"1,416 754 53","1,416 754 53",match,"1,416 754 53",agreed
 narsnet2020,35,9,meropenem,pa+osbf,"1,705 731 43","1,705 731 43",match,"1,705 731 43",agreed
 narsnet2020,35,9,meropenem,urine,"1,413 394 28","1,413 394 28",match,"1,413 394 28",agreed
-narsnet2020,35,9,piperacillin/ tazobactam,blood,"2,274 1,558 69",,missing_in_image_read,"2,274 1,558 69",unresolved
-narsnet2020,35,9,piperacillin/ tazobactam,pa+osbf,"2,840 1,805 64",,missing_in_image_read,"2,840 1,805 64",unresolved
-narsnet2020,35,9,piperacillin/ tazobactam,urine,"2,354 960 41",,missing_in_image_read,"2,354 960 41",unresolved
+narsnet2020,35,9,piperacillin/ tazobactam,blood,"2,274 1,558 69",,missing_in_image_read,,discarded: script label fragment
+narsnet2020,35,9,piperacillin/ tazobactam,pa+osbf,"2,840 1,805 64",,missing_in_image_read,,discarded: script label fragment
+narsnet2020,35,9,piperacillin/ tazobactam,urine,"2,354 960 41",,missing_in_image_read,,discarded: script label fragment
 narsnet2020,35,9,piperacillin/tazobactam,blood,,"2,274 1,558 69",missing_in_script,"2,274 1,558 69",image: missed by script
 narsnet2020,35,9,piperacillin/tazobactam,pa+osbf,,"2,840 1,805 64",missing_in_script,"2,840 1,805 64",image: missed by script
 narsnet2020,35,9,piperacillin/tazobactam,urine,,"2,354 960 41",missing_in_script,"2,354 960 41",image: missed by script
@@ -2570,10 +2570,10 @@ narsnet2021,32,7,amoxicillin-clavulanate,blood,,1451 988 68,missing_in_script,14
 narsnet2021,32,7,amoxicillin-clavulanate,osbf,,300 197 66,missing_in_script,300 197 66,image: table misread by script
 narsnet2021,32,7,amoxicillin-clavulanate,pa,,2815 1887 67,missing_in_script,2815 1887 67,image: table misread by script
 narsnet2021,32,7,amoxicillin-clavulanate,urine,,3042 1754 58,missing_in_script,3042 1754 58,image: table misread by script
-narsnet2021,32,7,amoxicillin/ clavulanic acid,blood,1451 988 68,,missing_in_image_read,1451 988 68,unresolved
-narsnet2021,32,7,amoxicillin/ clavulanic acid,osbf,300 197 66,,missing_in_image_read,300 197 66,unresolved
-narsnet2021,32,7,amoxicillin/ clavulanic acid,pa,2815 1887 67,,missing_in_image_read,2815 1887 67,unresolved
-narsnet2021,32,7,amoxicillin/ clavulanic acid,urine,3042 1754 58,,missing_in_image_read,3042 1754 58,unresolved
+narsnet2021,32,7,amoxicillin/ clavulanic acid,blood,1451 988 68,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,32,7,amoxicillin/ clavulanic acid,osbf,300 197 66,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,32,7,amoxicillin/ clavulanic acid,pa,2815 1887 67,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,32,7,amoxicillin/ clavulanic acid,urine,3042 1754 58,,missing_in_image_read,,discarded: script label fragment
 narsnet2021,32,7,cefepime,blood,2658 1863 70,2658 1863 70,match,2658 1863 70,agreed
 narsnet2021,32,7,cefepime,osbf,655 421 64,655 421 64,match,655 421 64,agreed
 narsnet2021,32,7,cefepime,pa,5241 3433 66,5241 3433 66,match,5241 3433 66,agreed
@@ -2618,10 +2618,10 @@ narsnet2021,32,7,nitrofurantoin,blood,,,match,,agreed
 narsnet2021,32,7,nitrofurantoin,osbf,,,match,,agreed
 narsnet2021,32,7,nitrofurantoin,pa,,,match,,agreed
 narsnet2021,32,7,nitrofurantoin,urine,6468 2448 38,6468 2448 38,match,6468 2448 38,agreed
-narsnet2021,32,7,piperacillin/ tazobactam,blood,2809 1677 60,,missing_in_image_read,2809 1677 60,unresolved
-narsnet2021,32,7,piperacillin/ tazobactam,osbf,613 344 56,,missing_in_image_read,613 344 56,unresolved
-narsnet2021,32,7,piperacillin/ tazobactam,pa,5646 3169 56,,missing_in_image_read,5646 3169 56,unresolved
-narsnet2021,32,7,piperacillin/ tazobactam,urine,4809 1833 38,,missing_in_image_read,4809 1833 38,unresolved
+narsnet2021,32,7,piperacillin/ tazobactam,blood,2809 1677 60,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,32,7,piperacillin/ tazobactam,osbf,613 344 56,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,32,7,piperacillin/ tazobactam,pa,5646 3169 56,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,32,7,piperacillin/ tazobactam,urine,4809 1833 38,,missing_in_image_read,,discarded: script label fragment
 narsnet2021,32,7,piperacillin/tazobactam,blood,,2809 1677 60,missing_in_script,2809 1677 60,image: table misread by script
 narsnet2021,32,7,piperacillin/tazobactam,osbf,,613 344 56,missing_in_script,613 344 56,image: table misread by script
 narsnet2021,32,7,piperacillin/tazobactam,pa,,5646 3169 56,missing_in_script,5646 3169 56,image: table misread by script
@@ -2630,10 +2630,10 @@ narsnet2021,32,7,trimethoprim-sulfamethoxazole,blood,,2633 1529 58,missing_in_sc
 narsnet2021,32,7,trimethoprim-sulfamethoxazole,osbf,,631 381 60,missing_in_script,631 381 60,image: table misread by script
 narsnet2021,32,7,trimethoprim-sulfamethoxazole,pa,,5229 3131 60,missing_in_script,5229 3131 60,image: table misread by script
 narsnet2021,32,7,trimethoprim-sulfamethoxazole,urine,,6629 3775 57,missing_in_script,6629 3775 57,image: table misread by script
-narsnet2021,32,7,trimethoprim/ sulfamethoxazo le,blood,2633 1529 58,,missing_in_image_read,2633 1529 58,unresolved
-narsnet2021,32,7,trimethoprim/ sulfamethoxazo le,osbf,631 381 60,,missing_in_image_read,631 381 60,unresolved
-narsnet2021,32,7,trimethoprim/ sulfamethoxazo le,pa,5229 3131 60,,missing_in_image_read,5229 3131 60,unresolved
-narsnet2021,32,7,trimethoprim/ sulfamethoxazo le,urine,6629 3775 57,,missing_in_image_read,6629 3775 57,unresolved
+narsnet2021,32,7,trimethoprim/ sulfamethoxazo le,blood,2633 1529 58,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,32,7,trimethoprim/ sulfamethoxazo le,osbf,631 381 60,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,32,7,trimethoprim/ sulfamethoxazo le,pa,5229 3131 60,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,32,7,trimethoprim/ sulfamethoxazo le,urine,6629 3775 57,,missing_in_image_read,,discarded: script label fragment
 narsnet2021,38,10,amikacin,blood,3128 1587 51,3128 1587 51,match,3128 1587 51,agreed
 narsnet2021,38,10,amikacin,osbf,731 408 56,731 408 56,match,731 408 56,agreed
 narsnet2021,38,10,amikacin,pa,2568 1505 59,2568 1505 59,match,2568 1505 59,agreed
@@ -2670,18 +2670,18 @@ narsnet2021,38,10,minocycline,blood,2147 467 22,2147 467 22,match,2147 467 22,ag
 narsnet2021,38,10,minocycline,osbf,556 117 21,556 117 21,match,556 117 21,agreed
 narsnet2021,38,10,minocycline,pa,1379 346 25,1379 346 25,match,1379 346 25,agreed
 narsnet2021,38,10,minocycline,urine,736 161 22,736 161 22,match,736 161 22,agreed
-narsnet2021,38,10,piperacillin/ tazobactam,blood,2994 1498 50,,missing_in_image_read,2994 1498 50,unresolved
-narsnet2021,38,10,piperacillin/ tazobactam,osbf,719 393 55,,missing_in_image_read,719 393 55,unresolved
-narsnet2021,38,10,piperacillin/ tazobactam,pa,2438 1462 60,,missing_in_image_read,2438 1462 60,unresolved
-narsnet2021,38,10,piperacillin/ tazobactam,urine,1451 458 32,,missing_in_image_read,1451 458 32,unresolved
+narsnet2021,38,10,piperacillin/ tazobactam,blood,2994 1498 50,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,38,10,piperacillin/ tazobactam,osbf,719 393 55,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,38,10,piperacillin/ tazobactam,pa,2438 1462 60,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,38,10,piperacillin/ tazobactam,urine,1451 458 32,,missing_in_image_read,,discarded: script label fragment
 narsnet2021,38,10,piperacillin/tazobactam,blood,,2994 1498 50,missing_in_script,2994 1498 50,image: table misread by script
 narsnet2021,38,10,piperacillin/tazobactam,osbf,,719 393 55,missing_in_script,719 393 55,image: table misread by script
 narsnet2021,38,10,piperacillin/tazobactam,pa,,2438 1462 60,missing_in_script,2438 1462 60,image: table misread by script
 narsnet2021,38,10,piperacillin/tazobactam,urine,,1451 458 32,missing_in_script,1451 458 32,image: table misread by script
-narsnet2021,38,10,trimethopri m/ sulfamethoxa zole,blood,1942 1004 52,,missing_in_image_read,1942 1004 52,unresolved
-narsnet2021,38,10,trimethopri m/ sulfamethoxa zole,osbf,486 258 53,,missing_in_image_read,486 258 53,unresolved
-narsnet2021,38,10,trimethopri m/ sulfamethoxa zole,pa,1840 1162 63,,missing_in_image_read,1840 1162 63,unresolved
-narsnet2021,38,10,trimethopri m/ sulfamethoxa zole,urine,1118 493 44,,missing_in_image_read,1118 493 44,unresolved
+narsnet2021,38,10,trimethopri m/ sulfamethoxa zole,blood,1942 1004 52,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,38,10,trimethopri m/ sulfamethoxa zole,osbf,486 258 53,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,38,10,trimethopri m/ sulfamethoxa zole,pa,1840 1162 63,,missing_in_image_read,,discarded: script label fragment
+narsnet2021,38,10,trimethopri m/ sulfamethoxa zole,urine,1118 493 44,,missing_in_image_read,,discarded: script label fragment
 narsnet2021,38,10,trimethoprim-sulfamethoxazole,blood,,1942 1004 52,missing_in_script,1942 1004 52,image: table misread by script
 narsnet2021,38,10,trimethoprim-sulfamethoxazole,osbf,,486 258 53,missing_in_script,486 258 53,image: table misread by script
 narsnet2021,38,10,trimethoprim-sulfamethoxazole,pa,,1840 1162 63,missing_in_script,1840 1162 63,image: table misread by script
@@ -2877,10 +2877,10 @@ narsnet2022,47,8,piperacillin/ tazobactam,blood,3414 (53) 51.1-54.5,3414 (53) 51
 narsnet2022,47,8,piperacillin/ tazobactam,osbf,1012 (46) 42.8-49.0,1012 (46) 42.8-49.0,match,1012 (46) 42.8-49.0,agreed
 narsnet2022,47,8,piperacillin/ tazobactam,pa,6154 (47) 45.6-48.1,6154 (47) 45.6-48.1,match,6154 (47) 45.6-48.1,agreed
 narsnet2022,47,8,piperacillin/ tazobactam,urine,5952 (32) 30.5-32.9,5952 (32) 30.5-32.9,match,5952 (32) 30.5-32.9,agreed
-narsnet2022,47,8,tested,blood,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
-narsnet2022,47,8,tested,osbf,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
-narsnet2022,47,8,tested,pa,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
-narsnet2022,47,8,tested,urine,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
+narsnet2022,47,8,tested,blood,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,47,8,tested,osbf,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,47,8,tested,pa,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,47,8,tested,urine,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
 narsnet2022,47,8,trimethoprim-sulfamethoxazole,blood,3691 (59) 57.0-60.2,3691 (59) 57.0-60.2,match,3691 (59) 57.0-60.2,agreed
 narsnet2022,47,8,trimethoprim-sulfamethoxazole,osbf,1104 (63) 59.9-65.7,1104 (63) 59.9-65.7,match,1104 (63) 59.9-65.7,agreed
 narsnet2022,47,8,trimethoprim-sulfamethoxazole,pa,6367 (58) 57.0-59.4,6367 (58) 57.0-59.4,match,6367 (58) 57.0-59.4,agreed
@@ -2921,18 +2921,18 @@ narsnet2022,53,10,netilmicin,blood,260 (21) 16.5-26.7,260 (21) 16.5-26.7,match,2
 narsnet2022,53,10,netilmicin,osbf,109 24 16.4-33.1,109 24 16.4-33.1,match,109 24 16.4-33.1,agreed
 narsnet2022,53,10,netilmicin,pa,996 (30) 26.7-32.5,996 (30) 26.7-32.5,match,996 (30) 26.7-32.5,agreed
 narsnet2022,53,10,netilmicin,urine,520 32 28.2-36.3,520 32 28.2-36.3,match,520 32 28.2-36.3,agreed
-narsnet2022,53,10,piperacillin/ tazobactam,blood,2224 (18) 16.7-20.0,,missing_in_image_read,2224 (18) 16.7-20.0,unresolved
-narsnet2022,53,10,piperacillin/ tazobactam,osbf,1067 22 19.6-24.7,,missing_in_image_read,1067 22 19.6-24.7,unresolved
-narsnet2022,53,10,piperacillin/ tazobactam,pa,6043 (22) 21.2-23.3,,missing_in_image_read,6043 (22) 21.2-23.3,unresolved
-narsnet2022,53,10,piperacillin/ tazobactam,urine,3895 24 22.6-25.3,,missing_in_image_read,3895 24 22.6-25.3,unresolved
+narsnet2022,53,10,piperacillin/ tazobactam,blood,2224 (18) 16.7-20.0,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,53,10,piperacillin/ tazobactam,osbf,1067 22 19.6-24.7,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,53,10,piperacillin/ tazobactam,pa,6043 (22) 21.2-23.3,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,53,10,piperacillin/ tazobactam,urine,3895 24 22.6-25.3,,missing_in_image_read,,discarded: script label fragment
 narsnet2022,53,10,piperacillin/tazobactam,blood,,2224 (18) 16.7-20.0,missing_in_script,2224 (18) 16.7-20.0,image: missed by script
 narsnet2022,53,10,piperacillin/tazobactam,osbf,,1067 22 19.6-24.7,missing_in_script,1067 22 19.6-24.7,image: missed by script
 narsnet2022,53,10,piperacillin/tazobactam,pa,,6043 (22) 21.2-23.3,missing_in_script,6043 (22) 21.2-23.3,image: missed by script
 narsnet2022,53,10,piperacillin/tazobactam,urine,,3895 24 22.6-25.3,missing_in_script,3895 24 22.6-25.3,image: missed by script
-narsnet2022,53,10,tested,blood,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
-narsnet2022,53,10,tested,osbf,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
-narsnet2022,53,10,tested,pa,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
-narsnet2022,53,10,tested,urine,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
+narsnet2022,53,10,tested,blood,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,53,10,tested,osbf,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,53,10,tested,pa,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,53,10,tested,urine,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
 narsnet2022,56,11,amikacin,blood,4086 (58) 56.5-59.5,4086 (58) 56.5-59.5,match,4086 (58) 56.5-59.5,agreed
 narsnet2022,56,11,amikacin,osbf,1107 (64) 60.9-66.6,1107 (64) 60.9-66.6,match,1107 (64) 60.9-66.6,agreed
 narsnet2022,56,11,amikacin,pa,3132 (67) 65.2-68.5,3132 (67) 65.2-68.5,match,3132 (67) 65.2-68.5,agreed
@@ -2965,18 +2965,18 @@ narsnet2022,56,11,meropenem,blood,1513 (56) 53.4-58.5,1513 (56) 53.4-58.5,match,
 narsnet2022,56,11,meropenem,osbf,496 (63) 58.3-66.9,496 (63) 58.3-66.9,match,496 (63) 58.3-66.9,agreed
 narsnet2022,56,11,meropenem,pa,1632 (58) 55.5-60.4,1632 (58) 55.5-60.4,match,1632 (58) 55.5-60.4,agreed
 narsnet2022,56,11,meropenem,urine,609 (35) 31.7-39.4,609 (35) 31.7-39.4,match,609 (35) 31.7-39.4,agreed
-narsnet2022,56,11,piperacillin/ tazobactam,blood,4235 (55) 53.6-56.7,,missing_in_image_read,4235 (55) 53.6-56.7,unresolved
-narsnet2022,56,11,piperacillin/ tazobactam,osbf,1136 (59) 56.5-62.3,,missing_in_image_read,1136 (59) 56.5-62.3,unresolved
-narsnet2022,56,11,piperacillin/ tazobactam,pa,3093 (66) 64.1-67.5,,missing_in_image_read,3093 (66) 64.1-67.5,unresolved
-narsnet2022,56,11,piperacillin/ tazobactam,urine,1835 (37) 34.6-39.1,,missing_in_image_read,1835 (37) 34.6-39.1,unresolved
+narsnet2022,56,11,piperacillin/ tazobactam,blood,4235 (55) 53.6-56.7,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,56,11,piperacillin/ tazobactam,osbf,1136 (59) 56.5-62.3,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,56,11,piperacillin/ tazobactam,pa,3093 (66) 64.1-67.5,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,56,11,piperacillin/ tazobactam,urine,1835 (37) 34.6-39.1,,missing_in_image_read,,discarded: script label fragment
 narsnet2022,56,11,piperacillin/tazobactam,blood,,4235 (55) 53.6-56.7,missing_in_script,4235 (55) 53.6-56.7,image: missed by script
 narsnet2022,56,11,piperacillin/tazobactam,osbf,,1136 (59) 56.5-62.3,missing_in_script,1136 (59) 56.5-62.3,image: missed by script
 narsnet2022,56,11,piperacillin/tazobactam,pa,,3093 (66) 64.1-67.5,missing_in_script,3093 (66) 64.1-67.5,image: missed by script
 narsnet2022,56,11,piperacillin/tazobactam,urine,,1835 (37) 34.6-39.1,missing_in_script,1835 (37) 34.6-39.1,image: missed by script
-narsnet2022,56,11,tested,blood,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
-narsnet2022,56,11,tested,osbf,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
-narsnet2022,56,11,tested,pa,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
-narsnet2022,56,11,tested,urine,(%R) 95 % CI Tested,,missing_in_image_read,(%R) 95 % CI Tested,unresolved
+narsnet2022,56,11,tested,blood,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,56,11,tested,osbf,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,56,11,tested,pa,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2022,56,11,tested,urine,(%R) 95 % CI Tested,,missing_in_image_read,,discarded: script label fragment
 narsnet2022,56,11,trimethoprim-sulfamethoxazole,blood,2661 (54) 52.5-56.3,2661 (54) 52.5-56.3,match,2661 (54) 52.5-56.3,agreed
 narsnet2022,56,11,trimethoprim-sulfamethoxazole,osbf,855 (60) 56.7-63.4,855 (60) 56.7-63.4,match,855 (60) 56.7-63.4,agreed
 narsnet2022,56,11,trimethoprim-sulfamethoxazole,pa,2235 (68) 66.0-69.9,2235 (68) 66.0-69.9,match,2235 (68) 66.0-69.9,agreed
@@ -3216,22 +3216,22 @@ narsnet2023,47,11,netilmicin,blood,835 24 21.2-27.1,835 24 21.2-27.1,match,835 2
 narsnet2023,47,11,netilmicin,osbf,404 27 22.8-31.6,404 27 22.8-31.6,match,404 27 22.8-31.6,agreed
 narsnet2023,47,11,netilmicin,pa,2035 32 30.2-34.3,2035 32 30.2-34.3,match,2035 32 30.2-34.3,agreed
 narsnet2023,47,11,netilmicin,urine,1408 42 39.4-44.6,1408 42 39.4-44.6,match,1408 42 39.4-44.6,agreed
-narsnet2023,47,11,piperacillin/,blood,2687 22 20.3-23.5,,missing_in_image_read,2687 22 20.3-23.5,unresolved
-narsnet2023,47,11,piperacillin/,osbf,1097 20 17.7-22.5,,missing_in_image_read,1097 20 17.7-22.5,unresolved
-narsnet2023,47,11,piperacillin/,pa,5741 25 24.4-26.6,,missing_in_image_read,5741 25 24.4-26.6,unresolved
-narsnet2023,47,11,piperacillin/,urine,4214 28 26.4-29.1,,missing_in_image_read,4214 28 26.4-29.1,unresolved
+narsnet2023,47,11,piperacillin/,blood,2687 22 20.3-23.5,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,piperacillin/,osbf,1097 20 17.7-22.5,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,piperacillin/,pa,5741 25 24.4-26.6,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,piperacillin/,urine,4214 28 26.4-29.1,,missing_in_image_read,,discarded: script label fragment
 narsnet2023,47,11,piperacillin/ tazobactam,blood,,2687 22 20.3-23.5,missing_in_script,2687 22 20.3-23.5,image: table misread by script
 narsnet2023,47,11,piperacillin/ tazobactam,osbf,,1097 20 17.7-22.5,missing_in_script,1097 20 17.7-22.5,image: table misread by script
 narsnet2023,47,11,piperacillin/ tazobactam,pa,,5741 25 24.4-26.6,missing_in_script,5741 25 24.4-26.6,image: table misread by script
 narsnet2023,47,11,piperacillin/ tazobactam,urine,,4214 28 26.4-29.1,missing_in_script,4214 28 26.4-29.1,image: table misread by script
-narsnet2023,47,11,tazobactam,blood,,,missing_in_image_read,,unresolved
-narsnet2023,47,11,tazobactam,osbf,,,missing_in_image_read,,unresolved
-narsnet2023,47,11,tazobactam,pa,,,missing_in_image_read,,unresolved
-narsnet2023,47,11,tazobactam,urine,,,missing_in_image_read,,unresolved
-narsnet2023,47,11,tested,blood,Tested,,missing_in_image_read,Tested,unresolved
-narsnet2023,47,11,tested,osbf,Tested,,missing_in_image_read,Tested,unresolved
-narsnet2023,47,11,tested,pa,Tested,,missing_in_image_read,Tested,unresolved
-narsnet2023,47,11,tested,urine,Tested,,missing_in_image_read,Tested,unresolved
+narsnet2023,47,11,tazobactam,blood,,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,tazobactam,osbf,,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,tazobactam,pa,,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,tazobactam,urine,,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,tested,blood,Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,tested,osbf,Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,tested,pa,Tested,,missing_in_image_read,,discarded: script label fragment
+narsnet2023,47,11,tested,urine,Tested,,missing_in_image_read,,discarded: script label fragment
 narsnet2023,50,12,amikacin,blood,5838 60 58.8-61.3,5838 60 58.8-61.3,match,5838 60 58.8-61.3,agreed
 narsnet2023,50,12,amikacin,osbf,1664 64 61.1-65.8,1664 64 61.1-65.8,match,1664 64 61.1-65.8,agreed
 narsnet2023,50,12,amikacin,pa,3331 68 66.9-70.0,3331 68 66.9-70.0,match,3331 68 66.9-70.0,agreed

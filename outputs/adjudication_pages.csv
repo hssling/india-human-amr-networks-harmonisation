@@ -1,0 +1,15 @@
+source_id,pdf_page,image,cells
+amrsn2019,68,data_local/second_read/pages/amrsn2019_p068.png,66
+amrsn2021,61,data_local/second_read/pages/amrsn2021_p061.png,13
+amrsn2023,100,data_local/second_read/pages/amrsn2023_p100.png,21
+amrsn2023,101,data_local/second_read/pages/amrsn2023_p101.png,7
+amrsn2024,149,data_local/second_read/pages/amrsn2024_p149.png,43
+narsnet2018,10,data_local/second_read/pages/narsnet2018_p010.png,4
+narsnet2018,11,data_local/second_read/pages/narsnet2018_p011.png,4
+narsnet2019,38,data_local/second_read/pages/narsnet2019_p038.png,4
+narsnet2020,35,data_local/second_read/pages/narsnet2020_p035.png,3
+narsnet2021,32,data_local/second_read/pages/narsnet2021_p032.png,12
+narsnet2021,38,data_local/second_read/pages/narsnet2021_p038.png,8
+narsnet2022,53,data_local/second_read/pages/narsnet2022_p053.png,4
+narsnet2022,56,data_local/second_read/pages/narsnet2022_p056.png,4
+narsnet2023,47,data_local/second_read/pages/narsnet2023_p047.png,4

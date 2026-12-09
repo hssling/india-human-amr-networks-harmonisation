@@ -39,3 +39,8 @@ def test_isolated_disagreement_is_unresolved_and_missing_in_script_takes_image()
 def test_script_only_row_with_values_in_label_is_discarded():
     r = resolve(comp([("a", "1", "1", "amikacin 616/850 (72.5)", "blood", "2729/3493", None, "missing_in_image_read")]))
     assert r.iloc[0]["resolution"] == "discarded: script row label held values"
+
+
+def test_script_only_cell_under_a_label_fragment_is_discarded():
+    r = resolve(comp([("a", "1", "2.6", "ciprofloxaci", "year-2017", "1028/5368", None, "missing_in_image_read")]))
+    assert r.iloc[0]["resolution"] == "discarded: script label fragment"
