@@ -2,7 +2,7 @@
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** v0.1.0 = pre-registration (analysis plan frozen 9 Dec 2026, `docs/ANALYSIS_PLAN.md`).
+**Status:** v1.0.0 = analysis complete (10 Dec 2026): extraction, two-read verification, author check, analyses G1-G6 and sensitivity analyses, figures and tables. v0.1.0 = pre-registration (analysis plan frozen 9 Dec 2026, `docs/ANALYSIS_PLAN.md`); every later change is in `docs/DEVIATIONS.md`.
 
 Pre-registration DOI (v0.1.0): https://doi.org/10.5281/zenodo.25017921 (all versions: https://doi.org/10.5281/zenodo.25017920). The analysis plan is released here before any outcome is analysed; that
 release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases.

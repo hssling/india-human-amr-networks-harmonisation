@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
 title: "One country, two resistance figures? A pre-registered comparison of India's two national antimicrobial resistance surveillance networks and its reports to WHO GLASS"
 type: software
-version: "0.1.0"
-date-released: "2026-12-09"
+version: "1.0.0"
+date-released: "2026-12-10"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
