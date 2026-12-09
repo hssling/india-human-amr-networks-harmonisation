@@ -70,10 +70,10 @@ def amrsn_cells(values: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def _r_interval(r) -> tuple[Fraction, Fraction, int]:
+def _r_interval(r, use_counts: bool = True) -> tuple[Fraction, Fraction, int]:
     n = int(_num(r["n_tested"]))
     k = _num(r.get("n_r"))
-    if k is not None:
+    if k is not None and (use_counts or _num(r.get("pct_r_printed")) is None):
         v = Fraction(100 * int(k), n)
         return v, v, n
     lo, hi = count_interval(n, _num(r["pct_r_printed"]), int(_num(r["pct_decimals"]) or 0))
@@ -81,13 +81,14 @@ def _r_interval(r) -> tuple[Fraction, Fraction, int]:
     return a, b, n
 
 
-def narsnet_cells(values: pd.DataFrame) -> pd.DataFrame:
+def narsnet_cells(values: pd.DataFrame, use_counts: bool = True) -> pd.DataFrame:
+    """use_counts=False is sensitivity analysis S6 (DEV-4): printed %R instead of the printed resistant count."""
     df = _prep(values[values["network"] == "narsnet"])
     df = df[df["n_tested"].map(lambda x: (_num(x) or 0) > 0)]
     rows = []
     for key, g in df.groupby(KEY):
         r = g.sort_values(["restated", "table_no"]).iloc[0]
-        lo, hi, n = _r_interval(r)
+        lo, hi, n = _r_interval(r, use_counts)
         rows.append(dict(zip(KEY, key)) | {"n_tested": n, "r_lo": lo, "r_hi": hi, "basis": "printed",
                                           "restated": bool(r["restated"]), "flag": r.get("flag", ""),
                                           "source": f"{r['source_id']} p{r['pdf_page']} T{r['table_no']}"})
@@ -108,7 +109,7 @@ def narsnet_cells(values: pd.DataFrame) -> pd.DataFrame:
             r = src[src["matched_specimen"] == s].sort_values(["restated", "table_no"]).iloc[0]
             k = _num(r.get("n_r"))
             n = int(_num(r["n_tested"]))
-            spec.append(("count", int(k), n) if k is not None
+            spec.append(("count", int(k), n) if k is not None and use_counts
                         else ("pct", _num(r["pct_r_printed"]), int(_num(r["pct_decimals"]) or 0), n))
         lo, hi = pooled_parts(spec)
         extra.append({"organism": org, "antibiotic": abx, "matched_specimen": "non-urine non-faecal",
@@ -147,4 +148,27 @@ def match_cells(nar: pd.DataFrame, amr: pd.DataFrame) -> pd.DataFrame:
                          "basis_narsnet": n["basis"], "basis_amrsn": a["basis"],
                          "source_narsnet": n["source"], "source_amrsn": a["source"],
                          "flag": "; ".join(x for x in (str(n["flag"]), str(a["flag"])) if x and x != "nan")})
+    return pd.DataFrame(rows)
+
+
+def restatements(values: pd.DataFrame) -> pd.DataFrame:
+    """G5: AMRSN cells published for a data year in that year's report and again in a later report (trend tables).
+    `changed` = the susceptible or tested count differs (counts are exact, so any difference is a restatement)."""
+    df = _prep(values[values["network"] == "amrsn"])
+    df = df[df["n_tested"].map(lambda x: (_num(x) or 0) > 0)]
+    key = KEY + ["location"]
+    rows = []
+    for k, g in df.groupby(key):
+        first = g[~g["restated"]]
+        later = g[g["restated"]]
+        if first.empty or later.empty:
+            continue
+        f = first.iloc[0]
+        for _, r in later.iterrows():
+            a = (int(_num(f["n_s"])), int(_num(f["n_tested"])))
+            b = (int(_num(r["n_s"])), int(_num(r["n_tested"])))
+            rows.append(dict(zip(key, k)) | {"first_report": int(f["report_year"]), "later_report": int(r["report_year"]),
+                                             "first_n_s": a[0], "first_n": a[1], "later_n_s": b[0], "later_n": b[1],
+                                             "changed": a != b,
+                                             "diff_pct_s": round(100 * b[0] / b[1] - 100 * a[0] / a[1], 2)})
     return pd.DataFrame(rows)

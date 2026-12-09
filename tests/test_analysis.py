@@ -62,3 +62,26 @@ def test_match_cells_pairs_and_classes():
     e = m.loc["Escherichia coli"]
     assert e["pair_type"] == "direct" and e["class"] == "R_exceeds_NS"
     assert e["diff_pp"] == pytest.approx(10 - 30)
+
+
+def test_s6_uses_printed_percent_instead_of_counts():
+    df = pd.DataFrame([v("narsnet", "Escherichia coli", "cefotaxime", "blood", 2021, n=1380, n_r=797, pct=77)])
+    primary = narsnet_cells(df).iloc[0]
+    s6 = narsnet_cells(df, use_counts=False).iloc[0]
+    assert primary["r_lo"] == primary["r_hi"] == Fraction(79700, 1380)
+    assert s6["r_lo"] < 77 < s6["r_hi"]
+
+
+def test_g5_restatements_detects_changed_counts():
+    from hnet.analysis import restatements
+    df = pd.DataFrame([
+        v("amrsn", "Escherichia coli", "amikacin", "urine", 2022, location="Total", n_s=900, n=1000),
+        v("amrsn", "Escherichia coli", "amikacin", "urine", 2022, location="Total", n_s=905, n=1010,
+          report_year=2024, restated=True),
+        v("amrsn", "Escherichia coli", "meropenem", "urine", 2022, location="Total", n_s=50, n=100),
+        v("amrsn", "Escherichia coli", "meropenem", "urine", 2022, location="Total", n_s=50, n=100,
+          report_year=2024, restated=True),
+    ])
+    out = restatements(df).set_index("antibiotic")
+    assert bool(out.loc["amikacin", "changed"]) and not bool(out.loc["meropenem", "changed"])
+    assert out.loc["amikacin", "later_report"] == 2024
