@@ -55,3 +55,21 @@ Table 8 (E. coli); AMRSN Tables 2.7 (E. coli, blood), 2.11 (E. coli, urine), 3.6
 
 Rule carried into the analysis plan: a cell the script cannot read is never imputed; it is read from the page image
 by the second-read method and enters the author's check.
+
+## Second read (Task 6)
+
+Four key 2023 tables were transcribed independently from 200-dpi page images by Claude Opus (`claude-opus-5-5`, one
+page per call, prompt `docs/SECOND_READ_PROMPT.md`, no access to the PDF or the script output) and compared with the
+word-position extraction (`hnet.second_read.compare_reads`, `outputs/pilot2023_second_read_comparison.csv`):
+
+| Table | Cells | Match |
+|---|---|---|
+| NARS-Net 2023 Table 6 (S. aureus) | 27 | 27 |
+| NARS-Net 2023 Table 8 (E. coli) | 68 | 68 |
+| AMRSN 2023 Table 2.7 (E. coli, blood) | 36 | 36 |
+| AMRSN 2023 Table 7.5 (staphylococci, blood) | 44 | 44 |
+| Total | 175 | 175 (100%) |
+
+Points the image reader raised, kept as printed: NARS-Net marks cells outside its panel with lowercase "x" and once
+with capital "X" (both parse as `not_tested`); NARS-Net 2023 Table 8 Doxycycline/Blood is blank and unshaded rather
+than marked x (also `not_tested`; the distinction is recorded in `cell_raw`).
