@@ -1,0 +1,6 @@
+narsnet_group,amrsn_group,matched_specimen,pair_type
+urine,urine,urine,direct
+blood,blood,blood,direct
+stool,faeces,faeces,direct
+blood+pus/aspirate+other sterile body fluids,all specimens except urine and faeces,non-urine non-faecal,constructed
+PA,pus/exudates,pus,constructed

@@ -1,0 +1,42 @@
+{
+  "g2_report_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "g2_proceeds": true,
+  "g3_years": {
+    "ecoli_3gc_blood": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "mrsa_blood": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  "g3_icu_only": {
+    "ecoli_3gc_blood": [],
+    "mrsa_blood": []
+  },
+  "g3_not_reconstructable": {
+    "ecoli_3gc_blood": [],
+    "mrsa_blood": [
+      2017
+    ]
+  }
+}
