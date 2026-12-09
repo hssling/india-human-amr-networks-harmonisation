@@ -1,0 +1,16 @@
+dimension,AMRSN value_2024,NARS-Net value_2024,AMRSN page_2024,NARS-Net page_2024,AMRSN reports_stating,NARS-Net reports_stating
+Governance,"ICMR-supported network (AMRSN) since 2013; Division of Descriptive Research, ICMR",NCDC coordinates the National Programme on AMR Containment (initiated 2013),5,15,6/6,9/9
+Sites,21 regional centres (RCs),"54 bacterial and 28 fungal reporting sites (network 60 labs, March 2025)",69,13,6/6,9/9
+Level of care,tertiary care hospitals,tertiary healthcare facilities,5,15,5/6,9/9
+Public/private sector,both public and private sector,not stated,69,,5/6,6/9
+Specimen groups,"blood, urine, lower respiratory tract, superficial infection, deep infection, CSF, sterile sites, faeces, others","blood, urine, pus aspirate, other sterile body fluids (defined list), stool; Candida from blood",12,16,6/6,9/9
+Patient location strata,"OPD, ward, ICU","inpatient, outpatient, ICU, emergency",12,22,6/6,9/9
+Breakpoint standard and edition,CLSI cited for interpretive cut-offs; edition not stated,CLSI M100 34th edition (2024),118,18,6/6,8/9
+Metric published,% susceptible (S% = sensitive/tested),"%R with number tested and 95% CI, by specimen; location-type figures; trends",4,25,6/6,9/9
+Intermediate/SDD handling,colistin shown as % intermediate; general rule not stated,not stated,57,,6/6,0/9
+Deduplication rule,not stated,first AST result per patient per specimen type per pathogen,,18,0/6,9/9
+Denominators,isolates tested per drug (sensitive/tested); RC-wise analysis only with at least 30 tested,number tested per antibiotic,69,25,6/6,9/9
+Confidence intervals,not stated,95% CI for %R (method not stated),,24,0/6,4/9
+Data system,ICMR data management team; system not named,WHONET 2024,205,18,6/6,9/9
+Data beyond the PDF report,not stated,annual report and semi-annual bulletins on NCDC website,,16,0/6,7/9
+Stated role in WHO GLASS,not stated,network data submitted annually by NCDC to WHO-GLASS since 2018,,16,0/6,8/9
