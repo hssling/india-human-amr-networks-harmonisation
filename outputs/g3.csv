@@ -1,0 +1,39 @@
+indicator,year,sdg,sdg_numeric,antibiotic,candidate,outcome,lo,hi,n,S3_wider,S4_numeric,source
+AMR_INFECT_ECOLI,2017,75.1,75.11,ceftriaxone,none,not reconstructable from published data,,,,,,
+AMR_INFECT_ECOLI,2017,75.1,75.11,cefotaxime,none,not reconstructable from published data,,,,,,
+AMR_INFECT_ECOLI,2018,78.8,78.83,ceftriaxone,none,not reconstructable from published data,,,,,,
+AMR_INFECT_ECOLI,2018,78.8,78.83,cefotaxime,NARS-Net,does not reproduce,83.6,84.4,500.0,does not reproduce,does not reproduce,narsnet2018 p10 T6
+AMR_INFECT_ECOLI,2019,80.8,80.81,ceftriaxone,none,not reconstructable from published data,,,,,,
+AMR_INFECT_ECOLI,2019,80.8,80.81,cefotaxime,NARS-Net,does not reproduce,81.6504854368932,81.6504854368932,1030.0,does not reproduce,does not reproduce,narsnet2019 p29 T6
+AMR_INFECT_ECOLI,2020,86.8,86.81,ceftriaxone,none,not reconstructable from published data,,,,,,
+AMR_INFECT_ECOLI,2020,86.8,86.81,cefotaxime,NARS-Net,does not reproduce,79.65895249695494,79.65895249695494,821.0,does not reproduce,does not reproduce,narsnet2020 p33 T8
+AMR_INFECT_ECOLI,2021,77.6,77.59,ceftriaxone,none,not reconstructable from published data,,,,,,
+AMR_INFECT_ECOLI,2021,77.6,77.59,cefotaxime,NARS-Net,does not reproduce,57.7536231884058,57.7536231884058,1380.0,does not reproduce,does not reproduce,narsnet2021 p29 T6
+AMR_INFECT_ECOLI,2022,77.5,77.53,ceftriaxone,AMRSN (upper bound),consistent with (upper bound),,78.02547770700637,942.0,,consistent with (upper bound),amrsn2022 p56 T2.7
+AMR_INFECT_ECOLI,2022,77.5,77.53,cefotaxime,NARS-Net,does not reproduce,75.53304904051173,76.49253731343283,1876.0,does not reproduce,does not reproduce,narsnet2022 p44 T7
+AMR_INFECT_ECOLI,2023,80.1,80.1,ceftriaxone,NARS-Net,reproduces,79.53321364452424,80.43087971274686,1114.0,reproduces,reproduces,narsnet2023 p38 T8
+AMR_INFECT_ECOLI,2023,80.1,80.1,ceftriaxone,AMRSN (upper bound),excludes,,78.07361002349256,1277.0,,excludes,amrsn2023 p60 T2.7
+AMR_INFECT_ECOLI,2023,80.1,80.1,ceftriaxone,pooled,does not reproduce,37.055625261396905,79.17189460476789,2391.0,,,narsnet2023 p38 T8; amrsn2023 p60 T2.7
+AMR_INFECT_ECOLI,2023,80.1,80.1,cefotaxime,NARS-Net,does not reproduce,81.52064451158107,82.4773413897281,1986.0,does not reproduce,does not reproduce,narsnet2023 p38 T8
+AMR_INFECT_MRSA,2017,52.5,52.5,cefoxitin,none,not reconstructable from published data,,,,,,
+AMR_INFECT_MRSA,2017,52.5,52.5,oxacillin,none,not reconstructable from published data,,,,,,
+AMR_INFECT_MRSA,2018,63.1,63.1,cefoxitin,NARS-Net,does not reproduce,68.5007571933367,69.48510853104493,3962.0,does not reproduce,does not reproduce,narsnet2018 p7 T4
+AMR_INFECT_MRSA,2018,63.1,63.1,oxacillin,none,not reconstructable from published data,,,,,,
+AMR_INFECT_MRSA,2019,60.6,60.61,cefoxitin,NARS-Net,does not reproduce,65.90353411869305,65.90353411869305,4499.0,does not reproduce,does not reproduce,narsnet2019 p24 T4
+AMR_INFECT_MRSA,2019,60.6,60.61,oxacillin,none,not reconstructable from published data,,,,,,
+AMR_INFECT_MRSA,2020,64.7,64.66,cefoxitin,NARS-Net,does not reproduce,63.534246575342465,63.534246575342465,3650.0,does not reproduce,does not reproduce,narsnet2020 p25 T5
+AMR_INFECT_MRSA,2020,64.7,64.66,cefoxitin,AMRSN (upper bound),excludes,,45.597775718257644,1079.0,,excludes,amrsn2020 p147 T7.5
+AMR_INFECT_MRSA,2020,64.7,64.66,cefoxitin,pooled,does not reproduce,49.03785155423979,59.44174244026221,4729.0,,,narsnet2020 p25 T5; amrsn2020 p147 T7.5
+AMR_INFECT_MRSA,2020,64.7,64.66,oxacillin,AMRSN (upper bound),excludes,,36.48208469055375,307.0,,excludes,amrsn2020 p147 T7.5
+AMR_INFECT_MRSA,2021,55.7,55.67,cefoxitin,NARS-Net,does not reproduce,59.276485788113696,59.276485788113696,5805.0,does not reproduce,does not reproduce,narsnet2021 p24 T4
+AMR_INFECT_MRSA,2021,55.7,55.67,cefoxitin,AMRSN (upper bound),excludes,,47.427293064876956,1341.0,,excludes,amrsn2021 p107 T4.5
+AMR_INFECT_MRSA,2021,55.7,55.67,cefoxitin,pooled,reproduces,48.15281276238455,57.0528967254408,7146.0,,,narsnet2021 p24 T4; amrsn2021 p107 T4.5
+AMR_INFECT_MRSA,2021,55.7,55.67,oxacillin,AMRSN (upper bound),excludes,,27.923211169284468,573.0,,excludes,amrsn2021 p107 T4.5
+AMR_INFECT_MRSA,2022,54.9,54.85,cefoxitin,NARS-Net,does not reproduce,58.501138154438806,59.499212046926985,5711.0,does not reproduce,does not reproduce,narsnet2022 p36 T5
+AMR_INFECT_MRSA,2022,54.9,54.85,cefoxitin,AMRSN (upper bound),excludes,,47.0,1400.0,,excludes,amrsn2022 p153 T6.5
+AMR_INFECT_MRSA,2022,54.9,54.85,cefoxitin,pooled,reproduces,46.983546617915906,57.03839122486289,7111.0,,,narsnet2022 p36 T5; amrsn2022 p153 T6.5
+AMR_INFECT_MRSA,2022,54.9,54.85,oxacillin,AMRSN (upper bound),excludes,,39.02439024390244,738.0,,excludes,amrsn2022 p153 T6.5
+AMR_INFECT_MRSA,2023,53.6,53.58,cefoxitin,NARS-Net,does not reproduce,54.51740855002203,55.48699867783164,4538.0,does not reproduce,does not reproduce,narsnet2023 p30 T6
+AMR_INFECT_MRSA,2023,53.6,53.58,cefoxitin,AMRSN (upper bound),excludes,,47.731239092495635,1146.0,,excludes,amrsn2023 p172 T7.5
+AMR_INFECT_MRSA,2023,53.6,53.58,cefoxitin,pooled,reproduces,43.525686136523575,53.92329345531316,5684.0,,,narsnet2023 p30 T6; amrsn2023 p172 T7.5
+AMR_INFECT_MRSA,2023,53.6,53.58,oxacillin,AMRSN (upper bound),consistent with (upper bound),,57.624633431085044,682.0,,consistent with (upper bound),amrsn2023 p172 T7.5
