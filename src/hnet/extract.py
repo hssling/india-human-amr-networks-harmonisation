@@ -13,7 +13,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from hnet.cells import parse_amrsn, parse_narsnet
+from hnet.cells import label_has_values, parse_amrsn, parse_narsnet
 
 ANCHOR = re.compile(r"^(Blood|PA|OSBF|Urine|Stool|CSF|Pus|Other|OPD|Ward|ICU|Total|Year-?\d{4}|MSSA|MRSA|CoNS|aureus)$",
                     re.I)
@@ -133,6 +133,8 @@ def extract_table(pdf: Path, pdf_page: int, table_no: str, network: str, source_
             ws = sorted(cells[lab], key=lambda w: (round((w[1] + w[3]) / 2), w[0]))
             raw = " ".join(w[4] for w in ws)
             p = parse(raw)
+            if label_has_values(r["label"]):
+                p["flag"] = "; ".join(x for x in (p["flag"], "extraction: row label holds value tokens") if x)
             out.append({"source_id": source_id or Path(pdf).stem, "pdf_page": pdf_page, "table_no": table_no,
                         "row_label": r["label"], "column_label": lab, "cell_raw": raw, "status": p["status"],
                         "flag": p["flag"], **{k: v for k, v in p.items() if k not in ("status", "flag")}})

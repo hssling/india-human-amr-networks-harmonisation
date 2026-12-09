@@ -11,15 +11,22 @@ NARS-Net bulletins 2023-2026 and AMRSN 2019-2024. Lessons built into the code (e
 - NARS-Net 2023 separates caption and title with a hyphen ("Table 8- Resistance profile ..."); 2024 uses a colon.
 - Contents pages ("List of Tables") list bare "Table N" lines; they are skipped.
 - Sentences that mention a table ("Table 6.8 summarizes ...") are not captions.
-- NARS-Net 2017-2021 publish much of their resistance data as labelled charts and narrative percentages, so figure
-  captions are inventoried too (`kind = figure`); tables with counts start in 2022.
+- NARS-Net 2017-2021 publish much of their resistance data as charts and narrative percentages, so figure captions
+  are inventoried too (`kind = figure`). NARS-Net 2018-2021 tables do print counts, in a third layout (number tested,
+  number resistant, %R, with thousands commas); correction after the final review: the first version of this note
+  said tables with counts start in 2022. Parsing that layout is Phase 2 work.
 
 ## Extraction (`src/04_extract.py --year 2023`)
 
 | Report | Tables tried | Cells | Unparsed cells | Flagged cells |
 |---|---|---|---|---|
 | NARS-Net 2023 | 7 | 303 | 11 | 0 |
-| AMRSN 2023 | 128 | 2,635 | 611 | 79 |
+| AMRSN 2023 | 128 | 2,635 | 642 | 248 |
+
+Figures after the final-review fixes: AMRSN cells may hold whitespace only around "/" and "(", so a stray digit is
+no longer glued into a count (it is now unparsed); 23 cells whose count exceeds the denominator are `implausible`;
+138 cells sit in rows whose label holds value tokens (flagged `extraction: row label holds value tokens`, a
+misassigned row, mostly in multi-organism tables).
 
 Of 77 national susceptibility/resistance tables (regional-centre, species-mix, carbapenem-subgroup, Candida, HAI
 and invasive-isolate tables excluded), 42 extract with no unparsed cell. Supported layouts, each pinned by cells read
@@ -34,12 +41,18 @@ The tables that matter most for the planned comparisons extract cleanly in 2023:
 Table 8 (E. coli); AMRSN Tables 2.7 (E. coli, blood), 2.11 (E. coli, urine), 3.6 and 3.17 (E. coli trends) and 7.5
 (staphylococci, blood).
 
-## Source inconsistencies found (kept and flagged, never corrected)
+## Printed-versus-computed flags (kept, never corrected)
+
+A flag means the printed percentage is not the rounding of the printed count at the printed precision. A flag is a
+candidate, not a finding: it can come from the source or from extraction, and is classed only after the page image
+is checked (Phase 2). Verified so far against the page image:
 
 - AMRSN 2023 Table 2.11, colistin: 1945/1970 printed as 99.7% (computes to 98.7%); 967/978 printed 99.6% (98.9%);
-  305/305 printed 99.6% (100%). Checked against the page image.
-- Further printed-versus-computed flags: 79 AMRSN 2023 cells in total (listed in `outputs/pilot2023_values.csv`).
-- NARS-Net 2023: E. coli from blood is N = 2,833 in Table 8 but N = 2,796 in Figure 13 (to be logged in Phase 2).
+  305/305 printed 99.6% (100%). Source inconsistency.
+
+Unverified: 65 printed-versus-computed flags in AMRSN 2023 cells (`outputs/pilot2023_values.csv`); 22 cells carry
+only the source's own asterisk (small denominator), which is not an inconsistency. Also to log in Phase 2: NARS-Net
+2023 E. coli from blood is N = 2,833 in Table 8 but N = 2,796 in Figure 13.
 
 ## Not yet supported (Phase 2 work, listed per the plan)
 

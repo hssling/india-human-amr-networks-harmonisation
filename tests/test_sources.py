@@ -125,3 +125,14 @@ def test_json_source_is_archived_as_json(tmp_path):
     assert sniff_kind(p) == "json"
     dest = ingest_local("gho_amr_infect_ecoli", p, tmp_path / "dest", "json")
     assert dest.name == "gho_amr_infect_ecoli.json"
+
+
+def test_recheck_covers_local_rows_and_detects_error_pages(tmp_path):
+    import hnet.sources as S2
+    f = tmp_path / "a.pdf"
+    f.write_bytes(b"%PDF-old")
+    reg = pd.DataFrame([{**{c: "" for c in REGISTER_COLUMNS}, "source_id": "narsnet2024", "fetch_method": "local",
+                         "url": "https://x/amr30.pdf", "local_file": str(f), "sha256": S2.sha256_file(f)}])
+    out = S2.recheck(reg, tmp_path, fetcher=lambda url: b"<!DOCTYPE html><title>Error</title>", save=True)
+    assert out.loc[0, "status"] == "error_page"
+    assert not (tmp_path / "a.cutoff.pdf").exists()

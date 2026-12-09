@@ -154,6 +154,10 @@ def recheck_items(items: pd.DataFrame, root: Path, fetcher=None, save: bool = Tr
         if data is not None:
             new = hashlib.sha256(data).hexdigest()
             status = "unchanged" if new == old else "changed"
+            head = data[:8192].lstrip(b"\xef\xbb\xbf \t\r\n").lower()
+            if status == "changed" and (head.startswith(b"<!doctype html") or head.startswith(b"<html")) \
+                    and not str(r["local_file"]).lower().endswith((".html", ".htm")):
+                status = "error_page"  # an HTML page served in place of the file: never saved as a new version
             if status == "changed" and save and str(r["local_file"]).strip():
                 rel = cutoff_copy_path(Path(str(r["local_file"])))
                 dest = Path(root) / rel
@@ -166,9 +170,10 @@ def recheck_items(items: pd.DataFrame, root: Path, fetcher=None, save: bool = Tr
 
 
 def recheck(register: pd.DataFrame, dest_dir: Path, fetcher=None, save: bool = True) -> pd.DataFrame:
-    """Re-check every `script` row of the register (`recheck_items`; a changed file's new copy is saved beside the
-    archived one). `dest_dir` is the root that relative `local_file` paths resolve against."""
-    reg = register[register["fetch_method"] == "script"]
+    """Re-check every register row that has a URL (`script` and `local` rows alike; `recheck_items`; a changed file's
+    new copy is saved beside the archived one, an HTML error page is reported as `error_page` and not saved).
+    `dest_dir` is the root that relative `local_file` paths resolve against."""
+    reg = register[(register["url"].astype(str).str.strip() != "") & (register["local_file"].astype(str) != "")]
     items = pd.DataFrame({"id": reg["source_id"], "url": reg["url"], "local_file": reg["local_file"],
                           "sha256": reg["sha256"]})
     out = recheck_items(items, Path(dest_dir), fetcher=fetcher, save=save)

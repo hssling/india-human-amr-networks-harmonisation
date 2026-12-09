@@ -1,8 +1,8 @@
 """Availability gate (design section 6, phase 0): stop rules evaluated on table structure only, before the freeze.
 
-G2 proceeds if at least 3 report-years have matched cells in both networks. G3 runs for each indicator-year
-2017-2023 where at least one network publishes blood-only inputs; AMRSN's ICU hospital-acquired BSI subset counts
-but is labelled (g3_icu_only). Other years are "not reconstructable from published data".
+G2 proceeds if at least 3 data years have matched cells in both networks. G3 runs for each indicator-year
+2017-2023 where at least one network publishes blood-only inputs with denominators (printed counts); AMRSN's ICU
+hospital-acquired BSI subset counts but is labelled (g3_icu_only). Other years are "not reconstructable from published data".
 """
 from __future__ import annotations
 
@@ -23,8 +23,11 @@ def evaluate_gate(avail: pd.DataFrame) -> dict:
     g3_years, g3_icu, g3_none = {}, {}, {}
     for ind, org in INDICATORS.items():
         sub = avail[avail["organism"] == org]
-        main = set(sub.loc[sub["blood_only_narsnet"].astype(bool) | sub["blood_only_amrsn"].astype(bool), "year"])
-        icu = set(sub.loc[sub["amrsn_icu_bsi"].astype(bool), "year"])
+        # spec section 6: blood-only inputs WITH denominators (printed counts)
+        nar = sub["blood_only_narsnet"].astype(bool) & sub["counts_narsnet"].astype(bool)
+        amr = sub["blood_only_amrsn"].astype(bool) & sub["counts_amrsn"].astype(bool)
+        main = set(sub.loc[nar | amr, "year"])
+        icu = set(sub.loc[sub["amrsn_icu_bsi"].astype(bool) & sub["counts_icu"].astype(bool), "year"])
         years = sorted(int(y) for y in (main | icu) if int(y) in SDG_YEARS)
         g3_years[ind] = years
         g3_icu[ind] = sorted(int(y) for y in icu - main if int(y) in SDG_YEARS)
@@ -41,20 +44,23 @@ _TAIL = re.compile(r"\s+(observed|obtained|isolates?|reported|to different|in th
 def clean_organisms(raw: str) -> list[str]:
     """Canonical organisms named in a caption ("E. coli and Klebsiella species obtained" -> two). Raises KeyError
     for a name not in data/organism_synonyms.csv. MRSA counts as S. aureus availability (the MRSA share is the
-    cefoxitin/oxacillin-resistant share of S. aureus)."""
+    cefoxitin/oxacillin-resistant share of S. aureus); so does a "staphylococci" table (it carries S. aureus and MRSA
+    columns). This alias is for availability only; the matching map keeps staphylococci as a group."""
     out = []
     for part in re.split(r"\s+and\s+|,\s*", str(raw).replace("*", "").strip()):
         name = _TAIL.sub("", part).strip(" ,")
         if not name:
             continue
         canon = normalise_organism(name)
-        out.append("Staphylococcus aureus" if canon == "MRSA" else canon)
+        out.append("Staphylococcus aureus" if canon in ("MRSA", "Staphylococci") else canon)
     return out
 
 
-def _matched(network: str, specimens: str) -> list[str]:
+def _matched(network: str, specimens: str, kind: str = "table") -> list[str]:
     s = str(specimens).lower()
     parts = {x.strip() for x in s.split("|")} if network == "narsnet" else {s.strip()}
+    if kind == "figure" and len(parts) > 1:
+        return []  # one chart of pooled specimens (e.g. blood + pus aspirate + OSBF) is not blood-only
     out = set()
     for x in parts:
         if x.startswith("blood"):
@@ -84,13 +90,14 @@ def availability(inv: pd.DataFrame) -> pd.DataFrame:
             continue
         years = [int(y) for y in str(r.years).split("|") if y.strip()] or [int(r.report_year)]
         for org in orgs:
-            for spec in _matched(r.network, r.specimens):
+            for spec in _matched(r.network, r.specimens, getattr(r, "kind", "table")):
                 for y in years:
                     recs.append({"organism": org, "matched_specimen": spec, "year": y, "network": r.network,
                                  "icu": bool(r.icu_bsi), "counts": str(r.has_counts) == "True",
                                  "source": f"{r.source_id}:{r.table_no}"})
     cols = ["organism", "matched_specimen", "year", "narsnet", "amrsn", "both", "blood_only_narsnet",
-            "blood_only_amrsn", "amrsn_icu_bsi", "pair_type", "counts_narsnet", "counts_amrsn", "sources"]
+            "blood_only_amrsn", "amrsn_icu_bsi", "pair_type", "counts_narsnet", "counts_amrsn", "counts_icu",
+            "sources"]
     if not recs:
         out = pd.DataFrame(columns=cols)
         out.attrs["unmapped"] = sorted(unmapped)
@@ -108,6 +115,7 @@ def availability(inv: pd.DataFrame) -> pd.DataFrame:
                      "amrsn_icu_bsi": spec == "blood" and len(icu) > 0,
                      "pair_type": "constructed" if spec in (NON_URINE, "pus") else "direct",
                      "counts_narsnet": bool(n["counts"].any()), "counts_amrsn": bool(a["counts"].any()),
+                     "counts_icu": bool(icu["counts"].any()),
                      "sources": ";".join(sorted(set(g["source"])))})
     out = pd.DataFrame(rows, columns=cols)
     out.attrs["unmapped"] = sorted(unmapped)

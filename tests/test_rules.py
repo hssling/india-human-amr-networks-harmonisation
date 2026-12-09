@@ -1,6 +1,9 @@
 import pytest
 
-from hnet.rules import classify, count_interval, pct_interval, pooled_interval, reproduces
+from fractions import Fraction
+
+from hnet.rules import (classify, count_interval, ns_interval_from_counts, ns_interval_from_pct, pct_interval,
+                        pct_only_interval, pooled_interval, pooled_parts, reproduces)
 
 
 def test_count_interval_integer_percent():
@@ -48,3 +51,23 @@ def test_classify():
 def test_count_interval_rejects_zero_tested():
     with pytest.raises(ValueError):
         count_interval(0, 50, 0)
+
+
+# ---- final review fixes (I3) --------------------------------------------------------------------------------------
+def test_identical_proportions_are_consistent_exactly():
+    r = pct_interval(1, 1, 3)
+    ns = ns_interval_from_counts(2, 3)   # 2 susceptible of 3 -> NS = 1/3
+    assert classify(r, ns) == "consistent"
+
+
+def test_ns_interval_from_printed_percent():
+    assert ns_interval_from_pct(56.8, 1) == (Fraction(4315, 100), Fraction(4325, 100))
+
+
+def test_pooled_counts_mixes_exact_and_rounded_parts():
+    # exact 30/100 and rounded 50% of 100 (49.5..50.5 -> 50..50)
+    assert pooled_parts([("count", 30, 100), ("pct", 50, 0, 100)]) == (Fraction(40), Fraction(40))
+
+
+def test_pct_only_interval_without_denominator():
+    assert pct_only_interval(86, 0) == (Fraction(855, 10), Fraction(865, 10))

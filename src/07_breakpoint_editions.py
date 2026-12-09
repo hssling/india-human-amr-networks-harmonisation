@@ -50,7 +50,7 @@ for d in sorted(p.name for p in TEXT.iterdir() if re.match(r"^(narsnet|amrsn)(20
         continue
     hit = first(d, STANDARD)
     rows.append({"source_id": d, "network": network, "report_year": year,
-                 "standard": hit[2] if hit else "not stated", "edition": "not stated",
+                 "standard": f"{hit[2]} (mentioned only)" if hit else "not stated", "edition": "not stated",
                  "quote": hit[1] if hit else "", "pdf_page": hit[0] if hit else "", "scope": ""})
 out = pd.DataFrame(rows)
 out.to_csv(REPO_ROOT / "data" / "breakpoint_editions.csv", index=False)

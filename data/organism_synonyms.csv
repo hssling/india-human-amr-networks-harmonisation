@@ -28,7 +28,7 @@ shigella species,Shigella species,genus,Shigella
 vibrio cholerae,Vibrio cholerae,species,Vibrio
 e.coli,Escherichia coli,species,Escherichia
 staph. aureus,Staphylococcus aureus,species,Staphylococcus
-staphylococci,Staphylococcus aureus,species,Staphylococcus
+staphylococci,Staphylococci,group,Staphylococcus
 salmonella typhi and paratyphi,Salmonella Typhi and Paratyphi,genus,Salmonella
 acinetobacter baumanii,Acinetobacter baumannii,species,Acinetobacter
 acinetobacter spp.,Acinetobacter species,genus,Acinetobacter

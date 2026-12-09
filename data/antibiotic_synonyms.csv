@@ -1,0 +1,57 @@
+raw,canonical
+amikacin,amikacin
+amox/clav,amoxicillin-clavulanate
+amox-clav,amoxicillin-clavulanate
+amoxicillin-clavulanate,amoxicillin-clavulanate
+amoxicillin/clavulanic acid,amoxicillin-clavulanate
+amp/sul,ampicillin-sulbactam
+ampicillin-sulbactam,ampicillin-sulbactam
+ampicillin,ampicillin
+azithromycin,azithromycin
+aztreonam,aztreonam
+cefazolin,cefazolin
+cefepime,cefepime
+cefixime,cefixime
+cefotaxime,cefotaxime
+cefoxitin,cefoxitin
+ceftazidime,ceftazidime
+ceftriaxone,ceftriaxone
+chloramphenicol,chloramphenicol
+ciprofloxacin,ciprofloxacin
+clindamycin,clindamycin
+colistin,colistin
+daptomycin,daptomycin
+doxycycline,doxycycline
+ertapenem,ertapenem
+erythromycin,erythromycin
+fosfomycin,fosfomycin
+gentamicin,gentamicin
+gentamicin hl,gentamicin high-level
+gentamicin-high,gentamicin high-level
+gentamicin_hl,gentamicin high-level
+imipenem,imipenem
+levofloxacin,levofloxacin
+linezolid,linezolid
+meropenem,meropenem
+minocycline,minocycline
+nalidixic acid,nalidixic acid
+netilmicin,netilmicin
+nitrofurantoin,nitrofurantoin
+oxacillin,oxacillin
+penicillin,penicillin
+pip/taz,piperacillin-tazobactam
+pip-taz,piperacillin-tazobactam
+piperacillin-tazobactam,piperacillin-tazobactam
+polymixin b,polymyxin B
+polymyxin b,polymyxin B
+teicoplanin,teicoplanin
+tetracycline,tetracycline
+ticarcillin-clavulanic acid,ticarcillin-clavulanate
+tigecycline,tigecycline
+tmp/smx,trimethoprim-sulfamethoxazole
+tmp-smx,trimethoprim-sulfamethoxazole
+trimethoprim-sulfamethoxazole,trimethoprim-sulfamethoxazole
+trimethoprim/sulfamethoxazole,trimethoprim-sulfamethoxazole
+co-trimoxazole,trimethoprim-sulfamethoxazole
+tobramycin,tobramycin
+vancomycin,vancomycin

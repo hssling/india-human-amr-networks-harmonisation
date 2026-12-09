@@ -3,22 +3,22 @@ narsnet2017,narsnet,2017,3,figure,F1,Figure 1. Isolation rate of priority pathog
 narsnet2017,narsnet,2017,3,figure,F2,Figure 2. Isolation rate of priority pathogen from all specimens w.r.t the type of location in,priority pathogen,all specimens w.r.t the type of location in,single,False
 narsnet2017,narsnet,2017,4,table,2,Table 2. Specimen-wise isolation of number of Priority Pathogens,number of Priority Pathogens,,specimen,False
 narsnet2017,narsnet,2017,4,figure,F3,Figure 3. Isolation of priority pathogens from various specimens,priority pathogens,,single,False
-narsnet2017,narsnet,2017,5,table,3,Table 3: Resistance (%) in Enterococcus species,Enterococcus species,,single,False
-narsnet2017,narsnet,2017,6,figure,F4,Figure 4. Resistance (%) in Enterococcus species w.r.t type of location in healthcare facility,location in healthcare facility,,single,False
-narsnet2017,narsnet,2017,6,table,4,Table 4: Resistance (%) in Staphylococcus aureus**,Staphylococcus aureus**,,single,False
-narsnet2017,narsnet,2017,7,figure,F5,Figure 5: Resistance (%) in Staphylococcus aureus w.r.t type of location in healthcare facility,location in healthcare facility,,single,False
-narsnet2017,narsnet,2017,7,table,5,Table 5: Resistance (%) in Escherichia coli,Escherichia coli,,single,False
+narsnet2017,narsnet,2017,5,table,3,Table 3: Resistance (%) in Enterococcus species,Enterococcus species,,single,True
+narsnet2017,narsnet,2017,6,figure,F4,Figure 4. Resistance (%) in Enterococcus species w.r.t type of location in healthcare facility,location in healthcare facility,,single,True
+narsnet2017,narsnet,2017,6,table,4,Table 4: Resistance (%) in Staphylococcus aureus**,Staphylococcus aureus**,,single,True
+narsnet2017,narsnet,2017,7,figure,F5,Figure 5: Resistance (%) in Staphylococcus aureus w.r.t type of location in healthcare facility,location in healthcare facility,,single,True
+narsnet2017,narsnet,2017,7,table,5,Table 5: Resistance (%) in Escherichia coli,Escherichia coli,,single,True
 narsnet2017,narsnet,2017,8,figure,F6,Figure 6. Resistance (%) in Escherichia coli w.r.t type of location in healthcare facility,location in healthcare facility,,single,False
 narsnet2017,narsnet,2017,8,figure,F7,Figure 7. Resistance in Escherichia coli isolated from blood and urine in ICU (A) and IPD,Escherichia coli,blood and urine in ICU (A) and IPD,single,False
-narsnet2017,narsnet,2017,9,table,6,Table 6: Resistance (%) in Klebsiella species,Klebsiella species,,single,False
+narsnet2017,narsnet,2017,9,table,6,Table 6: Resistance (%) in Klebsiella species,Klebsiella species,,single,True
 narsnet2017,narsnet,2017,10,figure,F8,Figure 8. Resistance (%) in Klebsiella species w.r.t type of location in healthcare facility,location in healthcare facility,,single,False
 narsnet2017,narsnet,2017,10,figure,F9,Figure 9. Resistance (%) in Escherichia coli and Klebsiella species isolated from blood (A),Escherichia coli and Klebsiella species,blood (A),single,False
 narsnet2017,narsnet,2017,11,figure,F10,Figure 10. Resistance in Klebsiella species isolated from blood and urine in ICU (A) and IPD,Klebsiella species,blood and urine in ICU (A) and IPD,single,False
 narsnet2017,narsnet,2017,11,figure,F10,Figure 10 (A),,,single,False
-narsnet2017,narsnet,2017,12,figure,F10,Figure 10 (B),,,single,False
-narsnet2017,narsnet,2017,12,table,7,Table 7: Resistance (%) in Pseudomonas species,Pseudomonas species,,single,False
-narsnet2017,narsnet,2017,13,figure,F11,Figure 11. Resistance (%) in Pseudomonas species w.r.t type of location in healthcare facility,location in healthcare facility,,single,False
-narsnet2017,narsnet,2017,13,table,8,Table 8: Resistance (%) in Acinetobacter species,Acinetobacter species,,single,False
+narsnet2017,narsnet,2017,12,figure,F10,Figure 10 (B),,,single,True
+narsnet2017,narsnet,2017,12,table,7,Table 7: Resistance (%) in Pseudomonas species,Pseudomonas species,,single,True
+narsnet2017,narsnet,2017,13,figure,F11,Figure 11. Resistance (%) in Pseudomonas species w.r.t type of location in healthcare facility,location in healthcare facility,,single,True
+narsnet2017,narsnet,2017,13,table,8,Table 8: Resistance (%) in Acinetobacter species,Acinetobacter species,,single,True
 narsnet2017,narsnet,2017,14,figure,F12,Figure 12. Resistance (%) in Acinetobacter species w.r.t type of location in healthcare facility,location in healthcare facility,,single,False
 narsnet2017,narsnet,2017,14,table,9,Table 9: Resistance (%) in Salmonella enterica serotypes Typhi and Paratyphi isolated from,Salmonella enterica serotypes Typhi and Paratyphi,,single,False
 narsnet2018,narsnet,2018,3,figure,F1,Figure 1. National AMR Surveillance Network laboratories under National Programme on AMR,,,single,False
@@ -27,8 +27,8 @@ narsnet2018,narsnet,2018,4,figure,F2,Figure 2. Specimen wise distribution of the
 narsnet2018,narsnet,2018,5,table,2,Table 2. Specimen wise isolation of the Priority Pathogens under National AMR Surveillance Network,the Priority Pathogens under National AMR Surveillance Network,,single,False
 narsnet2018,narsnet,2018,5,figure,F3,Figure 3. Patient location wise distribution of Priority pathogens reported in 2018,Priority pathogens reported in 2018,,location,False
 narsnet2018,narsnet,2018,6,table,3,Table 3. Patient location wise isolation of the Priority Pathogens under National AMR Surveillance,the Priority Pathogens under National AMR Surveillance,,location,False
-narsnet2018,narsnet,2018,7,table,4,Table 4: Resistance (%) in Staph. aureus observed in the year 2018,Staph. aureus observed in the year 2018,,single,False
-narsnet2018,narsnet,2018,7,table,5,Table 5: Resistance (%) in Enterococcus species observed in the year 2018,Enterococcus species observed in the year 2018,,single,False
+narsnet2018,narsnet,2018,7,table,4,Table 4: Resistance (%) in Staph. aureus observed in the year 2018,Staph. aureus observed in the year 2018,,single,True
+narsnet2018,narsnet,2018,7,table,5,Table 5: Resistance (%) in Enterococcus species observed in the year 2018,Enterococcus species observed in the year 2018,,single,True
 narsnet2018,narsnet,2018,8,figure,F4a,"Figure 4a. Resistance profile of Staph. aureus from blood, pus aspirates and other sterile body",Staph. aureus,"blood, pus aspirates and other sterile body",specimen,False
 narsnet2018,narsnet,2018,8,figure,F4b,Figure 4b. Resistance profile of Staph. aureus from pus aspirates and other sterile body fluids,Staph. aureus,pus aspirates and other sterile body fluids,specimen,False
 narsnet2018,narsnet,2018,9,figure,F5a,"Figure 5a. Resistance profile of Enterococcus spp. from blood, pus aspirates, other sterile body",Enterococcus spp.,"blood, pus aspirates, other sterile body",specimen,False
@@ -45,7 +45,7 @@ narsnet2018,narsnet,2018,15,table,8,Table 8: Resistance (%) in Pseudomonas speci
 narsnet2018,narsnet,2018,15,figure,F11,Figure 11. Resistance profile of Pseudomonas species obtained from different location types,Pseudomonas species obtained,,specimen,False
 narsnet2018,narsnet,2018,16,table,9,Table 9: Resistance (%) in Acinetobacter species observed in year 2018,Acinetobacter species observed in year 2018,,single,False
 narsnet2018,narsnet,2018,16,figure,F12,Figure 12. Resistance profile of Acinetobacter species obtained from different location types,Acinetobacter species obtained,,specimen,False
-narsnet2018,narsnet,2018,17,table,10,Table 10: Resistance (%) in Salmonella enterica serotypes Typhi and Paratyphi isolated from,Salmonella enterica serotypes Typhi and Paratyphi,,single,False
+narsnet2018,narsnet,2018,17,table,10,Table 10: Resistance (%) in Salmonella enterica serotypes Typhi and Paratyphi isolated from,Salmonella enterica serotypes Typhi and Paratyphi,,single,True
 narsnet2019,narsnet,2019,13,figure,F1,Fig. 1 National AMR Surveillance Network Laboratories that have reported AMR,,,single,False
 narsnet2019,narsnet,2019,15,table,1,Table 1 Pathogens and specimens included under surveillance,,,single,False
 narsnet2019,narsnet,2019,16,figure,F2,Fig. 2 Priority bacterial pathogens before and after de-duplication,,,single,False
@@ -58,25 +58,25 @@ narsnet2019,narsnet,2019,20,figure,F7,Fig. 7 Location wise distribution of isola
 narsnet2019,narsnet,2019,21,table,3,Table 3 Location wise distribution of priority pathogens,priority pathogens,,location,False
 narsnet2019,narsnet,2019,21,figure,F8,Fig. 8 Distribution of different priority pathogens by location type,different priority pathogens by location type,,single,False
 narsnet2019,narsnet,2019,22,figure,F8a,Fig. 8a Location wise distribution of different priority pathogens,different priority pathogens,,location,False
-narsnet2019,narsnet,2019,24,table,4,Table 4 Resistance profile of Staphylococcus aureus,Staphylococcus aureus,,specimen,False
-narsnet2019,narsnet,2019,24,figure,F9,Fig. 9 Resistance profile of Staphylococcus aureus isolated from blood specimens from,Staphylococcus aureus,blood specimens from,specimen,False
-narsnet2019,narsnet,2019,25,figure,F10,Fig. 10 Resistance profile of Staphylococcus aureus isolated from PA and OSBF specimens,Staphylococcus aureus,,specimen,False
-narsnet2019,narsnet,2019,26,table,5,Table 5: Resistance profile of Enterococcus species,Enterococcus species,,specimen,False
-narsnet2019,narsnet,2019,27,figure,F11,"Fig. 11 Resistance profile of Enterococcus spp. isolated from blood, PA and OSBF from",Enterococcus spp.,"blood, PA and OSBF from",specimen,False
-narsnet2019,narsnet,2019,28,figure,F12,Fig. 12 Resistance profile of Enterococcus spp. isolated from urine specimens from,Enterococcus spp.,urine specimens from,specimen,False
-narsnet2019,narsnet,2019,29,table,6,Table 6: Resistance profile of E. coli,E. coli,,specimen,False
-narsnet2019,narsnet,2019,30,figure,F13,Fig. 13 Resistance profile of E. coli isolated from blood specimens from different location,E. coli,blood specimens from different location,specimen,False
-narsnet2019,narsnet,2019,31,figure,F14,"Fig. 14 Resistance profile of E. coli isolated from blood, urine, PA and OSBF from",E. coli,"blood, urine, PA and OSBF from",specimen,False
-narsnet2019,narsnet,2019,32,table,7,Table 7: Resistance profile of Klebsiella species,Klebsiella species,,specimen,False
-narsnet2019,narsnet,2019,33,figure,F15,"Fig. 15 Resistance profile of Klebsiella spp. isolated from blood, urine, PA and OSBF from",Klebsiella spp.,"blood, urine, PA and OSBF from",specimen,False
-narsnet2019,narsnet,2019,34,figure,F16,Fig. 16 Resistance profile of Klebsiella spp. isolated from blood specimens from different,Klebsiella spp.,blood specimens from different,specimen,False
-narsnet2019,narsnet,2019,35,figure,F17,Fig. 17 Resistance profile of E. coli and Klebsiella spp. isolated from urine specimens,E. coli and Klebsiella spp.,urine specimens,specimen,False
-narsnet2019,narsnet,2019,36,figure,F18,Fig. 18 Resistance profile of E. coli and Klebsiella spp. obtained from blood specimens,E. coli and Klebsiella spp. obtained,blood specimens,specimen,False
-narsnet2019,narsnet,2019,37,table,8,Table 8 Resistance profile of Salmonella enterica serotypes Typhi and Paratyphi isolated from,Salmonella enterica serotypes Typhi and Paratyphi,,specimen,False
-narsnet2019,narsnet,2019,38,table,9,Table 9: Resistance profile observed in Pseudomonas species,Pseudomonas species,,specimen,False
-narsnet2019,narsnet,2019,39,figure,F19,"Fig. 19 Resistance profile of Pseudomonas species isolated from blood, urine, PA and",Pseudomonas species,"blood, urine, PA and",specimen,False
-narsnet2019,narsnet,2019,40,table,10,Table 10 Resistance profile observed in Acinetobacter species,Acinetobacter species,,specimen,False
-narsnet2019,narsnet,2019,41,figure,F20,"Fig. 20 Resistance profile of Acinetobacter spp. isolated from blood, urine, PA and OSBF",Acinetobacter spp.,"blood, urine, PA and OSBF",specimen,False
+narsnet2019,narsnet,2019,24,table,4,Table 4 Resistance profile of Staphylococcus aureus,Staphylococcus aureus,,specimen,True
+narsnet2019,narsnet,2019,24,figure,F9,Fig. 9 Resistance profile of Staphylococcus aureus isolated from blood specimens from,Staphylococcus aureus,blood specimens from,specimen,True
+narsnet2019,narsnet,2019,25,figure,F10,Fig. 10 Resistance profile of Staphylococcus aureus isolated from PA and OSBF specimens,Staphylococcus aureus,,specimen,True
+narsnet2019,narsnet,2019,26,table,5,Table 5: Resistance profile of Enterococcus species,Enterococcus species,,specimen,True
+narsnet2019,narsnet,2019,27,figure,F11,"Fig. 11 Resistance profile of Enterococcus spp. isolated from blood, PA and OSBF from",Enterococcus spp.,"blood, PA and OSBF from",specimen,True
+narsnet2019,narsnet,2019,28,figure,F12,Fig. 12 Resistance profile of Enterococcus spp. isolated from urine specimens from,Enterococcus spp.,urine specimens from,specimen,True
+narsnet2019,narsnet,2019,29,table,6,Table 6: Resistance profile of E. coli,E. coli,,specimen,True
+narsnet2019,narsnet,2019,30,figure,F13,Fig. 13 Resistance profile of E. coli isolated from blood specimens from different location,E. coli,blood specimens from different location,specimen,True
+narsnet2019,narsnet,2019,31,figure,F14,"Fig. 14 Resistance profile of E. coli isolated from blood, urine, PA and OSBF from",E. coli,"blood, urine, PA and OSBF from",specimen,True
+narsnet2019,narsnet,2019,32,table,7,Table 7: Resistance profile of Klebsiella species,Klebsiella species,,specimen,True
+narsnet2019,narsnet,2019,33,figure,F15,"Fig. 15 Resistance profile of Klebsiella spp. isolated from blood, urine, PA and OSBF from",Klebsiella spp.,"blood, urine, PA and OSBF from",specimen,True
+narsnet2019,narsnet,2019,34,figure,F16,Fig. 16 Resistance profile of Klebsiella spp. isolated from blood specimens from different,Klebsiella spp.,blood specimens from different,specimen,True
+narsnet2019,narsnet,2019,35,figure,F17,Fig. 17 Resistance profile of E. coli and Klebsiella spp. isolated from urine specimens,E. coli and Klebsiella spp.,urine specimens,specimen,True
+narsnet2019,narsnet,2019,36,figure,F18,Fig. 18 Resistance profile of E. coli and Klebsiella spp. obtained from blood specimens,E. coli and Klebsiella spp. obtained,blood specimens,specimen,True
+narsnet2019,narsnet,2019,37,table,8,Table 8 Resistance profile of Salmonella enterica serotypes Typhi and Paratyphi isolated from,Salmonella enterica serotypes Typhi and Paratyphi,,specimen,True
+narsnet2019,narsnet,2019,38,table,9,Table 9: Resistance profile observed in Pseudomonas species,Pseudomonas species,,specimen,True
+narsnet2019,narsnet,2019,39,figure,F19,"Fig. 19 Resistance profile of Pseudomonas species isolated from blood, urine, PA and",Pseudomonas species,"blood, urine, PA and",specimen,True
+narsnet2019,narsnet,2019,40,table,10,Table 10 Resistance profile observed in Acinetobacter species,Acinetobacter species,,specimen,True
+narsnet2019,narsnet,2019,41,figure,F20,"Fig. 20 Resistance profile of Acinetobacter spp. isolated from blood, urine, PA and OSBF",Acinetobacter spp.,"blood, urine, PA and OSBF",specimen,True
 narsnet2020,narsnet,2020,10,figure,F22,"Figure 22 Resistance profile of Pseudomonas species isolated from blood, urine, PA+OSBF",Pseudomonas species,"blood, urine, PA+OSBF",specimen,False
 narsnet2020,narsnet,2020,10,figure,F23,Figure 23 Resistance profile of Acinetobacter species,Acinetobacter species,,specimen,False
 narsnet2020,narsnet,2020,10,figure,F24,"Figure 24 Resistance profile of Acinetobacter spp. isolated from blood, urine, PA+OSBF from",Acinetobacter spp.,"blood, urine, PA+OSBF from",specimen,False
@@ -93,30 +93,30 @@ narsnet2020,narsnet,2020,21,table,3,Table 3 Gender and age-wise distribution of 
 narsnet2020,narsnet,2020,22,figure,F7,Fig. 7 Location-wise distribution of isolates,isolates,,location,False
 narsnet2020,narsnet,2020,22,table,4,Table 4. Location-wise distribution of Priority Pathogens,Priority Pathogens,,location,False
 narsnet2020,narsnet,2020,23,figure,F8,Fig. 8 Location wise isolation of different Priority Pathogens,different Priority Pathogens,,location,False
-narsnet2020,narsnet,2020,25,table,5,"Table 5. Resistance profile of Staphylococcus aureus (N= 9,639)",Staphylococcus aureus,,specimen,False
-narsnet2020,narsnet,2020,26,figure,F10,Fig. 10 Location type wise resistance profile of Staphylococcus aureus isolated from blood,Staphylococcus aureus,blood,specimen,False
-narsnet2020,narsnet,2020,26,figure,F11,Fig. 11 Trend of linezolid resistance in Staphylococcus aureus reported under NARS-Net,linezolid resistance in Staphylococcus aureus reported under NARS-Net,,trend,False
+narsnet2020,narsnet,2020,25,table,5,"Table 5. Resistance profile of Staphylococcus aureus (N= 9,639)",Staphylococcus aureus,,specimen,True
+narsnet2020,narsnet,2020,26,figure,F10,Fig. 10 Location type wise resistance profile of Staphylococcus aureus isolated from blood,Staphylococcus aureus,blood,specimen,True
+narsnet2020,narsnet,2020,26,figure,F11,Fig. 11 Trend of linezolid resistance in Staphylococcus aureus reported under NARS-Net,linezolid resistance in Staphylococcus aureus reported under NARS-Net,,trend,True
 narsnet2020,narsnet,2020,27,table,6,Table 6 - Overall resistance profile of Staphylococcus aureus isolates to different antimicrobials,Staphylococcus aureus isolates to different antimicrobials,,specimen,False
-narsnet2020,narsnet,2020,28,figure,F12,"Fig. 12 Resistance profile of Enterococcus species (N=5,832)",Enterococcus species,,specimen,False
-narsnet2020,narsnet,2020,29,table,7,Table 7. Specimen wise resistance profile of Enterococcus species,Enterococcus species,,specimen,False
-narsnet2020,narsnet,2020,29,figure,F13,Fig. 13 Resistance profile of Enterococcus species isolated from blood and PA & OSBF from,Enterococcus species,blood and PA & OSBF from,specimen,False
-narsnet2020,narsnet,2020,30,figure,F14,Fig. 14 Resistance profile of Enterococcus species isolated from urine specimens from,Enterococcus species,urine specimens from,specimen,False
-narsnet2020,narsnet,2020,30,figure,F15,Fig. 15 Trend of linezolid resistance in Enterococcus species from 2017 to 2020,linezolid resistance in Enterococcus species,,trend,False
-narsnet2020,narsnet,2020,32,figure,F16,"Fig. 16 Resistance profile of E. coli (N=17,271)",E. coli,,specimen,False
-narsnet2020,narsnet,2020,33,table,8,"Table 8. Specimen wise resistance profile of E. coli (N=17,271 )",E. coli,,specimen,False
-narsnet2020,narsnet,2020,33,figure,F17,"Fig. 17 Resistance profile of E. coli isolates from blood, urine, PA & OSBF from different",E. coli isolates,"blood, urine, PA & OSBF from different",specimen,False
-narsnet2020,narsnet,2020,35,figure,F18,"Fig. 18 Resistance profile of Klebsiella species (N= 11,597)",Klebsiella species,,specimen,False
-narsnet2020,narsnet,2020,35,table,9,"Table 9. Specimen wise resistance profile of Klebsiella species (N= 11,597)",Klebsiella species,,specimen,False
-narsnet2020,narsnet,2020,36,figure,F19,"Fig. 19 Resistance profile of Klebsiella species (N= 11,597) from blood, urine, PA & OSBF",Klebsiella species,"blood, urine, PA & OSBF",specimen,False
-narsnet2020,narsnet,2020,37,figure,F20a,Fig. 20a Resistance Profile of E. coli and Klebsiella species isolated from urine specimens,E. coli and Klebsiella species,urine specimens,specimen,False
-narsnet2020,narsnet,2020,37,figure,F20b,Fig. 20b Resistance profile of E. coli and Klebsiella species isolated from blood specimens,E. coli and Klebsiella species,blood specimens,specimen,False
-narsnet2020,narsnet,2020,38,table,10,Table 10 Resistance profile of Salmonella enterica serotype Typhi and Paratyphi isolated,Salmonella enterica serotype Typhi and Paratyphi,,specimen,False
-narsnet2020,narsnet,2020,39,table,11,"Table 11 Specimen wise resistance profile of Pseudomonas species (N = 6,220)",Pseudomonas species,,specimen,False
-narsnet2020,narsnet,2020,40,figure,F21,"Fig. 21 Resistance profile of Pseudomonas species (N= 6,220)",Pseudomonas species,,specimen,False
-narsnet2020,narsnet,2020,40,figure,F22,"Fig. 22 Resistance profile of Pseudomonas species isolated from blood, urine, PA+OSBF from",Pseudomonas species,"blood, urine, PA+OSBF from",specimen,False
-narsnet2020,narsnet,2020,41,figure,F23,"Fig. 23 Resistance profile of Acinetobacter species (N= 4,959)",Acinetobacter species,,specimen,False
-narsnet2020,narsnet,2020,42,table,12,"Table 12. Specimen wise resistance profile of Acinetobacter species (N= 4,959)",Acinetobacter species,,specimen,False
-narsnet2020,narsnet,2020,42,figure,F24,"Fig. 24 Resistance profile of Acinetobacter spp. isolated from blood, urine, PA+OSBF from",Acinetobacter spp.,"blood, urine, PA+OSBF from",specimen,False
+narsnet2020,narsnet,2020,28,figure,F12,"Fig. 12 Resistance profile of Enterococcus species (N=5,832)",Enterococcus species,,specimen,True
+narsnet2020,narsnet,2020,29,table,7,Table 7. Specimen wise resistance profile of Enterococcus species,Enterococcus species,,specimen,True
+narsnet2020,narsnet,2020,29,figure,F13,Fig. 13 Resistance profile of Enterococcus species isolated from blood and PA & OSBF from,Enterococcus species,blood and PA & OSBF from,specimen,True
+narsnet2020,narsnet,2020,30,figure,F14,Fig. 14 Resistance profile of Enterococcus species isolated from urine specimens from,Enterococcus species,urine specimens from,specimen,True
+narsnet2020,narsnet,2020,30,figure,F15,Fig. 15 Trend of linezolid resistance in Enterococcus species from 2017 to 2020,linezolid resistance in Enterococcus species,,trend,True
+narsnet2020,narsnet,2020,32,figure,F16,"Fig. 16 Resistance profile of E. coli (N=17,271)",E. coli,,specimen,True
+narsnet2020,narsnet,2020,33,table,8,"Table 8. Specimen wise resistance profile of E. coli (N=17,271 )",E. coli,,specimen,True
+narsnet2020,narsnet,2020,33,figure,F17,"Fig. 17 Resistance profile of E. coli isolates from blood, urine, PA & OSBF from different",E. coli isolates,"blood, urine, PA & OSBF from different",specimen,True
+narsnet2020,narsnet,2020,35,figure,F18,"Fig. 18 Resistance profile of Klebsiella species (N= 11,597)",Klebsiella species,,specimen,True
+narsnet2020,narsnet,2020,35,table,9,"Table 9. Specimen wise resistance profile of Klebsiella species (N= 11,597)",Klebsiella species,,specimen,True
+narsnet2020,narsnet,2020,36,figure,F19,"Fig. 19 Resistance profile of Klebsiella species (N= 11,597) from blood, urine, PA & OSBF",Klebsiella species,"blood, urine, PA & OSBF",specimen,True
+narsnet2020,narsnet,2020,37,figure,F20a,Fig. 20a Resistance Profile of E. coli and Klebsiella species isolated from urine specimens,E. coli and Klebsiella species,urine specimens,specimen,True
+narsnet2020,narsnet,2020,37,figure,F20b,Fig. 20b Resistance profile of E. coli and Klebsiella species isolated from blood specimens,E. coli and Klebsiella species,blood specimens,specimen,True
+narsnet2020,narsnet,2020,38,table,10,Table 10 Resistance profile of Salmonella enterica serotype Typhi and Paratyphi isolated,Salmonella enterica serotype Typhi and Paratyphi,,specimen,True
+narsnet2020,narsnet,2020,39,table,11,"Table 11 Specimen wise resistance profile of Pseudomonas species (N = 6,220)",Pseudomonas species,,specimen,True
+narsnet2020,narsnet,2020,40,figure,F21,"Fig. 21 Resistance profile of Pseudomonas species (N= 6,220)",Pseudomonas species,,specimen,True
+narsnet2020,narsnet,2020,40,figure,F22,"Fig. 22 Resistance profile of Pseudomonas species isolated from blood, urine, PA+OSBF from",Pseudomonas species,"blood, urine, PA+OSBF from",specimen,True
+narsnet2020,narsnet,2020,41,figure,F23,"Fig. 23 Resistance profile of Acinetobacter species (N= 4,959)",Acinetobacter species,,specimen,True
+narsnet2020,narsnet,2020,42,table,12,"Table 12. Specimen wise resistance profile of Acinetobacter species (N= 4,959)",Acinetobacter species,,specimen,True
+narsnet2020,narsnet,2020,42,figure,F24,"Fig. 24 Resistance profile of Acinetobacter spp. isolated from blood, urine, PA+OSBF from",Acinetobacter spp.,"blood, urine, PA+OSBF from",specimen,True
 narsnet2020,narsnet,2020,43,figure,F25,Fig. 25 Trend of imipenem and minocycline resistance in Acinetobacter species (2017-2020),imipenem and minocycline resistance in Acinetobacter species (2017-2020),,trend,False
 narsnet2021,narsnet,2021,13,table,1,Table 1- Pathogens and specimens included under surveillance,,,single,False
 narsnet2021,narsnet,2021,14,figure,F1,Fig. 1 – National AMR Surveillance Network (NARS-Net): Institutions under NARS-Net,,,single,False
@@ -128,20 +128,20 @@ narsnet2021,narsnet,2021,20,figure,F5,Fig. 5- Specimen wise distribution of prio
 narsnet2021,narsnet,2021,21,figure,F6,Fig. 6 - Location-wise distribution of isolates,isolates,,location,False
 narsnet2021,narsnet,2021,21,table,3,Table 3- Location-wise distribution of priority pathogens,priority pathogens,,location,False
 narsnet2021,narsnet,2021,23,figure,F7,Fig. 7- Trends of MRSA from 2017 to 2021 in blood isolates,MRSA,blood isolates,trend,False
-narsnet2021,narsnet,2021,24,table,4,Table 4: Resistance profile observed in Staphylococcus aureus,Staphylococcus aureus,,specimen,False
+narsnet2021,narsnet,2021,24,table,4,Table 4: Resistance profile observed in Staphylococcus aureus,Staphylococcus aureus,,specimen,True
 narsnet2021,narsnet,2021,25,figure,F8,Fig. 8- Resistance profile of S. aureus isolated from blood from different location types,S. aureus,blood from different location types,specimen,False
-narsnet2021,narsnet,2021,26,table,5,Table 5- Resistance profile of Enterococcus species,Enterococcus species,,specimen,False
+narsnet2021,narsnet,2021,26,table,5,Table 5- Resistance profile of Enterococcus species,Enterococcus species,,specimen,True
 narsnet2021,narsnet,2021,27,figure,F9,Fig. 9- Resistance profile of Enterococcus species isolated from blood from different,Enterococcus species,blood from different,specimen,False
-narsnet2021,narsnet,2021,29,table,6,Table 6: Resistance profile of Escherichia coli,Escherichia coli,,specimen,False
+narsnet2021,narsnet,2021,29,table,6,Table 6: Resistance profile of Escherichia coli,Escherichia coli,,specimen,True
 narsnet2021,narsnet,2021,30,figure,F10,Fig. 10: Resistance profile of Escherichia coli isolated from blood from different location,Escherichia coli,blood from different location,specimen,False
 narsnet2021,narsnet,2021,31,figure,F11,Fig. 11: Trends of ESBL producing Escherichia coli isolated from blood in last 5,ESBL producing Escherichia coli,blood in last 5,trend,False
-narsnet2021,narsnet,2021,32,table,7,Table 7: Resistance profile of Klebsiella species,Klebsiella species,,specimen,False
+narsnet2021,narsnet,2021,32,table,7,Table 7: Resistance profile of Klebsiella species,Klebsiella species,,specimen,True
 narsnet2021,narsnet,2021,33,figure,F12,Fig. 12: Resistance profile of Klebsiella species isolated from blood specimens,Klebsiella species,blood specimens,specimen,False
 narsnet2021,narsnet,2021,34,figure,F13,Fig. 13: Trends of ESBL producing blood isolates of Klebsiella spp. in the last 5,ESBL producing blood isolates of Klebsiella spp. in the last 5,,trend,False
-narsnet2021,narsnet,2021,35,table,8,Table 8: Resistance profile of Salmonella enterica Typhi and Paratyphi,Salmonella enterica Typhi and Paratyphi,,specimen,False
-narsnet2021,narsnet,2021,36,table,9,Table 9: Resistance profile of Pseudomonas species,Pseudomonas species,,specimen,False
+narsnet2021,narsnet,2021,35,table,8,Table 8: Resistance profile of Salmonella enterica Typhi and Paratyphi,Salmonella enterica Typhi and Paratyphi,,specimen,True
+narsnet2021,narsnet,2021,36,table,9,Table 9: Resistance profile of Pseudomonas species,Pseudomonas species,,specimen,True
 narsnet2021,narsnet,2021,37,figure,F14,Fig. 14-Resistance profile of Pseudomonas species isolated from blood from different location,Pseudomonas species,blood from different location,specimen,False
-narsnet2021,narsnet,2021,38,table,10,Table 10: Resistance profile of Acinetobacter species,Acinetobacter species,,specimen,False
+narsnet2021,narsnet,2021,38,table,10,Table 10: Resistance profile of Acinetobacter species,Acinetobacter species,,specimen,True
 narsnet2021,narsnet,2021,39,figure,F15,Figure 15- Resistance profile of Acinetobacter species isolated from blood specimens from,Acinetobacter species,blood specimens from,specimen,False
 narsnet2022,narsnet,2022,23,figure,F1,Figure 1- National AMR Surveillance Network laboratories under NARS-Net as of March 20233,March 20233,,single,False
 narsnet2022,narsnet,2022,25,figure,F2,Figure 2- Distribution of priority pathogen isolates and Unique patient isolates,priority pathogen isolates and Unique patient isolates,,single,False
@@ -153,8 +153,8 @@ narsnet2022,narsnet,2022,29,table,3,"Table 3- Distribution of priority pathogens
 narsnet2022,narsnet,2022,30,figure,F5,"Figure 5: Distribution of priority pathogen isolates by specimen type (N=1,19,686)",priority pathogen isolates by specimen type,,single,False
 narsnet2022,narsnet,2022,31,figure,F6,"Figure 6- Distribution of priority pathogen isolates by location type (N=1,19,626)",priority pathogen isolates by location type,,single,False
 narsnet2022,narsnet,2022,31,table,4,"Table 4- Distribution of priority pathogen isolates by location type (N=1,19,626)",priority pathogen isolates by location type,,single,False
-narsnet2022,narsnet,2022,34,figure,F7,Figure 7: Trends of Methicillin-resistant S. aureus (MRSA)isolated from blood (2017-2022),Methicillin-resistant S. aureus (MRSA)isolated,blood (2017-2022),trend,False
-narsnet2022,narsnet,2022,35,figure,F8,Figure 8- Trends of Linezolid resistant S. aureus isolated from blood (2018 to 2022),Linezolid resistant S. aureus,blood (2018 to 2022),trend,False
+narsnet2022,narsnet,2022,34,figure,F7,Figure 7: Trends of Methicillin-resistant S. aureus (MRSA)isolated from blood (2017-2022),Methicillin-resistant S. aureus (MRSA)isolated,blood (2017-2022),trend,True
+narsnet2022,narsnet,2022,35,figure,F8,Figure 8- Trends of Linezolid resistant S. aureus isolated from blood (2018 to 2022),Linezolid resistant S. aureus,blood (2018 to 2022),trend,True
 narsnet2022,narsnet,2022,36,table,5,"Table 5: Resistance profile of Staphylococcus aureus (N=17,707)",Staphylococcus aureus,,specimen,True
 narsnet2022,narsnet,2022,37,figure,F9,Figure 9 – Resistance profile of S. aureus in blood by location type (N=6256),S. aureus,blood by location type,specimen,False
 narsnet2022,narsnet,2022,39,figure,F10,Figure 10-Trends of Vancomycin resistant Enterococcus spp. (VRE) isolated from blood,Vancomycin resistant Enterococcus spp. (VRE),blood,trend,False
@@ -185,22 +185,22 @@ narsnet2023,narsnet,2023,27,figure,F6,Figure 6- Distribution of priority pathoge
 narsnet2023,narsnet,2023,28,figure,F7,Figure 7- Trends of Methicillin-resistant S. aureus (MRSA) isolated from blood (2017-2023),Methicillin-resistant S. aureus (MRSA),blood (2017-2023),trend,False
 narsnet2023,narsnet,2023,29,figure,F8,Figure 8 - Trends of Linezolid resistant S. aureus isolated from blood (2018 to 2023),Linezolid resistant S. aureus,blood (2018 to 2023),trend,False
 narsnet2023,narsnet,2023,30,table,6,"Table 6 - Resistance profile of Staphylococcus aureus (N=17,337)",Staphylococcus aureus,,specimen,True
-narsnet2023,narsnet,2023,31,figure,F9,"Figure 9 – Resistance profile of S. aureus in blood (N=5,210)",S. aureus,blood,specimen,False
+narsnet2023,narsnet,2023,31,figure,F9,"Figure 9 – Resistance profile of S. aureus in blood (N=5,210)",S. aureus,blood,specimen,True
 narsnet2023,narsnet,2023,33,figure,F10,Figure 10: Trends of Vancomycin resistant Enterococcus sp. (VRE) isolated from blood (2018-,Vancomycin resistant Enterococcus sp. (VRE),blood (2018-,trend,False
 narsnet2023,narsnet,2023,34,table,7,"Table 7 - Resistance profile of Enterococcus species (N=11,072)",Enterococcus species,,specimen,True
-narsnet2023,narsnet,2023,35,figure,F11,"Figure 11- Resistance profile of Enterococcus species in blood (N=2,788)",Enterococcus species,blood,specimen,False
+narsnet2023,narsnet,2023,35,figure,F11,"Figure 11- Resistance profile of Enterococcus species in blood (N=2,788)",Enterococcus species,blood,specimen,True
 narsnet2023,narsnet,2023,37,figure,F12,Figure 12- Trends of Extended spectrum beta-lactamase (ESBL) producing E. coli isolated from,Extended spectrum beta-lactamase (ESBL) producing E. coli,,trend,False
 narsnet2023,narsnet,2023,38,table,8,"Table 8- Resistance profile of Escherichia coli (N=48,239)",Escherichia coli,,specimen,True
-narsnet2023,narsnet,2023,39,figure,F13,"Figure 13 - Resistance profile of Escherichia coli in blood (N=2,796)",Escherichia coli,blood,specimen,False
+narsnet2023,narsnet,2023,39,figure,F13,"Figure 13 - Resistance profile of Escherichia coli in blood (N=2,796)",Escherichia coli,blood,specimen,True
 narsnet2023,narsnet,2023,41,table,9,"Table 9 - Resistance profile of Klebsiella species (N=24,377)",Klebsiella species,,specimen,True
-narsnet2023,narsnet,2023,42,figure,F14,"Figure 14 - Resistance profile of Klebsiella species isolated from blood (N=5,856)",Klebsiella species,blood,specimen,False
+narsnet2023,narsnet,2023,42,figure,F14,"Figure 14 - Resistance profile of Klebsiella species isolated from blood (N=5,856)",Klebsiella species,blood,specimen,True
 narsnet2023,narsnet,2023,43,figure,F15,Figure 15 - Trends of Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella sp. in,Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella sp. in,,trend,False
 narsnet2023,narsnet,2023,43,figure,F16,Figure 16 - Carbapenem resistance among Enterobacterales isolated from blood (Jan 2023 -,,blood (Jan 2023 -,single,False
 narsnet2023,narsnet,2023,45,table,10,Table 10 - Resistance profile of Salmonella enterica Typhi and Paratyphi (N=623) from blood,Salmonella enterica Typhi and Paratyphi,blood,specimen,True
 narsnet2023,narsnet,2023,47,table,11,"Table 11 - Resistance profile of Pseudomonas species (N=16,037)",Pseudomonas species,,specimen,True
-narsnet2023,narsnet,2023,48,figure,F17,"Figure 17-Resistance profile of Pseudomonas species in blood (N=2,956)",Pseudomonas species,blood,specimen,False
+narsnet2023,narsnet,2023,48,figure,F17,"Figure 17-Resistance profile of Pseudomonas species in blood (N=2,956)",Pseudomonas species,blood,specimen,True
 narsnet2023,narsnet,2023,50,table,12,"Table 12 - Resistance profile of Acinetobacter species (N=14,700)",Acinetobacter species,,specimen,True
-narsnet2023,narsnet,2023,51,figure,F18,"Figure 18 - Resistance profile of Acinetobacter species in blood (N=6,151)",Acinetobacter species,blood,specimen,False
+narsnet2023,narsnet,2023,51,figure,F18,"Figure 18 - Resistance profile of Acinetobacter species in blood (N=6,151)",Acinetobacter species,blood,specimen,True
 narsnet2023,narsnet,2023,52,table,13,Table 13 - Resistance profile of Vibrio cholerae (N=50),Vibrio cholerae,,specimen,False
 narsnet2024,narsnet,2024,12,figure,F24,Figure 24: The pie chart illustrating the percentage distribution of various yeast species,various yeast species,,single,False
 narsnet2024,narsnet,2024,12,figure,F25,Figure 25: Gender-wise distribution of patients from whom yeast isolates (n=1074) were,patients,,single,False
@@ -221,28 +221,28 @@ narsnet2024,narsnet,2024,22,figure,F5,"Figure 5: Distribution of isolates by loc
 narsnet2024,narsnet,2024,22,table,5,"Table 5: Distribution of priority pathogen isolates by location type (N=1,95,077)",priority pathogen isolates by location type,,single,False
 narsnet2024,narsnet,2024,23,figure,F6,Figure 6: Distribution of priority pathogen isolates by location-type,priority pathogen isolates by location-type,,single,False
 narsnet2024,narsnet,2024,25,table,6,"Table 6: Resistance profile of Staphylococcus aureus (N=23,909)",Staphylococcus aureus,,specimen,True
-narsnet2024,narsnet,2024,26,figure,F7,"Figure 7: Resistance profile of S. aureus in blood (N=6,958) by location type",S. aureus,"blood (N=6,958) by location type",specimen,False
-narsnet2024,narsnet,2024,27,figure,F8,"Figure 8: Resistance profile of Methicillin Resistant S. aureus (MRSA) in blood (N=3,342)",Methicillin Resistant S. aureus (MRSA),blood,specimen,False
+narsnet2024,narsnet,2024,26,figure,F7,"Figure 7: Resistance profile of S. aureus in blood (N=6,958) by location type",S. aureus,"blood (N=6,958) by location type",specimen,True
+narsnet2024,narsnet,2024,27,figure,F8,"Figure 8: Resistance profile of Methicillin Resistant S. aureus (MRSA) in blood (N=3,342)",Methicillin Resistant S. aureus (MRSA),blood,specimen,True
 narsnet2024,narsnet,2024,29,table,7,"Table 7: Resistance profile of Enterococcus species (N=19,976)",Enterococcus species,,specimen,True
-narsnet2024,narsnet,2024,30,figure,F9,"Figure 9: Resistance profile of Enterococcus species in blood (N=3,679) by location type",Enterococcus species,"blood (N=3,679) by location type",specimen,False
-narsnet2024,narsnet,2024,31,figure,F10,"Figure 10: Resistance profile of Enterococcus species in urine (N=13,533) by location type",Enterococcus species,"urine (N=13,533) by location type",specimen,False
+narsnet2024,narsnet,2024,30,figure,F9,"Figure 9: Resistance profile of Enterococcus species in blood (N=3,679) by location type",Enterococcus species,"blood (N=3,679) by location type",specimen,True
+narsnet2024,narsnet,2024,31,figure,F10,"Figure 10: Resistance profile of Enterococcus species in urine (N=13,533) by location type",Enterococcus species,"urine (N=13,533) by location type",specimen,True
 narsnet2024,narsnet,2024,34,table,8,"Table 8: Resistance profile of Escherichia coli (N=64,254)",Escherichia coli,,specimen,True
-narsnet2024,narsnet,2024,35,figure,F11,"Figure 11: Resistance profile of Escherichia coli isolated from blood (N=3,625) by location type",Escherichia coli,"blood (N=3,625) by location type",specimen,False
-narsnet2024,narsnet,2024,36,figure,F12,"Figure 12: Resistance profile of Escherichia coli isolated from urine (N=44,711) by location type",Escherichia coli,"urine (N=44,711) by location type",specimen,False
+narsnet2024,narsnet,2024,35,figure,F11,"Figure 11: Resistance profile of Escherichia coli isolated from blood (N=3,625) by location type",Escherichia coli,"blood (N=3,625) by location type",specimen,True
+narsnet2024,narsnet,2024,36,figure,F12,"Figure 12: Resistance profile of Escherichia coli isolated from urine (N=44,711) by location type",Escherichia coli,"urine (N=44,711) by location type",specimen,True
 narsnet2024,narsnet,2024,38,table,9,"Table 9: Resistance profile of Klebsiella species (N=44,725)",Klebsiella species,,specimen,True
-narsnet2024,narsnet,2024,39,figure,F13,"Figure 13: Resistance profile of Klebsiella species isolated from blood (N=8,012) by location type",Klebsiella species,"blood (N=8,012) by location type",specimen,False
+narsnet2024,narsnet,2024,39,figure,F13,"Figure 13: Resistance profile of Klebsiella species isolated from blood (N=8,012) by location type",Klebsiella species,"blood (N=8,012) by location type",specimen,True
 narsnet2024,narsnet,2024,40,table,10,Table 10: Resistance profile of Salmonella enterica Typhi and Paratyphi (N=942) from blood,Salmonella enterica Typhi and Paratyphi,blood,specimen,True
 narsnet2024,narsnet,2024,41,table,11,Table 11: Resistance profile of Shigella species (N=81) from stool specimen,Shigella species,stool specimen,specimen,True
 narsnet2024,narsnet,2024,43,table,12,"Table 12: Resistance profile of Pseudomonas species (N=21,808)",Pseudomonas species,,specimen,True
-narsnet2024,narsnet,2024,44,figure,F14,"Figure 14: Resistance profile of Pseudomonas species isolated from blood (N=3,530) by location type",Pseudomonas species,"blood (N=3,530) by location type",specimen,False
+narsnet2024,narsnet,2024,44,figure,F14,"Figure 14: Resistance profile of Pseudomonas species isolated from blood (N=3,530) by location type",Pseudomonas species,"blood (N=3,530) by location type",specimen,True
 narsnet2024,narsnet,2024,46,table,13,"Table 13: Resistance profile of Acinetobacter species (N=19,122)",Acinetobacter species,,specimen,True
-narsnet2024,narsnet,2024,47,figure,F15,"Figure 15: Resistance profile of Acinetobacter species isolated from blood (N=7,487) by location type",Acinetobacter species,"blood (N=7,487) by location type",specimen,False
+narsnet2024,narsnet,2024,47,figure,F15,"Figure 15: Resistance profile of Acinetobacter species isolated from blood (N=7,487) by location type",Acinetobacter species,"blood (N=7,487) by location type",specimen,True
 narsnet2024,narsnet,2024,48,table,14,Table 14: Resistance profile of Vibrio cholerae (N=240),Vibrio cholerae,,specimen,True
-narsnet2024,narsnet,2024,49,figure,F16,Figure 16: Trends of Methicillin-resistant S. aureus (MRSA) isolated from blood (2017-2024),Methicillin-resistant S. aureus (MRSA),blood (2017-2024),trend,False
-narsnet2024,narsnet,2024,50,figure,F17,Figure 17: Trends of Linezolid resistant Staphylococcus aureus isolated from blood (2018 to,Linezolid resistant Staphylococcus aureus,blood (2018 to,trend,False
-narsnet2024,narsnet,2024,50,figure,F18,Figure 18: Trends of Vancomycin resistant Enterococcus sp. (VRE) isolated from blood (2018-,Vancomycin resistant Enterococcus sp. (VRE),blood (2018-,trend,False
-narsnet2024,narsnet,2024,51,figure,F19,Figure 19: Trends of Extended spectrum beta-lactamase (ESBL) producing E. coli isolated from,Extended spectrum beta-lactamase (ESBL) producing E. coli,,trend,False
-narsnet2024,narsnet,2024,51,figure,F20,Figure 20: Trends of Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella sp. in,Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella sp. in,,trend,False
+narsnet2024,narsnet,2024,49,figure,F16,Figure 16: Trends of Methicillin-resistant S. aureus (MRSA) isolated from blood (2017-2024),Methicillin-resistant S. aureus (MRSA),blood (2017-2024),trend,True
+narsnet2024,narsnet,2024,50,figure,F17,Figure 17: Trends of Linezolid resistant Staphylococcus aureus isolated from blood (2018 to,Linezolid resistant Staphylococcus aureus,blood (2018 to,trend,True
+narsnet2024,narsnet,2024,50,figure,F18,Figure 18: Trends of Vancomycin resistant Enterococcus sp. (VRE) isolated from blood (2018-,Vancomycin resistant Enterococcus sp. (VRE),blood (2018-,trend,True
+narsnet2024,narsnet,2024,51,figure,F19,Figure 19: Trends of Extended spectrum beta-lactamase (ESBL) producing E. coli isolated from,Extended spectrum beta-lactamase (ESBL) producing E. coli,,trend,True
+narsnet2024,narsnet,2024,51,figure,F20,Figure 20: Trends of Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella sp. in,Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella sp. in,,trend,True
 narsnet2024,narsnet,2024,52,figure,F21,Figure 21: Three-year trend analysis (2022-2024) of Carbapenemase producing E. coli and,Carbapenemase producing E. coli and,,trend,False
 narsnet2024,narsnet,2024,52,figure,F22,Figure 22: Three-year trend analysis (2022-2024) of Carbapenemase producing Pseudomonas,Carbapenemase producing Pseudomonas,,trend,False
 narsnet2024,narsnet,2024,54,figure,F23,Figure 23: Data represent annual totals of clinical isolates submitted at Fungal NRL for,clinical isolates submitted at Fungal NRL for,,single,False
@@ -250,13 +250,13 @@ narsnet2024,narsnet,2024,55,figure,F24,Figure 24: The pie chart illustrating the
 narsnet2024,narsnet,2024,55,table,15,Table 15: Distribution of other 6% yeast species characterized at NRL,other 6% yeast species characterized at NRL,,single,False
 narsnet2024,narsnet,2024,56,figure,F25,Figure 25: Gender-wise distribution of patients from whom yeast isolates (n=1074) were,patients,,single,False
 narsnet2024,narsnet,2024,56,figure,F26,Figure 26: Age distribution of patients from whom yeast isolates were recovered,patients,,single,False
-narsnet2024,narsnet,2024,57,table,16,Table 16: Distribution of different yeast species by location type,different yeast species by location type,,single,False
-narsnet2024,narsnet,2024,57,table,17,Table 17: Distribution of different Candida species in different types of Intensive Care,different Candida species,,single,False
-narsnet2024,narsnet,2024,58,figure,F27,"Figure 27: Resistance profile of Candida tropicalis isolates against nine antifungals, with","Candida tropicalis isolates against nine antifungals, with",,specimen,False
-narsnet2024,narsnet,2024,59,figure,F28,"Figure 28: Resistance profile of Candida albicans isolates against nine antifungals, with","Candida albicans isolates against nine antifungals, with",,specimen,False
-narsnet2024,narsnet,2024,59,figure,F29,"Figure 29: Resistance profile of Candida parapsilosis isolates against nine antifungals, with","Candida parapsilosis isolates against nine antifungals, with",,specimen,False
-narsnet2024,narsnet,2024,60,figure,F30,"Figure 30: Resistance profile of Candida auris isolates against nine antifungals, with error","Candida auris isolates against nine antifungals, with error",,specimen,False
-narsnet2024,narsnet,2024,61,figure,F31,Figure 31: Resistance profile of Wickerhamomyces anomalus isolates against nine,Wickerhamomyces anomalus isolates against nine,,specimen,False
+narsnet2024,narsnet,2024,57,table,16,Table 16: Distribution of different yeast species by location type,different yeast species by location type,,single,True
+narsnet2024,narsnet,2024,57,table,17,Table 17: Distribution of different Candida species in different types of Intensive Care,different Candida species,,single,True
+narsnet2024,narsnet,2024,58,figure,F27,"Figure 27: Resistance profile of Candida tropicalis isolates against nine antifungals, with","Candida tropicalis isolates against nine antifungals, with",,specimen,True
+narsnet2024,narsnet,2024,59,figure,F28,"Figure 28: Resistance profile of Candida albicans isolates against nine antifungals, with","Candida albicans isolates against nine antifungals, with",,specimen,True
+narsnet2024,narsnet,2024,59,figure,F29,"Figure 29: Resistance profile of Candida parapsilosis isolates against nine antifungals, with","Candida parapsilosis isolates against nine antifungals, with",,specimen,True
+narsnet2024,narsnet,2024,60,figure,F30,"Figure 30: Resistance profile of Candida auris isolates against nine antifungals, with error","Candida auris isolates against nine antifungals, with error",,specimen,True
+narsnet2024,narsnet,2024,61,figure,F31,Figure 31: Resistance profile of Wickerhamomyces anomalus isolates against nine,Wickerhamomyces anomalus isolates against nine,,specimen,True
 narsnet2025,narsnet,2025,7,figure,F22,Figure 22: Four-year trend analysis (2022-2025) of Carbapenemase producing Pseudomonas species,Carbapenemase producing Pseudomonas species,,trend,False
 narsnet2025,narsnet,2025,7,figure,F28,Figure 28: The pie chart illustrating the percentage distribution of various yeast species identified by,various yeast species identified by,,single,False
 narsnet2025,narsnet,2025,7,figure,F29,Figure 29: Gender-wise distribution of patients from whom yeast isolates (n=997) were obtained .. 55,patients,,single,False
@@ -273,35 +273,35 @@ narsnet2025,narsnet,2025,18,figure,F5,Figure 5: Distribution of isolates by loca
 narsnet2025,narsnet,2025,19,table,5,Table 5: Distribution of priority pathogen isolates by location type (N=217513),priority pathogen isolates by location type,,single,False
 narsnet2025,narsnet,2025,20,figure,F6,Figure 6: Distribution of priority pathogen isolates by location-type,priority pathogen isolates by location-type,,single,False
 narsnet2025,narsnet,2025,22,table,6,"Table 6: Resistance profile of Staphylococcus aureus (N=23,507)",Staphylococcus aureus,,specimen,True
-narsnet2025,narsnet,2025,23,figure,F7,Figure 7: Resistance profile of S. aureus in blood (N=6775) by location type,S. aureus,blood (N=6775) by location type,specimen,False
-narsnet2025,narsnet,2025,24,figure,F8,"Figure 8: Resistance profile of Methicillin Resistant S. aureus (MRSA) in blood (N=3,251)",Methicillin Resistant S. aureus (MRSA),blood,specimen,False
+narsnet2025,narsnet,2025,23,figure,F7,Figure 7: Resistance profile of S. aureus in blood (N=6775) by location type,S. aureus,blood (N=6775) by location type,specimen,True
+narsnet2025,narsnet,2025,24,figure,F8,"Figure 8: Resistance profile of Methicillin Resistant S. aureus (MRSA) in blood (N=3,251)",Methicillin Resistant S. aureus (MRSA),blood,specimen,True
 narsnet2025,narsnet,2025,26,table,7,"Table 7: Resistance profile of Enterococcus species (N=22,318)",Enterococcus species,,specimen,True
-narsnet2025,narsnet,2025,27,figure,F9,"Figure 9: Resistance profile of Enterococcus species in blood (N=3,677) by location type",Enterococcus species,"blood (N=3,677) by location type",specimen,False
-narsnet2025,narsnet,2025,28,figure,F10,"Figure 10: Resistance profile of Enterococcus species in urine (N=15,266) by location type",Enterococcus species,"urine (N=15,266) by location type",specimen,False
+narsnet2025,narsnet,2025,27,figure,F9,"Figure 9: Resistance profile of Enterococcus species in blood (N=3,677) by location type",Enterococcus species,"blood (N=3,677) by location type",specimen,True
+narsnet2025,narsnet,2025,28,figure,F10,"Figure 10: Resistance profile of Enterococcus species in urine (N=15,266) by location type",Enterococcus species,"urine (N=15,266) by location type",specimen,True
 narsnet2025,narsnet,2025,30,table,8,"Table 8: Resistance profile of Escherichia coli (N=68,341)",Escherichia coli,,specimen,True
 narsnet2025,narsnet,2025,31,figure,F11,"Figure 11: Resistance profile of Escherichia coli isolated from blood (N=3,795) by location type",Escherichia coli,"blood (N=3,795) by location type",specimen,False
-narsnet2025,narsnet,2025,32,figure,F12,"Figure 12: Resistance profile of Escherichia coli isolated from urine (N=47,226) by location type",Escherichia coli,"urine (N=47,226) by location type",specimen,False
+narsnet2025,narsnet,2025,32,figure,F12,"Figure 12: Resistance profile of Escherichia coli isolated from urine (N=47,226) by location type",Escherichia coli,"urine (N=47,226) by location type",specimen,True
 narsnet2025,narsnet,2025,34,table,9,"Table 9: Resistance profile of Klebsiella species (N=52,597)",Klebsiella species,,specimen,True
-narsnet2025,narsnet,2025,35,figure,F13,"Figure 13: Resistance profile of Klebsiella species isolated from blood (N=9,478) by location type",Klebsiella species,"blood (N=9,478) by location type",specimen,False
+narsnet2025,narsnet,2025,35,figure,F13,"Figure 13: Resistance profile of Klebsiella species isolated from blood (N=9,478) by location type",Klebsiella species,"blood (N=9,478) by location type",specimen,True
 narsnet2025,narsnet,2025,36,table,10,Table 10: Resistance profile of Salmonella enterica Typhi and Paratyphi (N=1145) from,Salmonella enterica Typhi and Paratyphi,,specimen,True
 narsnet2025,narsnet,2025,37,table,11,Table 11: Resistance profile of Salmonella enterica Typhi and Paratyphi (N=31) from stool,Salmonella enterica Typhi and Paratyphi,stool,specimen,True
 narsnet2025,narsnet,2025,37,table,11,Table 11: Resistance profile of Shigella species (N=120) from stool specimens,Shigella species,stool specimens,specimen,True
 narsnet2025,narsnet,2025,39,table,12,"Table 12: Resistance profile of Pseudomonas species (N=26,637)",Pseudomonas species,,specimen,True
-narsnet2025,narsnet,2025,40,figure,F14,"Figure 14: Resistance profile of Pseudomonas species isolated from blood (N=4,478) by location type",Pseudomonas species,"blood (N=4,478) by location type",specimen,False
+narsnet2025,narsnet,2025,40,figure,F14,"Figure 14: Resistance profile of Pseudomonas species isolated from blood (N=4,478) by location type",Pseudomonas species,"blood (N=4,478) by location type",specimen,True
 narsnet2025,narsnet,2025,42,table,13,"Table 13: Resistance profile of Acinetobacter species (N=22,711)",Acinetobacter species,,specimen,True
-narsnet2025,narsnet,2025,43,figure,F15,"Figure 15: Resistance profile of Acinetobacter species isolated from blood (N=8,890) by location type",Acinetobacter species,"blood (N=8,890) by location type",specimen,False
+narsnet2025,narsnet,2025,43,figure,F15,"Figure 15: Resistance profile of Acinetobacter species isolated from blood (N=8,890) by location type",Acinetobacter species,"blood (N=8,890) by location type",specimen,True
 narsnet2025,narsnet,2025,44,table,14,Table 14: Resistance profile of Vibrio cholerae (N=106),Vibrio cholerae,,specimen,True
-narsnet2025,narsnet,2025,45,figure,F16,Figure 16: Trends of Methicillin-resistant S. aureus (MRSA) isolated from blood (2017-2025),Methicillin-resistant S. aureus (MRSA),blood (2017-2025),trend,False
-narsnet2025,narsnet,2025,45,figure,F17,Figure 17: Trends of Linezolid resistant Staphylococcus aureus isolated from blood (2018 to,Linezolid resistant Staphylococcus aureus,blood (2018 to,trend,False
-narsnet2025,narsnet,2025,46,figure,F18,Figure 18: Trends of Vancomycin resistant Enterococcus sp. (VRE) isolated from blood (2018-,Vancomycin resistant Enterococcus sp. (VRE),blood (2018-,trend,False
-narsnet2025,narsnet,2025,46,figure,F19,Figure 19: Trends of Extended spectrum beta-lactamase (ESBL) producing E. coli isolated from,Extended spectrum beta-lactamase (ESBL) producing E. coli,,trend,False
-narsnet2025,narsnet,2025,47,figure,F20,Figure 20: Trends of Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella spp. in,Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella spp. in,,trend,False
-narsnet2025,narsnet,2025,47,figure,F21,Figure 21: Four-year trend analysis (2022-2025) of Carbapenemase producing E. coli and,Carbapenemase producing E. coli and,,trend,False
+narsnet2025,narsnet,2025,45,figure,F16,Figure 16: Trends of Methicillin-resistant S. aureus (MRSA) isolated from blood (2017-2025),Methicillin-resistant S. aureus (MRSA),blood (2017-2025),trend,True
+narsnet2025,narsnet,2025,45,figure,F17,Figure 17: Trends of Linezolid resistant Staphylococcus aureus isolated from blood (2018 to,Linezolid resistant Staphylococcus aureus,blood (2018 to,trend,True
+narsnet2025,narsnet,2025,46,figure,F18,Figure 18: Trends of Vancomycin resistant Enterococcus sp. (VRE) isolated from blood (2018-,Vancomycin resistant Enterococcus sp. (VRE),blood (2018-,trend,True
+narsnet2025,narsnet,2025,46,figure,F19,Figure 19: Trends of Extended spectrum beta-lactamase (ESBL) producing E. coli isolated from,Extended spectrum beta-lactamase (ESBL) producing E. coli,,trend,True
+narsnet2025,narsnet,2025,47,figure,F20,Figure 20: Trends of Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella spp. in,Extended-Spectrum Beta-Lactamase (ESBL) producing Klebsiella spp. in,,trend,True
+narsnet2025,narsnet,2025,47,figure,F21,Figure 21: Four-year trend analysis (2022-2025) of Carbapenemase producing E. coli and,Carbapenemase producing E. coli and,,trend,True
 narsnet2025,narsnet,2025,48,figure,F22,Figure 22: Four-year trend analysis (2022-2025) of Carbapenemase producing Pseudomonas,Carbapenemase producing Pseudomonas,,trend,False
-narsnet2025,narsnet,2025,50,figure,F23,Figure 23: Distribution of NDA & OXA-48 gene in Klebsiella species,NDA & OXA-48 gene in Klebsiella species,,single,False
-narsnet2025,narsnet,2025,50,figure,F24,Figure 24: Distribution of NDA & OXA-48 gene in E. coli,NDA & OXA-48 gene in E. coli,,single,False
-narsnet2025,narsnet,2025,51,figure,F25,Figure 25: Distribution of NDA & OXA-48 gene in Acinetobacter species,NDA & OXA-48 gene in Acinetobacter species,,single,False
-narsnet2025,narsnet,2025,51,figure,F26,Figure 26: Distribution of NDA & OXA-48 gene in Pseudomonas species,NDA & OXA-48 gene in Pseudomonas species,,single,False
+narsnet2025,narsnet,2025,50,figure,F23,Figure 23: Distribution of NDA & OXA-48 gene in Klebsiella species,NDA & OXA-48 gene in Klebsiella species,,single,True
+narsnet2025,narsnet,2025,50,figure,F24,Figure 24: Distribution of NDA & OXA-48 gene in E. coli,NDA & OXA-48 gene in E. coli,,single,True
+narsnet2025,narsnet,2025,51,figure,F25,Figure 25: Distribution of NDA & OXA-48 gene in Acinetobacter species,NDA & OXA-48 gene in Acinetobacter species,,single,True
+narsnet2025,narsnet,2025,51,figure,F26,Figure 26: Distribution of NDA & OXA-48 gene in Pseudomonas species,NDA & OXA-48 gene in Pseudomonas species,,single,True
 narsnet2025,narsnet,2025,52,figure,F27,Figure 27: Distribution of vanA & vanB genes in Enterococcus species,vanA & vanB genes in Enterococcus species,,single,False
 narsnet2025,narsnet,2025,56,figure,F28,Figure 28: Pie chart illustrating the percentage distribution of various yeast species,various yeast species,,single,False
 narsnet2025,narsnet,2025,57,table,15,Table 15: Distribution of other (8%) yeast species identified at the NRL,other (8%) yeast species identified at the NRL,,single,False
@@ -316,120 +316,120 @@ narsnet_bull_2023h1,narsnet,2023,2,figure,F3,Figure 3- Distribution of priority 
 narsnet_bull_2023h1,narsnet,2023,3,figure,F5,Figure 5- Distribution of priority pathogens isolates by,priority pathogens isolates by,,single,False
 narsnet_bull_2023h1,narsnet,2023,3,figure,F4,"Figure 4- Distribution of each priority pathogen by location type (N=67,505)",each priority pathogen by location type,,single,False
 narsnet_bull_2023h1,narsnet,2023,3,table,1,"Table 1- Distribution of priority pathogen by specimen type (N=67,505), NARS-Net (Jan 2023-June 2023)",priority pathogen by specimen type,,single,False
-narsnet_bull_2023h1,narsnet,2023,4,figure,F6,"Fig. 6: Resistance profile of a) Staph aureus (N=2,487) and b) Enterococcus species (N=1,510) in blood, NARS-Net (Jan 23 -",a) Staph aureus,"blood, NARS-Net (Jan 23 -",specimen,False
-narsnet_bull_2023h1,narsnet,2023,5,figure,F6,"Fig. 6: Resistance profile of a) E.coli (N=1,361) and b) Klebsiella spp. (N=2,630) in blood by location type, NARS-Net (Jan 23 -",a) E.coli,"blood by location type, NARS-Net (Jan 23 -",specimen,False
+narsnet_bull_2023h1,narsnet,2023,4,figure,F6,"Fig. 6: Resistance profile of a) Staph aureus (N=2,487) and b) Enterococcus species (N=1,510) in blood, NARS-Net (Jan 23 -",a) Staph aureus,"blood, NARS-Net (Jan 23 -",specimen,True
+narsnet_bull_2023h1,narsnet,2023,5,figure,F6,"Fig. 6: Resistance profile of a) E.coli (N=1,361) and b) Klebsiella spp. (N=2,630) in blood by location type, NARS-Net (Jan 23 -",a) E.coli,"blood by location type, NARS-Net (Jan 23 -",specimen,True
 narsnet_bull_2023h1,narsnet,2023,6,figure,F7,"Fig. 7: Resistance profile of a) E.coli (N=1,361) and b) Klebsiella spp. (N=2,630) in urine by location type, NARS-Net",a) E.coli,"urine by location type, NARS-Net",specimen,True
 narsnet_bull_2023h1,narsnet,2023,6,table,2,"Table 2: Resistance profile of Salmonella seovar Typhi & Paratyphi from blood, NARS-Net (Jan 23 – June 23)",Salmonella seovar Typhi & Paratyphi,"blood, NARS-Net (Jan 23 – June 23)",specimen,True
-narsnet_bull_2023h1,narsnet,2023,7,figure,F8,"Fig. 8 - Resistance profile of a) Pseudomonas species (N=1,235) and b) Acinetobacter species (N=2,987) in blood, NARS-Net",a) Pseudomonas species,"blood, NARS-Net",specimen,False
+narsnet_bull_2023h1,narsnet,2023,7,figure,F8,"Fig. 8 - Resistance profile of a) Pseudomonas species (N=1,235) and b) Acinetobacter species (N=2,987) in blood, NARS-Net",a) Pseudomonas species,"blood, NARS-Net",specimen,True
 narsnet_bull_2023h2,narsnet,2023,2,figure,F2,Fig. 2- Laboratories under National AMR Surveillance,,,single,False
 narsnet_bull_2023h2,narsnet,2023,2,figure,F1,Fig. 1- Percentage Distribution of priority pathogen isolates,priority pathogen isolates,,single,False
 narsnet_bull_2023h2,narsnet,2023,2,figure,F3,Figure 3- Distribution of priority pathogens isolates by,priority pathogens isolates by,,single,False
 narsnet_bull_2023h2,narsnet,2023,3,figure,F4,"Figure 4- Distribution of each priority pathogen by location type (N=75,155)",each priority pathogen by location type,,single,False
 narsnet_bull_2023h2,narsnet,2023,3,table,1,"Table 1- Distribution of priority pathogen by specimen type (N=75,155), NARS-Net (July 2023 - December 2023)",priority pathogen by specimen type,,single,False
-narsnet_bull_2023h2,narsnet,2023,4,figure,F5,"Fig. 5: Resistance profile of a) Staph. aureus (N=2,717) and b) Enterococcus species (N=1,276) in blood by location type;",a) Staph. aureus,blood by location type;,specimen,False
-narsnet_bull_2023h2,narsnet,2023,5,figure,F6,"Fig. 6: Resistance profile of a) E.coli (N=1,442) and b) Klebsiella spp. (N=3,227) in blood by location type; *Location type of 37",a) E.coli,blood by location type; *Location type of 37,specimen,False
+narsnet_bull_2023h2,narsnet,2023,4,figure,F5,"Fig. 5: Resistance profile of a) Staph. aureus (N=2,717) and b) Enterococcus species (N=1,276) in blood by location type;",a) Staph. aureus,blood by location type;,specimen,True
+narsnet_bull_2023h2,narsnet,2023,5,figure,F6,"Fig. 6: Resistance profile of a) E.coli (N=1,442) and b) Klebsiella spp. (N=3,227) in blood by location type; *Location type of 37",a) E.coli,blood by location type; *Location type of 37,specimen,True
 narsnet_bull_2023h2,narsnet,2023,6,figure,F7,"Fig. 7: Resistance profile of a) E.coli (N=17,617) and b) Klebsiella spp. (N=7,764) in urine by location type; *Location type",a) E.coli,urine by location type; *Location type,specimen,True
 narsnet_bull_2023h2,narsnet,2023,6,table,2,Table 2: Resistance profile of Salmonella serovar Typhi & Paratyphi from blood,Salmonella serovar Typhi & Paratyphi,blood,specimen,True
-narsnet_bull_2023h2,narsnet,2023,7,figure,F8,"Fig. 8 - Resistance profile of a) Pseudomonas species (N=1,721) and b) Acinetobacter species (N=3,164) in blood; *Location",a) Pseudomonas species,blood; *Location,specimen,False
+narsnet_bull_2023h2,narsnet,2023,7,figure,F8,"Fig. 8 - Resistance profile of a) Pseudomonas species (N=1,721) and b) Acinetobacter species (N=3,164) in blood; *Location",a) Pseudomonas species,blood; *Location,specimen,True
 narsnet_bull_2024h1,narsnet,2024,2,figure,F1,Fig. 1- Distribution of priority pathogen isolates and Unique,priority pathogen isolates and Unique,,single,False
 narsnet_bull_2024h1,narsnet,2024,2,figure,F2,Fig. 2- Geographic location of NARS-Net laboratories,NARS-Net laboratories,,single,False
 narsnet_bull_2024h1,narsnet,2024,2,figure,F3,Fig. 3- Percentage Distribution of priority pathogen isolates,priority pathogen isolates,,single,False
-narsnet_bull_2024h1,narsnet,2024,3,figure,F4,Fig. 4- Distribution of each priority pathogen by location-type Fig. 5 - Distribution of all priority pathogen isolates by age,each priority pathogen by location-type Fig. 5 - Distribution of all priority pathogen isolates by age,,single,False
-narsnet_bull_2024h1,narsnet,2024,3,table,1,Table 1- Isolation of priority pathogen by specimen type,priority pathogen by specimen type,,single,False
-narsnet_bull_2024h1,narsnet,2024,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,False
-narsnet_bull_2024h1,narsnet,2024,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=11,528)",Staphylococcus aureus,,specimen,False
-narsnet_bull_2024h1,narsnet,2024,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=10,288)",Enterococcus species,,specimen,False
-narsnet_bull_2024h1,narsnet,2024,5,figure,F9,"Fig. 9- Resistance profile of a) S.aureus (N=3,486) and b) Enterococcus spp. (N=1,934) in blood by location type",a) S.aureus,blood by location type,specimen,False
-narsnet_bull_2024h1,narsnet,2024,6,table,4,"Table 4- Resistance Profile of E.coli (N=31,220)",E.coli,,specimen,False
-narsnet_bull_2024h1,narsnet,2024,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=20,726)",Klebsiella species,,specimen,False
-narsnet_bull_2024h1,narsnet,2024,7,figure,F10,"Fig. 10- Resistance profile of a) E.coli (N=1,752) and b) Klebsiella spp. (N=3,887) in blood by location type",a) E.coli,blood by location type,specimen,False
-narsnet_bull_2024h1,narsnet,2024,7,table,6,Table 6- Resistance profile of S. Typhi and Paratyphi,S. Typhi and Paratyphi,,specimen,False
-narsnet_bull_2024h1,narsnet,2024,8,figure,F11,"Fig. 11- Resistance profile of a) E.coli (N=21,688) and b) Klebsiella spp. (N=9,401) in urine by location type;",a) E.coli,urine by location type;,specimen,False
-narsnet_bull_2024h1,narsnet,2024,8,table,7,Table 7- Resistance profile of Shigella species (N=21),Shigella species,,specimen,False
-narsnet_bull_2024h1,narsnet,2024,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=9,395)",Pseudomonas species,,specimen,False
-narsnet_bull_2024h1,narsnet,2024,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=9,202)",Acinetobacter species,,specimen,False
-narsnet_bull_2024h1,narsnet,2024,10,figure,F8,"Fig. 8 - Resistance profile of a) Pseudomonas species (N=1,695) and b) Acinetobacter species (N=3,744) in blood",a) Pseudomonas species,blood,specimen,False
-narsnet_bull_2024h1,narsnet,2024,10,table,10,Table 10- Resistance profile of V.cholerae (N=83),V.cholerae,,specimen,False
+narsnet_bull_2024h1,narsnet,2024,3,figure,F4,Fig. 4- Distribution of each priority pathogen by location-type Fig. 5 - Distribution of all priority pathogen isolates by age,each priority pathogen by location-type Fig. 5 - Distribution of all priority pathogen isolates by age,,single,True
+narsnet_bull_2024h1,narsnet,2024,3,table,1,Table 1- Isolation of priority pathogen by specimen type,priority pathogen by specimen type,,single,True
+narsnet_bull_2024h1,narsnet,2024,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,True
+narsnet_bull_2024h1,narsnet,2024,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=11,528)",Staphylococcus aureus,,specimen,True
+narsnet_bull_2024h1,narsnet,2024,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=10,288)",Enterococcus species,,specimen,True
+narsnet_bull_2024h1,narsnet,2024,5,figure,F9,"Fig. 9- Resistance profile of a) S.aureus (N=3,486) and b) Enterococcus spp. (N=1,934) in blood by location type",a) S.aureus,blood by location type,specimen,True
+narsnet_bull_2024h1,narsnet,2024,6,table,4,"Table 4- Resistance Profile of E.coli (N=31,220)",E.coli,,specimen,True
+narsnet_bull_2024h1,narsnet,2024,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=20,726)",Klebsiella species,,specimen,True
+narsnet_bull_2024h1,narsnet,2024,7,figure,F10,"Fig. 10- Resistance profile of a) E.coli (N=1,752) and b) Klebsiella spp. (N=3,887) in blood by location type",a) E.coli,blood by location type,specimen,True
+narsnet_bull_2024h1,narsnet,2024,7,table,6,Table 6- Resistance profile of S. Typhi and Paratyphi,S. Typhi and Paratyphi,,specimen,True
+narsnet_bull_2024h1,narsnet,2024,8,figure,F11,"Fig. 11- Resistance profile of a) E.coli (N=21,688) and b) Klebsiella spp. (N=9,401) in urine by location type;",a) E.coli,urine by location type;,specimen,True
+narsnet_bull_2024h1,narsnet,2024,8,table,7,Table 7- Resistance profile of Shigella species (N=21),Shigella species,,specimen,True
+narsnet_bull_2024h1,narsnet,2024,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=9,395)",Pseudomonas species,,specimen,True
+narsnet_bull_2024h1,narsnet,2024,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=9,202)",Acinetobacter species,,specimen,True
+narsnet_bull_2024h1,narsnet,2024,10,figure,F8,"Fig. 8 - Resistance profile of a) Pseudomonas species (N=1,695) and b) Acinetobacter species (N=3,744) in blood",a) Pseudomonas species,blood,specimen,True
+narsnet_bull_2024h1,narsnet,2024,10,table,10,Table 10- Resistance profile of V.cholerae (N=83),V.cholerae,,specimen,True
 narsnet_bull_2024h2,narsnet,2024,2,figure,F1,Fig. 1- Geographic location of NARS-Net laboratories,NARS-Net laboratories,,single,False
 narsnet_bull_2024h2,narsnet,2024,2,figure,F2,Fig. 2- Distribution of priority pathogen isolates and unique,priority pathogen isolates and unique,,single,False
 narsnet_bull_2024h2,narsnet,2024,2,figure,F3,Fig. 3- Percentage distribution of priority pathogen isolates,priority pathogen isolates,,single,False
 narsnet_bull_2024h2,narsnet,2024,2,figure,F4,Fig. 4- Distribution of all priority pathogen isolates by,all priority pathogen isolates by,,single,False
 narsnet_bull_2024h2,narsnet,2024,2,figure,F5,Fig. 5- Distribution of priority pathogen isolates by location,priority pathogen isolates by location,,single,False
-narsnet_bull_2024h2,narsnet,2024,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,False
-narsnet_bull_2024h2,narsnet,2024,3,table,1,Table 1- Isolation of priority pathogen by specimen type,priority pathogen by specimen type,,single,False
-narsnet_bull_2024h2,narsnet,2024,3,figure,F7,Fig. 7- Isolation of priority pathogen isolates from a),priority pathogen isolates,,single,False
-narsnet_bull_2024h2,narsnet,2024,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=12,405)",Staphylococcus aureus,,specimen,False
-narsnet_bull_2024h2,narsnet,2024,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=9,691)",Enterococcus species,,specimen,False
-narsnet_bull_2024h2,narsnet,2024,5,figure,F8,"Fig. 8- Resistance profile of a) S. aureus (N=3,476) and b) Enterococcus spp. (N=1,746) in blood by location type",a) S. aureus,blood by location type,specimen,False
-narsnet_bull_2024h2,narsnet,2024,6,table,4,"Table 4- Resistance Profile of E. coli (N=33,066)",E. coli,,specimen,False
-narsnet_bull_2024h2,narsnet,2024,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=20,726)",Klebsiella species,,specimen,False
-narsnet_bull_2024h2,narsnet,2024,7,figure,F9,"Fig. 9- Resistance profile of a) E. coli (N=1,870) and b) Klebsiella spp. (N=4,131) in blood by location type",a) E. coli,blood by location type,specimen,False
-narsnet_bull_2024h2,narsnet,2024,7,table,6,Table 6- Resistance profile of S. Typhi and S. Paratyphi,S. Typhi and S. Paratyphi,,specimen,False
-narsnet_bull_2024h2,narsnet,2024,8,figure,F10,"Fig. 10- Resistance profile of a) E. coli (N=23,039) and b) Klebsiella spp. (N=11,212) in urine by location type",a) E. coli,urine by location type,specimen,False
-narsnet_bull_2024h2,narsnet,2024,8,table,7,Table 7- Resistance profile of Shigella species (N=60),Shigella species,,specimen,False
-narsnet_bull_2024h2,narsnet,2024,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=12,439)",Pseudomonas species,,specimen,False
-narsnet_bull_2024h2,narsnet,2024,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=9,926)",Acinetobacter species,,specimen,False
-narsnet_bull_2024h2,narsnet,2024,10,figure,F11,"Fig. 11 - Resistance profile of a) Pseudomonas species (N=1,838) and b) Acinetobacter species (N=3,744)",a) Pseudomonas species,,specimen,False
-narsnet_bull_2024h2,narsnet,2024,10,table,10,Table 10- Resistance profile of V. cholerae (N=157),V. cholerae,,specimen,False
+narsnet_bull_2024h2,narsnet,2024,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,True
+narsnet_bull_2024h2,narsnet,2024,3,table,1,Table 1- Isolation of priority pathogen by specimen type,priority pathogen by specimen type,,single,True
+narsnet_bull_2024h2,narsnet,2024,3,figure,F7,Fig. 7- Isolation of priority pathogen isolates from a),priority pathogen isolates,,single,True
+narsnet_bull_2024h2,narsnet,2024,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=12,405)",Staphylococcus aureus,,specimen,True
+narsnet_bull_2024h2,narsnet,2024,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=9,691)",Enterococcus species,,specimen,True
+narsnet_bull_2024h2,narsnet,2024,5,figure,F8,"Fig. 8- Resistance profile of a) S. aureus (N=3,476) and b) Enterococcus spp. (N=1,746) in blood by location type",a) S. aureus,blood by location type,specimen,True
+narsnet_bull_2024h2,narsnet,2024,6,table,4,"Table 4- Resistance Profile of E. coli (N=33,066)",E. coli,,specimen,True
+narsnet_bull_2024h2,narsnet,2024,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=20,726)",Klebsiella species,,specimen,True
+narsnet_bull_2024h2,narsnet,2024,7,figure,F9,"Fig. 9- Resistance profile of a) E. coli (N=1,870) and b) Klebsiella spp. (N=4,131) in blood by location type",a) E. coli,blood by location type,specimen,True
+narsnet_bull_2024h2,narsnet,2024,7,table,6,Table 6- Resistance profile of S. Typhi and S. Paratyphi,S. Typhi and S. Paratyphi,,specimen,True
+narsnet_bull_2024h2,narsnet,2024,8,figure,F10,"Fig. 10- Resistance profile of a) E. coli (N=23,039) and b) Klebsiella spp. (N=11,212) in urine by location type",a) E. coli,urine by location type,specimen,True
+narsnet_bull_2024h2,narsnet,2024,8,table,7,Table 7- Resistance profile of Shigella species (N=60),Shigella species,,specimen,True
+narsnet_bull_2024h2,narsnet,2024,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=12,439)",Pseudomonas species,,specimen,True
+narsnet_bull_2024h2,narsnet,2024,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=9,926)",Acinetobacter species,,specimen,True
+narsnet_bull_2024h2,narsnet,2024,10,figure,F11,"Fig. 11 - Resistance profile of a) Pseudomonas species (N=1,838) and b) Acinetobacter species (N=3,744)",a) Pseudomonas species,,specimen,True
+narsnet_bull_2024h2,narsnet,2024,10,table,10,Table 10- Resistance profile of V. cholerae (N=157),V. cholerae,,specimen,True
 narsnet_bull_2025h1,narsnet,2025,2,figure,F1,Fig. 1- Geographic location of NARS-Net Laboratories,NARS-Net Laboratories,,single,False
 narsnet_bull_2025h1,narsnet,2025,2,figure,F2,Fig. 2- Distribution of priority pathogen isolates and Unique,priority pathogen isolates and Unique,,single,False
 narsnet_bull_2025h1,narsnet,2025,2,figure,F3,Fig. 3- Percentage Distribution of priority pathogen isolates,priority pathogen isolates,,single,False
 narsnet_bull_2025h1,narsnet,2025,2,figure,F5,Fig. 5- Distribution of all priority pathogen isolates by,all priority pathogen isolates by,,single,False
-narsnet_bull_2025h1,narsnet,2025,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,False
-narsnet_bull_2025h1,narsnet,2025,3,figure,F7,Fig. 7- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,False
-narsnet_bull_2025h1,narsnet,2025,3,table,1,Table 1- Isolation of priority pathogens by specimen type,priority pathogens by specimen type,,single,False
-narsnet_bull_2025h1,narsnet,2025,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=11,411)",Staphylococcus aureus,,specimen,False
-narsnet_bull_2025h1,narsnet,2025,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=11,575)",Enterococcus species,,specimen,False
-narsnet_bull_2025h1,narsnet,2025,5,figure,F8,"Fig. 8- Resistance profile of a) S.aureus (N=3,171) and b) Enterococcus spp. (N=1,878) in blood by location type",a) S.aureus,blood by location type,specimen,False
-narsnet_bull_2025h1,narsnet,2025,6,table,4,"Table 4- Resistance Profile of E.coli (N=33,025)",E.coli,,specimen,False
-narsnet_bull_2025h1,narsnet,2025,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=24,185)",Klebsiella species,,specimen,False
-narsnet_bull_2025h1,narsnet,2025,7,figure,F9,"Fig. 9- Resistance Profile of E.coli (N=1,749) and Klebsiella species (N=4,269) in blood by location type",E.coli,blood by location type,specimen,False
-narsnet_bull_2025h1,narsnet,2025,7,table,6,Table 6- Resistance profile of S. Typhi and S. Paratyphi,S. Typhi and S. Paratyphi,,specimen,False
-narsnet_bull_2025h1,narsnet,2025,8,figure,F10,"Fig. 10- Resistance Profile of E.coli (N=1,749) in urine by location type",E.coli,urine by location type,specimen,False
-narsnet_bull_2025h1,narsnet,2025,8,table,7,Table 7- Resistance profile of Shigella species (N=84),Shigella species,,specimen,False
-narsnet_bull_2025h1,narsnet,2025,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=12,130)",Pseudomonas species,,specimen,False
-narsnet_bull_2025h1,narsnet,2025,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=11,153)",Acinetobacter species,,specimen,False
-narsnet_bull_2025h1,narsnet,2025,10,table,10,Table 10- Resistance profile of V.cholerae (N=19),V.cholerae,,specimen,False
-narsnet_bull_2025h1,narsnet,2025,10,figure,F11,"Fig. 11- Resistance Profile of Pseudomonas species (N=1,992) and Acinetobacter species (N=4,321) in",Pseudomonas species,,specimen,False
+narsnet_bull_2025h1,narsnet,2025,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,True
+narsnet_bull_2025h1,narsnet,2025,3,figure,F7,Fig. 7- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,True
+narsnet_bull_2025h1,narsnet,2025,3,table,1,Table 1- Isolation of priority pathogens by specimen type,priority pathogens by specimen type,,single,True
+narsnet_bull_2025h1,narsnet,2025,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=11,411)",Staphylococcus aureus,,specimen,True
+narsnet_bull_2025h1,narsnet,2025,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=11,575)",Enterococcus species,,specimen,True
+narsnet_bull_2025h1,narsnet,2025,5,figure,F8,"Fig. 8- Resistance profile of a) S.aureus (N=3,171) and b) Enterococcus spp. (N=1,878) in blood by location type",a) S.aureus,blood by location type,specimen,True
+narsnet_bull_2025h1,narsnet,2025,6,table,4,"Table 4- Resistance Profile of E.coli (N=33,025)",E.coli,,specimen,True
+narsnet_bull_2025h1,narsnet,2025,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=24,185)",Klebsiella species,,specimen,True
+narsnet_bull_2025h1,narsnet,2025,7,figure,F9,"Fig. 9- Resistance Profile of E.coli (N=1,749) and Klebsiella species (N=4,269) in blood by location type",E.coli,blood by location type,specimen,True
+narsnet_bull_2025h1,narsnet,2025,7,table,6,Table 6- Resistance profile of S. Typhi and S. Paratyphi,S. Typhi and S. Paratyphi,,specimen,True
+narsnet_bull_2025h1,narsnet,2025,8,figure,F10,"Fig. 10- Resistance Profile of E.coli (N=1,749) in urine by location type",E.coli,urine by location type,specimen,True
+narsnet_bull_2025h1,narsnet,2025,8,table,7,Table 7- Resistance profile of Shigella species (N=84),Shigella species,,specimen,True
+narsnet_bull_2025h1,narsnet,2025,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=12,130)",Pseudomonas species,,specimen,True
+narsnet_bull_2025h1,narsnet,2025,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=11,153)",Acinetobacter species,,specimen,True
+narsnet_bull_2025h1,narsnet,2025,10,table,10,Table 10- Resistance profile of V.cholerae (N=19),V.cholerae,,specimen,True
+narsnet_bull_2025h1,narsnet,2025,10,figure,F11,"Fig. 11- Resistance Profile of Pseudomonas species (N=1,992) and Acinetobacter species (N=4,321) in",Pseudomonas species,,specimen,True
 narsnet_bull_2025h2,narsnet,2025,2,figure,F1,Fig. 1- Geographic location of 62 NARS-Net Laboratories,62 NARS-Net Laboratories,,single,False
 narsnet_bull_2025h2,narsnet,2025,2,figure,F2,Fig. 2- Distribution of priority pathogen isolates and Unique,priority pathogen isolates and Unique,,single,False
 narsnet_bull_2025h2,narsnet,2025,2,figure,F3,Fig. 3- Percentage Distribution of priority pathogen isolates,priority pathogen isolates,,single,False
 narsnet_bull_2025h2,narsnet,2025,2,figure,F5,Fig. 5- Distribution of all priority pathogen isolates by,all priority pathogen isolates by,,single,False
-narsnet_bull_2025h2,narsnet,2025,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,False
-narsnet_bull_2025h2,narsnet,2025,3,figure,F7,Fig. 7- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,False
-narsnet_bull_2025h2,narsnet,2025,3,table,1,Table 1- Isolation of priority pathogens by specimen type,priority pathogens by specimen type,,single,False
-narsnet_bull_2025h2,narsnet,2025,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=13,630)",Staphylococcus aureus,,specimen,False
-narsnet_bull_2025h2,narsnet,2025,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=13,378)",Enterococcus species,,specimen,False
-narsnet_bull_2025h2,narsnet,2025,5,figure,F8,"Fig. 8- Resistance profile of a) S.aureus (N=3,996) and b) Enterococcus spp. (N=2,222) in blood by location type",a) S.aureus,blood by location type,specimen,False
-narsnet_bull_2025h2,narsnet,2025,6,table,4,"Table 4- Resistance Profile of E.coli (N=47,886)",E.coli,,specimen,False
-narsnet_bull_2025h2,narsnet,2025,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=35,055)",Klebsiella species,,specimen,False
-narsnet_bull_2025h2,narsnet,2025,7,figure,F9,"Fig. 9- Resistance Profile of a) E.coli (N=3,474) and b) Klebsiella species (N=6,362) in blood by location type",a) E.coli,blood by location type,specimen,False
-narsnet_bull_2025h2,narsnet,2025,7,table,6,Table 6- Resistance profile of S. Typhi and S. Paratyphi,S. Typhi and S. Paratyphi,,specimen,False
-narsnet_bull_2025h2,narsnet,2025,8,figure,F10,"Fig. 10- Resistance Profile of E.coli (N=34,122) in urine by location type",E.coli,urine by location type,specimen,False
-narsnet_bull_2025h2,narsnet,2025,8,table,7,Table 7- Resistance profile of Shigella species (N=64),Shigella species,,specimen,False
-narsnet_bull_2025h2,narsnet,2025,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=17,891)",Pseudomonas species,,specimen,False
-narsnet_bull_2025h2,narsnet,2025,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=12,815)",Acinetobacter species,,specimen,False
-narsnet_bull_2025h2,narsnet,2025,10,table,10,Table 10- Resistance profile of V.cholerae (N=99),V.cholerae,,specimen,False
-narsnet_bull_2025h2,narsnet,2025,10,figure,F11,"Fig. 11- Resistance Profile of a) Pseudomonas species (N=2,924) and b) Acinetobacter species (N=5,104)",a) Pseudomonas species,,specimen,False
+narsnet_bull_2025h2,narsnet,2025,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,True
+narsnet_bull_2025h2,narsnet,2025,3,figure,F7,Fig. 7- Distribution of priority pathogen isolates by,priority pathogen isolates by,,single,True
+narsnet_bull_2025h2,narsnet,2025,3,table,1,Table 1- Isolation of priority pathogens by specimen type,priority pathogens by specimen type,,single,True
+narsnet_bull_2025h2,narsnet,2025,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=13,630)",Staphylococcus aureus,,specimen,True
+narsnet_bull_2025h2,narsnet,2025,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=13,378)",Enterococcus species,,specimen,True
+narsnet_bull_2025h2,narsnet,2025,5,figure,F8,"Fig. 8- Resistance profile of a) S.aureus (N=3,996) and b) Enterococcus spp. (N=2,222) in blood by location type",a) S.aureus,blood by location type,specimen,True
+narsnet_bull_2025h2,narsnet,2025,6,table,4,"Table 4- Resistance Profile of E.coli (N=47,886)",E.coli,,specimen,True
+narsnet_bull_2025h2,narsnet,2025,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=35,055)",Klebsiella species,,specimen,True
+narsnet_bull_2025h2,narsnet,2025,7,figure,F9,"Fig. 9- Resistance Profile of a) E.coli (N=3,474) and b) Klebsiella species (N=6,362) in blood by location type",a) E.coli,blood by location type,specimen,True
+narsnet_bull_2025h2,narsnet,2025,7,table,6,Table 6- Resistance profile of S. Typhi and S. Paratyphi,S. Typhi and S. Paratyphi,,specimen,True
+narsnet_bull_2025h2,narsnet,2025,8,figure,F10,"Fig. 10- Resistance Profile of E.coli (N=34,122) in urine by location type",E.coli,urine by location type,specimen,True
+narsnet_bull_2025h2,narsnet,2025,8,table,7,Table 7- Resistance profile of Shigella species (N=64),Shigella species,,specimen,True
+narsnet_bull_2025h2,narsnet,2025,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=17,891)",Pseudomonas species,,specimen,True
+narsnet_bull_2025h2,narsnet,2025,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=12,815)",Acinetobacter species,,specimen,True
+narsnet_bull_2025h2,narsnet,2025,10,table,10,Table 10- Resistance profile of V.cholerae (N=99),V.cholerae,,specimen,True
+narsnet_bull_2025h2,narsnet,2025,10,figure,F11,"Fig. 11- Resistance Profile of a) Pseudomonas species (N=2,924) and b) Acinetobacter species (N=5,104)",a) Pseudomonas species,,specimen,True
 narsnet_bull_2026h1,narsnet,2026,1,figure,F1,Fig. 1- Geographic location of 62 NARS-Net,62 NARS-Net,,single,False
 narsnet_bull_2026h1,narsnet,2026,2,figure,F2,Fig. 2- Flowchart to obtain a clean WHONET Datafile,,,single,False
 narsnet_bull_2026h1,narsnet,2026,2,figure,F3,Fig. 3- Percentage Distribution of priority pathogen isolates,priority pathogen isolates,,single,False
 narsnet_bull_2026h1,narsnet,2026,2,figure,F5,Fig. 5- Age distribution among unique patients included in,,,single,False
-narsnet_bull_2026h1,narsnet,2026,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by location,priority pathogen isolates by location,,single,False
-narsnet_bull_2026h1,narsnet,2026,3,table,1,Table 1- Isolation of priority pathogens by specimen type,priority pathogens by specimen type,,single,False
-narsnet_bull_2026h1,narsnet,2026,3,figure,F7,Fig. 7- Distribution of priority pathogen isolates by location-,priority pathogen isolates by location-,,single,False
-narsnet_bull_2026h1,narsnet,2026,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=13,813)",Staphylococcus aureus,,specimen,False
-narsnet_bull_2026h1,narsnet,2026,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=16,612)",Enterococcus species,,specimen,False
-narsnet_bull_2026h1,narsnet,2026,5,figure,F8,"Fig. 8- Resistance profile of a) S.aureus (N=4,062) and b) Enterococcus spp. (N=3,132) in blood by location type",a) S.aureus,blood by location type,specimen,False
-narsnet_bull_2026h1,narsnet,2026,6,table,4,"Table 4- Resistance Profile of E.coli (N=53,584)",E.coli,,specimen,False
-narsnet_bull_2026h1,narsnet,2026,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=34,541)",Klebsiella species,,specimen,False
-narsnet_bull_2026h1,narsnet,2026,7,figure,F9,"Fig. 9- Resistance Profile of a) E.coli (N=4,099) and b) Klebsiella species (N=6,297) in blood by location type",a) E.coli,blood by location type,specimen,False
-narsnet_bull_2026h1,narsnet,2026,8,figure,F10,"Fig. 10 Resistance Profile of E.coli (N=38,105*location type was unknown for 4 isolates) in urine by location type",E.coli,urine by location type,specimen,False
-narsnet_bull_2026h1,narsnet,2026,8,table,6,Table 6- Resistance profile of S. Typhi and S. Paratyphi,S. Typhi and S. Paratyphi,,specimen,False
-narsnet_bull_2026h1,narsnet,2026,8,table,7,Table 7- Resistance profile of Shigella species (N=106),Shigella species,,specimen,False
-narsnet_bull_2026h1,narsnet,2026,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=15,961)",Pseudomonas species,,specimen,False
-narsnet_bull_2026h1,narsnet,2026,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=13,935)",Acinetobacter species,,specimen,False
-narsnet_bull_2026h1,narsnet,2026,10,figure,F11,"Fig. 11- Resistance Profile of a) Pseudomonas species (N=2,685) and b) Acinetobacter species (N=5,572) in blood by",a) Pseudomonas species,blood by,specimen,False
+narsnet_bull_2026h1,narsnet,2026,3,figure,F6,Fig. 6- Distribution of priority pathogen isolates by location,priority pathogen isolates by location,,single,True
+narsnet_bull_2026h1,narsnet,2026,3,table,1,Table 1- Isolation of priority pathogens by specimen type,priority pathogens by specimen type,,single,True
+narsnet_bull_2026h1,narsnet,2026,3,figure,F7,Fig. 7- Distribution of priority pathogen isolates by location-,priority pathogen isolates by location-,,single,True
+narsnet_bull_2026h1,narsnet,2026,4,table,2,"Table 2- Resistance profile of Staphylococcus aureus (N=13,813)",Staphylococcus aureus,,specimen,True
+narsnet_bull_2026h1,narsnet,2026,4,table,3,"Table 3- Resistance profile of Enterococcus species (N=16,612)",Enterococcus species,,specimen,True
+narsnet_bull_2026h1,narsnet,2026,5,figure,F8,"Fig. 8- Resistance profile of a) S.aureus (N=4,062) and b) Enterococcus spp. (N=3,132) in blood by location type",a) S.aureus,blood by location type,specimen,True
+narsnet_bull_2026h1,narsnet,2026,6,table,4,"Table 4- Resistance Profile of E.coli (N=53,584)",E.coli,,specimen,True
+narsnet_bull_2026h1,narsnet,2026,6,table,5,"Table 5- Resistance profile of Klebsiella species (N=34,541)",Klebsiella species,,specimen,True
+narsnet_bull_2026h1,narsnet,2026,7,figure,F9,"Fig. 9- Resistance Profile of a) E.coli (N=4,099) and b) Klebsiella species (N=6,297) in blood by location type",a) E.coli,blood by location type,specimen,True
+narsnet_bull_2026h1,narsnet,2026,8,figure,F10,"Fig. 10 Resistance Profile of E.coli (N=38,105*location type was unknown for 4 isolates) in urine by location type",E.coli,urine by location type,specimen,True
+narsnet_bull_2026h1,narsnet,2026,8,table,6,Table 6- Resistance profile of S. Typhi and S. Paratyphi,S. Typhi and S. Paratyphi,,specimen,True
+narsnet_bull_2026h1,narsnet,2026,8,table,7,Table 7- Resistance profile of Shigella species (N=106),Shigella species,,specimen,True
+narsnet_bull_2026h1,narsnet,2026,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=15,961)",Pseudomonas species,,specimen,True
+narsnet_bull_2026h1,narsnet,2026,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=13,935)",Acinetobacter species,,specimen,True
+narsnet_bull_2026h1,narsnet,2026,10,figure,F11,"Fig. 11- Resistance Profile of a) Pseudomonas species (N=2,685) and b) Acinetobacter species (N=5,572) in blood by",a) Pseudomonas species,blood by,specimen,True
 amrsn2019,amrsn,2019,6,table,1.1,Table 1.1: Specimen wise distributions of major groups of organisms,major groups of organisms,,single,False
 amrsn2019,amrsn,2019,8,table,1.2,"Table 1.2: Distribution of species of organisms in isolates from OPD, ward and ICU",species of organisms in isolates,,location,False
 amrsn2019,amrsn,2019,10,table,1.3,Table 1.3: Specimen wise distributions of major species of family Enterobacteriaceae,major species of family Enterobacteriaceae,,single,False

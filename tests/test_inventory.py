@@ -96,3 +96,10 @@ def test_narrative_sentence_is_not_a_caption():
     assert parse_caption("Table 6.8 summarizes the antibiotic susceptibility profile of Diarrheagenic E. coli") is None
     assert parse_caption("Table 5.3 and Figure 5.1 represent yearly susceptibility trends of Salmonella Typhi") is None
     assert parse_caption("Table 3.2 Location-wise susceptible percentages of Escherichia coli")["table_no"] == "3.2"
+
+
+def test_has_counts_tested_resistant_layout_with_commas():
+    from hnet.inventory import _has_counts
+    page = "Antibiotic\nNumber tested\nNumber resistant\n%R\nCefoxitin\n3,650\n2,319\n64\nOxacillin\n8,203\n5,100\n62\n"
+    assert _has_counts(page, "narsnet")
+    assert not _has_counts("Figure 13 - Resistance profile\n89\n85\n81\n73\n", "narsnet")

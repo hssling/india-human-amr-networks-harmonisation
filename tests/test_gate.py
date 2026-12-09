@@ -7,7 +7,8 @@ COLS = ["organism", "matched_specimen", "year", "narsnet", "amrsn", "both", "blo
 
 
 def avail(rows):
-    return pd.DataFrame(rows, columns=COLS)
+    df = pd.DataFrame(rows, columns=COLS)
+    return df.assign(counts_narsnet=True, counts_amrsn=True, counts_icu=True)
 
 
 def test_g2_needs_three_report_years():
@@ -70,3 +71,28 @@ def test_clean_organisms_keeps_spp_period_and_splits():
     from hnet.gate import clean_organisms
     assert clean_organisms("E. coli and Klebsiella spp. obtained") == ["Escherichia coli", "Klebsiella species"]
     assert clean_organisms("Acinetobacter baumanii") == ["Acinetobacter baumannii"]
+
+
+# ---- final review fixes (C1) --------------------------------------------------------------------------------------
+def test_pooled_multi_specimen_figure_is_not_blood_only():
+    from hnet.gate import availability
+    a = availability(inv([
+        ("narsnet2018", "narsnet", 2018, "figure", "F4a", "Staph. aureus", "blood|PA|OSBF", "", False, False),
+    ]))
+    assert a[a["matched_specimen"] == "blood"].empty
+
+
+def test_g3_needs_denominators():
+    from hnet.gate import availability, evaluate_gate
+    a = availability(inv([
+        ("narsnet2017", "narsnet", 2017, "figure", "F9", "Escherichia coli", "blood", "", False, False),
+        ("narsnet2020", "narsnet", 2020, "table", "8", "E. coli", "blood|PA|OSBF|urine", "", False, True),
+    ]))
+    g = evaluate_gate(a)
+    assert g["g3_years"]["ecoli_3gc_blood"] == [2020]
+    assert 2017 in g["g3_not_reconstructable"]["ecoli_3gc_blood"]
+
+
+def test_staphylococci_alias_counts_for_s_aureus_availability():
+    from hnet.gate import clean_organisms
+    assert clean_organisms("staphylococci") == ["Staphylococcus aureus"]

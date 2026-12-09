@@ -63,3 +63,28 @@ def test_narsnet_2023_style_without_brackets():
 
 def test_narsnet_bare_number_alone_is_unparsed():
     assert parse_narsnet("1901")["status"] == "unparsed"
+
+
+# ---- final review fixes (I4, I5, M3) ------------------------------------------------------------------------------
+def test_amrsn_stray_digit_is_not_glued_into_numerator():
+    assert parse_amrsn("4539 9/99492 ( 4.6)")["status"] == "unparsed"
+
+
+def test_amrsn_numerator_above_denominator_is_implausible():
+    r = parse_amrsn("1595688 / 942 (73)")
+    assert r["status"] == "implausible"
+
+
+def test_amrsn_integer_percent_within_rounding_is_not_flagged():
+    assert parse_amrsn("10/88 (11)")["flag"] == ""
+    assert "printed" in parse_amrsn("10/88 (13)")["flag"]
+
+
+def test_amrsn_bare_dot_percent_does_not_raise():
+    assert parse_amrsn("3/8 (.)")["status"] in ("value", "unparsed")
+
+
+def test_label_with_value_tokens_is_detected():
+    from hnet.cells import label_has_values
+    assert label_has_values("1511 / Vancomycin (9")
+    assert not label_has_values("Piperacillin-tazobactam")

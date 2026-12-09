@@ -1,239 +1,232 @@
-organism,matched_specimen,year,narsnet,amrsn,both,blood_only_narsnet,blood_only_amrsn,amrsn_icu_bsi,pair_type,counts_narsnet,counts_amrsn,sources
-Acinetobacter baumannii,blood,2022,False,True,False,False,True,False,direct,False,True,amrsn2022:2.9;amrsn2022:F2.4
-Acinetobacter baumannii,blood,2023,False,True,False,False,True,False,direct,False,True,amrsn2023:2.9;amrsn2023:F2.3
-Acinetobacter baumannii,pus,2022,False,True,False,False,False,False,constructed,False,True,amrsn2022:2.21;amrsn2022:F2.16
-Acinetobacter baumannii,pus,2023,False,True,False,False,False,False,constructed,False,True,amrsn2023:2.19;amrsn2023:F2.13
-Acinetobacter species,blood,2019,True,False,False,True,False,False,direct,False,False,narsnet2019:10;narsnet2019:F20
-Acinetobacter species,blood,2020,True,False,False,True,False,False,direct,False,False,narsnet2020:12;narsnet2020:F24
-Acinetobacter species,blood,2021,True,False,False,True,False,False,direct,False,False,narsnet2021:10;narsnet2021:F15
-Acinetobacter species,blood,2022,True,False,False,True,False,False,direct,True,False,narsnet2022:11;narsnet2022:F18
-Acinetobacter species,blood,2023,True,False,False,True,False,False,direct,True,False,narsnet2023:12;narsnet2023:F18
-Acinetobacter species,blood,2024,True,False,False,True,False,False,direct,True,False,narsnet2024:13;narsnet2024:F15
-Acinetobacter species,blood,2025,True,False,False,True,False,False,direct,True,False,narsnet2025:13;narsnet2025:F15
-Acinetobacter species,non-urine non-faecal,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:10;narsnet2019:F20
-Acinetobacter species,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:12;narsnet2020:F24
-Acinetobacter species,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:10
-Acinetobacter species,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,narsnet2022:11
-Acinetobacter species,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,narsnet2023:12
-Acinetobacter species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:13
-Acinetobacter species,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:13
-Acinetobacter species,pus,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:10;narsnet2019:F20
-Acinetobacter species,pus,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:12;narsnet2020:F24
-Acinetobacter species,pus,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:10
-Acinetobacter species,pus,2022,True,False,False,False,False,False,constructed,True,False,narsnet2022:11
-Acinetobacter species,pus,2023,True,False,False,False,False,False,constructed,True,False,narsnet2023:12
-Acinetobacter species,pus,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:13
-Acinetobacter species,pus,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:13
-Acinetobacter species,urine,2019,True,False,False,False,False,False,direct,False,False,narsnet2019:10;narsnet2019:F20
-Acinetobacter species,urine,2020,True,False,False,False,False,False,direct,False,False,narsnet2020:12;narsnet2020:F24
-Acinetobacter species,urine,2021,True,False,False,False,False,False,direct,False,False,narsnet2021:10
-Acinetobacter species,urine,2022,True,False,False,False,False,False,direct,True,False,narsnet2022:11
-Acinetobacter species,urine,2023,True,False,False,False,False,False,direct,True,False,narsnet2023:12
-Acinetobacter species,urine,2024,True,False,False,False,False,False,direct,True,False,narsnet2024:13
-Acinetobacter species,urine,2025,True,False,False,False,False,False,direct,True,False,narsnet2025:13
-Enterococcus faecalis,non-urine non-faecal,2019,False,True,False,False,False,False,constructed,False,True,amrsn2019:6.17
-Enterococcus faecalis,urine,2022,False,True,False,False,False,False,direct,False,True,amrsn2022:2.16;amrsn2022:F2.11
-Enterococcus faecalis,urine,2023,False,True,False,False,False,False,direct,False,True,amrsn2023:2.14;amrsn2023:F2.8
-Enterococcus faecium,non-urine non-faecal,2019,False,True,False,False,False,False,constructed,False,True,amrsn2019:6.18
-Enterococcus faecium,urine,2022,False,True,False,False,False,False,direct,False,True,amrsn2022:2.17;amrsn2022:F2.12
-Enterococcus faecium,urine,2023,False,True,False,False,False,False,direct,False,True,amrsn2023:2.15;amrsn2023:F2.9
-Enterococcus species,blood,2018,True,False,False,True,False,False,direct,False,False,narsnet2018:F5a
-Enterococcus species,blood,2019,True,False,False,True,False,False,direct,False,False,narsnet2019:5;narsnet2019:F11
-Enterococcus species,blood,2020,True,False,False,True,False,False,direct,False,False,narsnet2020:7;narsnet2020:F13
-Enterococcus species,blood,2021,True,False,False,True,False,False,direct,False,False,narsnet2021:5;narsnet2021:F9
-Enterococcus species,blood,2022,True,False,False,True,False,False,direct,True,False,narsnet2022:6;narsnet2022:F11
-Enterococcus species,blood,2023,True,False,False,True,False,False,direct,True,False,narsnet2023:7;narsnet2023:F11
-Enterococcus species,blood,2024,True,False,False,True,False,False,direct,True,False,narsnet2024:7;narsnet2024:F9
-Enterococcus species,blood,2025,True,False,False,True,False,False,direct,True,False,narsnet2025:7;narsnet2025:F9
-Enterococcus species,non-urine non-faecal,2018,True,False,False,False,False,False,constructed,False,False,narsnet2018:F5a
-Enterococcus species,non-urine non-faecal,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:5;narsnet2019:F11
-Enterococcus species,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:7;narsnet2020:F13
-Enterococcus species,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:5
-Enterococcus species,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,narsnet2022:6
-Enterococcus species,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,narsnet2023:7
-Enterococcus species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:7
-Enterococcus species,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:7
-Enterococcus species,pus,2018,True,False,False,False,False,False,constructed,False,False,narsnet2018:F5a
-Enterococcus species,pus,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:5;narsnet2019:F11
-Enterococcus species,pus,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:7;narsnet2020:F13
-Enterococcus species,pus,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:5
-Enterococcus species,pus,2022,True,False,False,False,False,False,constructed,True,False,narsnet2022:6
-Enterococcus species,pus,2023,True,False,False,False,False,False,constructed,True,False,narsnet2023:7
-Enterococcus species,pus,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:7
-Enterococcus species,pus,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:7
-Enterococcus species,urine,2018,True,False,False,False,False,False,direct,False,False,narsnet2018:F5b
-Enterococcus species,urine,2019,True,True,True,False,False,False,direct,False,True,amrsn2019:6.13;narsnet2019:5;narsnet2019:F12
-Enterococcus species,urine,2020,True,True,True,False,False,False,direct,False,True,amrsn2020:7.14;narsnet2020:7;narsnet2020:F14
-Enterococcus species,urine,2021,True,True,True,False,False,False,direct,False,True,amrsn2021:4.13;narsnet2021:5
-Enterococcus species,urine,2022,True,True,True,False,False,False,direct,True,True,amrsn2022:6.13;narsnet2022:6
-Enterococcus species,urine,2023,True,True,True,False,False,False,direct,True,True,amrsn2023:7.13;narsnet2023:7
-Enterococcus species,urine,2024,True,True,True,False,False,False,direct,True,True,amrsn2024:6.13;narsnet2024:7;narsnet2024:F10
-Enterococcus species,urine,2025,True,False,False,False,False,False,direct,True,False,narsnet2025:7;narsnet2025:F10
-Escherichia coli,blood,2017,True,False,False,True,False,False,direct,False,False,narsnet2017:F7;narsnet2017:F9
-Escherichia coli,blood,2018,True,False,False,True,False,False,direct,False,False,narsnet2018:F6;narsnet2018:F9
-Escherichia coli,blood,2019,True,False,False,True,False,False,direct,False,False,narsnet2019:6;narsnet2019:F13;narsnet2019:F14;narsnet2019:F18
-Escherichia coli,blood,2020,True,False,False,True,False,False,direct,False,False,narsnet2020:8;narsnet2020:F17;narsnet2020:F20b
-Escherichia coli,blood,2021,True,False,False,True,False,False,direct,False,False,narsnet2021:6;narsnet2021:F10
-Escherichia coli,blood,2022,True,True,True,True,True,True,direct,True,True,amrsn2022:10.27;amrsn2022:2.7;amrsn2022:F2.2;narsnet2022:7;narsnet2022:F13
-Escherichia coli,blood,2023,True,True,True,True,True,False,direct,True,True,amrsn2023:2.7;amrsn2023:F2.1;narsnet2023:8;narsnet2023:F13
-Escherichia coli,blood,2024,True,False,False,True,False,False,direct,True,False,narsnet2024:8;narsnet2024:F11
-Escherichia coli,blood,2025,True,False,False,True,False,False,direct,True,False,narsnet2025:8;narsnet2025:F11
-Escherichia coli,non-urine non-faecal,2016,False,True,False,False,False,False,constructed,False,True,amrsn2021:2.6;amrsn2021:F2.7
-Escherichia coli,non-urine non-faecal,2017,False,True,False,False,False,False,constructed,False,True,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6
-Escherichia coli,non-urine non-faecal,2018,False,True,False,False,False,False,constructed,False,True,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6
-Escherichia coli,non-urine non-faecal,2019,True,True,True,False,False,False,constructed,False,True,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6;narsnet2019:6;narsnet2019:F14
-Escherichia coli,non-urine non-faecal,2020,True,True,True,False,False,False,constructed,False,True,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6;narsnet2020:8;narsnet2020:F17
-Escherichia coli,non-urine non-faecal,2021,True,True,True,False,False,False,constructed,False,True,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6;narsnet2021:6
-Escherichia coli,non-urine non-faecal,2022,True,True,True,False,False,False,constructed,True,True,amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6;narsnet2022:7
-Escherichia coli,non-urine non-faecal,2023,True,True,True,False,False,False,constructed,True,True,amrsn2024:2.6;narsnet2023:8
-Escherichia coli,non-urine non-faecal,2024,True,True,True,False,False,False,constructed,True,True,amrsn2024:2.6;narsnet2024:8
-Escherichia coli,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:8
-Escherichia coli,pus,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:6;narsnet2019:F14
-Escherichia coli,pus,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:8;narsnet2020:F17
-Escherichia coli,pus,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:6
-Escherichia coli,pus,2022,True,True,True,False,False,False,constructed,True,True,amrsn2022:2.18;amrsn2022:F2.13;narsnet2022:7
-Escherichia coli,pus,2023,True,True,True,False,False,False,constructed,True,True,amrsn2023:2.16;amrsn2023:F2.10;narsnet2023:8
-Escherichia coli,pus,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:8
-Escherichia coli,pus,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:8
-Escherichia coli,urine,2017,True,True,True,False,False,False,direct,False,True,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2017:F7
-Escherichia coli,urine,2018,True,True,True,False,False,False,direct,False,True,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2018:F7
-Escherichia coli,urine,2019,True,True,True,False,False,False,direct,False,True,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2019:6;narsnet2019:F14;narsnet2019:F17
-Escherichia coli,urine,2020,True,True,True,False,False,False,direct,False,True,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2020:8;narsnet2020:F17;narsnet2020:F20a
-Escherichia coli,urine,2021,True,True,True,False,False,False,direct,False,True,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2021:6
-Escherichia coli,urine,2022,True,True,True,False,False,False,direct,True,True,amrsn2022:2.13;amrsn2022:F2.8;amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2022:7
-Escherichia coli,urine,2023,True,True,True,False,False,False,direct,True,True,amrsn2023:2.11;amrsn2023:3.17;amrsn2023:F2.5;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2023:8
-Escherichia coli,urine,2024,True,True,True,False,False,False,direct,True,True,amrsn2024:2.17;amrsn2024:F2.5;narsnet2024:8;narsnet2024:F12
-Escherichia coli,urine,2025,True,False,False,False,False,False,direct,True,False,narsnet2025:8;narsnet2025:F12
-Klebsiella pneumoniae,blood,2022,False,True,False,False,True,False,direct,False,True,amrsn2022:2.8;amrsn2022:F2.3
-Klebsiella pneumoniae,blood,2023,False,True,False,False,True,False,direct,False,True,amrsn2023:2.8;amrsn2023:F2.2
-Klebsiella pneumoniae,non-urine non-faecal,2017,False,True,False,False,False,False,constructed,False,True,amrsn2024:2.7
-Klebsiella pneumoniae,non-urine non-faecal,2018,False,True,False,False,False,False,constructed,False,True,amrsn2024:2.7
-Klebsiella pneumoniae,non-urine non-faecal,2019,False,True,False,False,False,False,constructed,False,True,amrsn2024:2.7
-Klebsiella pneumoniae,non-urine non-faecal,2020,False,True,False,False,False,False,constructed,False,True,amrsn2024:2.7
-Klebsiella pneumoniae,non-urine non-faecal,2021,False,True,False,False,False,False,constructed,False,True,amrsn2024:2.7
-Klebsiella pneumoniae,non-urine non-faecal,2022,False,True,False,False,False,False,constructed,False,True,amrsn2024:2.7
-Klebsiella pneumoniae,non-urine non-faecal,2023,False,True,False,False,False,False,constructed,False,True,amrsn2024:2.7
-Klebsiella pneumoniae,non-urine non-faecal,2024,False,True,False,False,False,False,constructed,False,True,amrsn2024:2.7
-Klebsiella pneumoniae,pus,2022,False,True,False,False,False,False,constructed,False,True,amrsn2022:2.20;amrsn2022:F2.15
-Klebsiella pneumoniae,pus,2023,False,True,False,False,False,False,constructed,False,True,amrsn2023:2.18;amrsn2023:F2.12
-Klebsiella pneumoniae,urine,2017,False,True,False,False,False,False,direct,False,True,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
-Klebsiella pneumoniae,urine,2018,False,True,False,False,False,False,direct,False,True,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
-Klebsiella pneumoniae,urine,2019,False,True,False,False,False,False,direct,False,True,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
-Klebsiella pneumoniae,urine,2020,False,True,False,False,False,False,direct,False,True,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
-Klebsiella pneumoniae,urine,2021,False,True,False,False,False,False,direct,False,True,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
-Klebsiella pneumoniae,urine,2022,False,True,False,False,False,False,direct,False,True,amrsn2022:F2.9;amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
-Klebsiella pneumoniae,urine,2023,False,True,False,False,False,False,direct,False,True,amrsn2023:3.18;amrsn2023:F2.6;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
-Klebsiella pneumoniae,urine,2024,False,True,False,False,False,False,direct,False,True,amrsn2024:2.18;amrsn2024:F2.6
-Klebsiella species,blood,2017,True,False,False,True,False,False,direct,False,False,narsnet2017:F10;narsnet2017:F9
-Klebsiella species,blood,2018,True,False,False,True,False,False,direct,False,False,narsnet2018:F10;narsnet2018:F6
-Klebsiella species,blood,2019,True,False,False,True,False,False,direct,False,False,narsnet2019:7;narsnet2019:F15;narsnet2019:F16;narsnet2019:F18
-Klebsiella species,blood,2020,True,False,False,True,False,False,direct,False,False,narsnet2020:9;narsnet2020:F19;narsnet2020:F20b
-Klebsiella species,blood,2021,True,False,False,True,False,False,direct,False,False,narsnet2021:7;narsnet2021:F12
-Klebsiella species,blood,2022,True,False,False,True,False,False,direct,True,False,narsnet2022:8;narsnet2022:F14
-Klebsiella species,blood,2023,True,False,False,True,False,False,direct,True,False,narsnet2023:9;narsnet2023:F14
-Klebsiella species,blood,2024,True,False,False,True,False,False,direct,True,False,narsnet2024:9;narsnet2024:F13
-Klebsiella species,blood,2025,True,False,False,True,False,False,direct,True,False,narsnet2025:9;narsnet2025:F13
-Klebsiella species,non-urine non-faecal,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:7;narsnet2019:F15
-Klebsiella species,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:9;narsnet2020:F19
-Klebsiella species,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:7
-Klebsiella species,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,narsnet2022:8
-Klebsiella species,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,narsnet2023:9
-Klebsiella species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:9
-Klebsiella species,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:9
-Klebsiella species,pus,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:7;narsnet2019:F15
-Klebsiella species,pus,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:9;narsnet2020:F19
-Klebsiella species,pus,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:7
-Klebsiella species,pus,2022,True,False,False,False,False,False,constructed,True,False,narsnet2022:8
-Klebsiella species,pus,2023,True,False,False,False,False,False,constructed,True,False,narsnet2023:9
-Klebsiella species,pus,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:9
-Klebsiella species,pus,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:9
-Klebsiella species,urine,2017,True,False,False,False,False,False,direct,False,False,narsnet2017:F10
-Klebsiella species,urine,2018,True,False,False,False,False,False,direct,False,False,narsnet2018:F7
-Klebsiella species,urine,2019,True,False,False,False,False,False,direct,False,False,narsnet2019:7;narsnet2019:F15;narsnet2019:F17
-Klebsiella species,urine,2020,True,False,False,False,False,False,direct,False,False,narsnet2020:9;narsnet2020:F19;narsnet2020:F20a
-Klebsiella species,urine,2021,True,False,False,False,False,False,direct,False,False,narsnet2021:7
-Klebsiella species,urine,2022,True,False,False,False,False,False,direct,True,False,narsnet2022:8
-Klebsiella species,urine,2023,True,False,False,False,False,False,direct,True,False,narsnet2023:9
-Klebsiella species,urine,2024,True,False,False,False,False,False,direct,True,False,narsnet2024:9
-Klebsiella species,urine,2025,True,False,False,False,False,False,direct,True,False,narsnet2025:9
-Pseudomonas aeruginosa,blood,2022,False,True,False,False,True,False,direct,False,True,amrsn2022:2.10;amrsn2022:F2.5
-Pseudomonas aeruginosa,pus,2022,False,True,False,False,False,False,constructed,False,True,amrsn2022:2.22;amrsn2022:F2.17
-Pseudomonas aeruginosa,pus,2023,False,True,False,False,False,False,constructed,False,True,amrsn2023:2.20;amrsn2023:F2.14
-Pseudomonas aeruginosa,urine,2022,False,True,False,False,False,False,direct,False,True,amrsn2022:2.15;amrsn2022:F2.10
-Pseudomonas aeruginosa,urine,2023,False,True,False,False,False,False,direct,False,True,amrsn2023:2.13;amrsn2023:F2.7
-Pseudomonas species,blood,2019,True,False,False,True,False,False,direct,False,False,narsnet2019:9;narsnet2019:F19
-Pseudomonas species,blood,2020,True,False,False,True,False,False,direct,False,False,narsnet2020:11;narsnet2020:F22
-Pseudomonas species,blood,2021,True,False,False,True,False,False,direct,False,False,narsnet2021:9;narsnet2021:F14
-Pseudomonas species,blood,2022,True,False,False,True,False,False,direct,True,False,narsnet2022:10;narsnet2022:F17
-Pseudomonas species,blood,2023,True,False,False,True,False,False,direct,True,False,narsnet2023:11;narsnet2023:F17
-Pseudomonas species,blood,2024,True,False,False,True,False,False,direct,True,False,narsnet2024:12;narsnet2024:F14
-Pseudomonas species,blood,2025,True,False,False,True,False,False,direct,True,False,narsnet2025:12;narsnet2025:F14
-Pseudomonas species,non-urine non-faecal,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:9
-Pseudomonas species,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:11;narsnet2020:F22
-Pseudomonas species,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:9
-Pseudomonas species,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,narsnet2022:10
-Pseudomonas species,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,narsnet2023:11
-Pseudomonas species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:12
-Pseudomonas species,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:12
-Pseudomonas species,pus,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:9;narsnet2019:F19
-Pseudomonas species,pus,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:11;narsnet2020:F22
-Pseudomonas species,pus,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:9
-Pseudomonas species,pus,2022,True,False,False,False,False,False,constructed,True,False,narsnet2022:10
-Pseudomonas species,pus,2023,True,False,False,False,False,False,constructed,True,False,narsnet2023:11
-Pseudomonas species,pus,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:12
-Pseudomonas species,pus,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:12
-Pseudomonas species,urine,2019,True,False,False,False,False,False,direct,False,False,narsnet2019:9;narsnet2019:F19
-Pseudomonas species,urine,2020,True,False,False,False,False,False,direct,False,False,narsnet2020:11;narsnet2020:F22
-Pseudomonas species,urine,2021,True,False,False,False,False,False,direct,False,False,narsnet2021:9
-Pseudomonas species,urine,2022,True,False,False,False,False,False,direct,True,False,narsnet2022:10
-Pseudomonas species,urine,2023,True,False,False,False,False,False,direct,True,False,narsnet2023:11
-Pseudomonas species,urine,2024,True,False,False,False,False,False,direct,True,False,narsnet2024:12
-Pseudomonas species,urine,2025,True,False,False,False,False,False,direct,True,False,narsnet2025:12
-Salmonella Paratyphi A,blood,2017,False,True,False,False,True,False,direct,False,True,amrsn2020:4.5;amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
-Salmonella Paratyphi A,blood,2018,False,True,False,False,True,False,direct,False,True,amrsn2020:4.5;amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
-Salmonella Paratyphi A,blood,2019,False,True,False,False,True,False,direct,False,True,amrsn2019:3.5;amrsn2020:4.5;amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
-Salmonella Paratyphi A,blood,2020,False,True,False,False,True,False,direct,False,True,amrsn2020:4.5;amrsn2020:F4.3;amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
-Salmonella Paratyphi A,blood,2021,False,True,False,False,True,False,direct,False,True,amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
-Salmonella Paratyphi A,blood,2022,False,True,False,False,True,False,direct,False,True,amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
-Salmonella Paratyphi A,blood,2023,False,True,False,False,True,False,direct,False,True,amrsn2023:F5.5;amrsn2024:4.4;amrsn2024:F4.5
-Salmonella Paratyphi A,blood,2024,False,True,False,False,True,False,direct,False,True,amrsn2024:4.4;amrsn2024:F4.5
-Salmonella Typhi,blood,2016,False,True,False,False,True,False,direct,False,True,amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1
-Salmonella Typhi,blood,2017,False,True,False,False,True,False,direct,False,True,amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
-Salmonella Typhi,blood,2018,False,True,False,False,True,False,direct,False,True,amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
-Salmonella Typhi,blood,2019,False,True,False,False,True,False,direct,False,True,amrsn2019:3.3;amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
-Salmonella Typhi,blood,2020,False,True,False,False,True,False,direct,False,True,amrsn2020:4.3;amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
-Salmonella Typhi,blood,2021,False,True,False,False,True,False,direct,False,True,amrsn2021:6.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
-Salmonella Typhi,blood,2022,False,True,False,False,True,False,direct,False,True,amrsn2022:2.12;amrsn2022:4.2;amrsn2022:4.3;amrsn2022:F2.7;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:F4.1
-Salmonella Typhi,blood,2023,False,True,False,False,True,False,direct,False,True,amrsn2023:2.10;amrsn2023:5.2;amrsn2023:5.3;amrsn2023:F2.4;amrsn2023:F5.1;amrsn2024:4.3;amrsn2024:F4.1
-Salmonella Typhi,blood,2024,False,True,False,False,True,False,direct,False,True,amrsn2024:4.2;amrsn2024:4.3;amrsn2024:F4.1
-Shigella species,blood,2024,True,False,False,True,False,False,direct,True,False,narsnet2024:11
-Shigella species,faeces,2024,True,False,False,False,False,False,direct,True,False,narsnet2024:11
-Shigella species,faeces,2025,True,False,False,False,False,False,direct,True,False,narsnet2025:11
-Shigella species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:11
-Shigella species,pus,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:11
-Shigella species,urine,2024,True,False,False,False,False,False,direct,True,False,narsnet2024:11
-Staphylococcus aureus,blood,2018,True,False,False,True,False,False,direct,False,False,narsnet2018:F4a
-Staphylococcus aureus,blood,2019,True,False,False,True,False,False,direct,False,False,narsnet2019:4;narsnet2019:F9
-Staphylococcus aureus,blood,2020,True,True,True,True,True,False,direct,False,True,amrsn2020:7.5;narsnet2020:5;narsnet2020:6;narsnet2020:F10
-Staphylococcus aureus,blood,2021,True,True,True,True,True,True,direct,False,True,amrsn2021:4.5;amrsn2021:9.27;narsnet2021:4;narsnet2021:F8
-Staphylococcus aureus,blood,2022,True,True,True,True,True,False,direct,True,True,amrsn2022:2.11;amrsn2022:6.5;amrsn2022:F2.6;narsnet2022:5;narsnet2022:F9
-Staphylococcus aureus,blood,2023,True,True,True,True,True,False,direct,True,True,amrsn2023:7.5;narsnet2023:6;narsnet2023:F9
-Staphylococcus aureus,blood,2024,True,True,True,True,True,False,direct,True,True,amrsn2024:6.5;narsnet2024:6;narsnet2024:F7;narsnet2024:F8
-Staphylococcus aureus,blood,2025,True,False,False,True,False,False,direct,True,False,narsnet2025:6;narsnet2025:F7;narsnet2025:F8
-Staphylococcus aureus,non-urine non-faecal,2018,True,False,False,False,False,False,constructed,False,False,narsnet2018:F4a
-Staphylococcus aureus,non-urine non-faecal,2019,True,True,True,False,False,False,constructed,False,True,amrsn2019:6.3;amrsn2019:6.5;narsnet2019:4
-Staphylococcus aureus,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:5
-Staphylococcus aureus,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:4
-Staphylococcus aureus,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,narsnet2022:5
-Staphylococcus aureus,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,narsnet2023:6
-Staphylococcus aureus,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:6
-Staphylococcus aureus,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:6
-Staphylococcus aureus,pus,2018,True,False,False,False,False,False,constructed,False,False,narsnet2018:F4a;narsnet2018:F4b
-Staphylococcus aureus,pus,2019,True,False,False,False,False,False,constructed,False,False,narsnet2019:4
-Staphylococcus aureus,pus,2020,True,False,False,False,False,False,constructed,False,False,narsnet2020:5
-Staphylococcus aureus,pus,2021,True,False,False,False,False,False,constructed,False,False,narsnet2021:4
-Staphylococcus aureus,pus,2022,True,True,True,False,False,False,constructed,True,True,amrsn2022:2.19;amrsn2022:F2.14;narsnet2022:5
-Staphylococcus aureus,pus,2023,True,True,True,False,False,False,constructed,True,True,amrsn2023:2.17;amrsn2023:F2.11;narsnet2023:6
-Staphylococcus aureus,pus,2024,True,False,False,False,False,False,constructed,True,False,narsnet2024:6
-Staphylococcus aureus,pus,2025,True,False,False,False,False,False,constructed,True,False,narsnet2025:6
-Vibrio cholerae,blood,2025,True,False,False,True,False,False,direct,True,False,narsnet2025:14
+organism,matched_specimen,year,narsnet,amrsn,both,blood_only_narsnet,blood_only_amrsn,amrsn_icu_bsi,pair_type,counts_narsnet,counts_amrsn,counts_icu,sources
+Acinetobacter baumannii,blood,2022,False,True,False,False,True,False,direct,False,True,False,amrsn2022:2.9;amrsn2022:F2.4
+Acinetobacter baumannii,blood,2023,False,True,False,False,True,False,direct,False,True,False,amrsn2023:2.9;amrsn2023:F2.3
+Acinetobacter baumannii,pus,2022,False,True,False,False,False,False,constructed,False,True,False,amrsn2022:2.21;amrsn2022:F2.16
+Acinetobacter baumannii,pus,2023,False,True,False,False,False,False,constructed,False,True,False,amrsn2023:2.19;amrsn2023:F2.13
+Acinetobacter species,blood,2019,True,False,False,True,False,False,direct,True,False,False,narsnet2019:10
+Acinetobacter species,blood,2020,True,False,False,True,False,False,direct,True,False,False,narsnet2020:12
+Acinetobacter species,blood,2021,True,False,False,True,False,False,direct,True,False,False,narsnet2021:10;narsnet2021:F15
+Acinetobacter species,blood,2022,True,False,False,True,False,False,direct,True,False,False,narsnet2022:11;narsnet2022:F18
+Acinetobacter species,blood,2023,True,False,False,True,False,False,direct,True,False,False,narsnet2023:12;narsnet2023:F18
+Acinetobacter species,blood,2024,True,False,False,True,False,False,direct,True,False,False,narsnet2024:13;narsnet2024:F15
+Acinetobacter species,blood,2025,True,False,False,True,False,False,direct,True,False,False,narsnet2025:13;narsnet2025:F15
+Acinetobacter species,non-urine non-faecal,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:10
+Acinetobacter species,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:12
+Acinetobacter species,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:10
+Acinetobacter species,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,False,narsnet2022:11
+Acinetobacter species,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,False,narsnet2023:12
+Acinetobacter species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:13
+Acinetobacter species,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:13
+Acinetobacter species,pus,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:10
+Acinetobacter species,pus,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:12
+Acinetobacter species,pus,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:10
+Acinetobacter species,pus,2022,True,False,False,False,False,False,constructed,True,False,False,narsnet2022:11
+Acinetobacter species,pus,2023,True,False,False,False,False,False,constructed,True,False,False,narsnet2023:12
+Acinetobacter species,pus,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:13
+Acinetobacter species,pus,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:13
+Acinetobacter species,urine,2019,True,False,False,False,False,False,direct,True,False,False,narsnet2019:10
+Acinetobacter species,urine,2020,True,False,False,False,False,False,direct,True,False,False,narsnet2020:12
+Acinetobacter species,urine,2021,True,False,False,False,False,False,direct,True,False,False,narsnet2021:10
+Acinetobacter species,urine,2022,True,False,False,False,False,False,direct,True,False,False,narsnet2022:11
+Acinetobacter species,urine,2023,True,False,False,False,False,False,direct,True,False,False,narsnet2023:12
+Acinetobacter species,urine,2024,True,False,False,False,False,False,direct,True,False,False,narsnet2024:13
+Acinetobacter species,urine,2025,True,False,False,False,False,False,direct,True,False,False,narsnet2025:13
+Enterococcus faecalis,non-urine non-faecal,2019,False,True,False,False,False,False,constructed,False,True,False,amrsn2019:6.17
+Enterococcus faecalis,urine,2022,False,True,False,False,False,False,direct,False,True,False,amrsn2022:2.16;amrsn2022:F2.11
+Enterococcus faecalis,urine,2023,False,True,False,False,False,False,direct,False,True,False,amrsn2023:2.14;amrsn2023:F2.8
+Enterococcus faecium,non-urine non-faecal,2019,False,True,False,False,False,False,constructed,False,True,False,amrsn2019:6.18
+Enterococcus faecium,urine,2022,False,True,False,False,False,False,direct,False,True,False,amrsn2022:2.17;amrsn2022:F2.12
+Enterococcus faecium,urine,2023,False,True,False,False,False,False,direct,False,True,False,amrsn2023:2.15;amrsn2023:F2.9
+Enterococcus species,blood,2019,True,False,False,True,False,False,direct,True,False,False,narsnet2019:5
+Enterococcus species,blood,2020,True,False,False,True,False,False,direct,True,False,False,narsnet2020:7
+Enterococcus species,blood,2021,True,False,False,True,False,False,direct,True,False,False,narsnet2021:5;narsnet2021:F9
+Enterococcus species,blood,2022,True,False,False,True,False,False,direct,True,False,False,narsnet2022:6;narsnet2022:F11
+Enterococcus species,blood,2023,True,False,False,True,False,False,direct,True,False,False,narsnet2023:7;narsnet2023:F11
+Enterococcus species,blood,2024,True,False,False,True,False,False,direct,True,False,False,narsnet2024:7;narsnet2024:F9
+Enterococcus species,blood,2025,True,False,False,True,False,False,direct,True,False,False,narsnet2025:7;narsnet2025:F9
+Enterococcus species,non-urine non-faecal,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:5
+Enterococcus species,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:7
+Enterococcus species,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:5
+Enterococcus species,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,False,narsnet2022:6
+Enterococcus species,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,False,narsnet2023:7
+Enterococcus species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:7
+Enterococcus species,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:7
+Enterococcus species,pus,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:5
+Enterococcus species,pus,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:7
+Enterococcus species,pus,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:5
+Enterococcus species,pus,2022,True,False,False,False,False,False,constructed,True,False,False,narsnet2022:6
+Enterococcus species,pus,2023,True,False,False,False,False,False,constructed,True,False,False,narsnet2023:7
+Enterococcus species,pus,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:7
+Enterococcus species,pus,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:7
+Enterococcus species,urine,2018,True,False,False,False,False,False,direct,False,False,False,narsnet2018:F5b
+Enterococcus species,urine,2019,True,True,True,False,False,False,direct,True,True,False,amrsn2019:6.13;narsnet2019:5;narsnet2019:F12
+Enterococcus species,urine,2020,True,True,True,False,False,False,direct,True,True,False,amrsn2020:7.14;narsnet2020:7;narsnet2020:F14
+Enterococcus species,urine,2021,True,True,True,False,False,False,direct,True,True,False,amrsn2021:4.13;narsnet2021:5
+Enterococcus species,urine,2022,True,True,True,False,False,False,direct,True,True,False,amrsn2022:6.13;narsnet2022:6
+Enterococcus species,urine,2023,True,True,True,False,False,False,direct,True,True,False,amrsn2023:7.13;narsnet2023:7
+Enterococcus species,urine,2024,True,True,True,False,False,False,direct,True,True,False,amrsn2024:6.13;narsnet2024:7;narsnet2024:F10
+Enterococcus species,urine,2025,True,False,False,False,False,False,direct,True,False,False,narsnet2025:7;narsnet2025:F10
+Escherichia coli,blood,2017,True,False,False,True,False,False,direct,False,False,False,narsnet2017:F9
+Escherichia coli,blood,2018,True,False,False,True,False,False,direct,False,False,False,narsnet2018:F6;narsnet2018:F9
+Escherichia coli,blood,2019,True,False,False,True,False,False,direct,True,False,False,narsnet2019:6;narsnet2019:F13;narsnet2019:F18
+Escherichia coli,blood,2020,True,False,False,True,False,False,direct,True,False,False,narsnet2020:8;narsnet2020:F20b
+Escherichia coli,blood,2021,True,False,False,True,False,False,direct,True,False,False,narsnet2021:6;narsnet2021:F10
+Escherichia coli,blood,2022,True,True,True,True,True,True,direct,True,True,False,amrsn2022:10.27;amrsn2022:2.7;amrsn2022:F2.2;narsnet2022:7;narsnet2022:F13
+Escherichia coli,blood,2023,True,True,True,True,True,False,direct,True,True,False,amrsn2023:2.7;amrsn2023:F2.1;narsnet2023:8;narsnet2023:F13
+Escherichia coli,blood,2024,True,False,False,True,False,False,direct,True,False,False,narsnet2024:8;narsnet2024:F11
+Escherichia coli,blood,2025,True,False,False,True,False,False,direct,True,False,False,narsnet2025:8;narsnet2025:F11
+Escherichia coli,non-urine non-faecal,2016,False,True,False,False,False,False,constructed,False,True,False,amrsn2021:2.6;amrsn2021:F2.7
+Escherichia coli,non-urine non-faecal,2017,False,True,False,False,False,False,constructed,False,True,False,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6
+Escherichia coli,non-urine non-faecal,2018,False,True,False,False,False,False,constructed,False,True,False,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6
+Escherichia coli,non-urine non-faecal,2019,True,True,True,False,False,False,constructed,True,True,False,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6;narsnet2019:6
+Escherichia coli,non-urine non-faecal,2020,True,True,True,False,False,False,constructed,True,True,False,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6;narsnet2020:8
+Escherichia coli,non-urine non-faecal,2021,True,True,True,False,False,False,constructed,True,True,False,amrsn2021:2.6;amrsn2021:F2.7;amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6;narsnet2021:6
+Escherichia coli,non-urine non-faecal,2022,True,True,True,False,False,False,constructed,True,True,False,amrsn2022:3.6;amrsn2022:F3.7;amrsn2024:2.6;narsnet2022:7
+Escherichia coli,non-urine non-faecal,2023,True,True,True,False,False,False,constructed,True,True,False,amrsn2024:2.6;narsnet2023:8
+Escherichia coli,non-urine non-faecal,2024,True,True,True,False,False,False,constructed,True,True,False,amrsn2024:2.6;narsnet2024:8
+Escherichia coli,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:8
+Escherichia coli,pus,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:6
+Escherichia coli,pus,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:8
+Escherichia coli,pus,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:6
+Escherichia coli,pus,2022,True,True,True,False,False,False,constructed,True,True,False,amrsn2022:2.18;amrsn2022:F2.13;narsnet2022:7
+Escherichia coli,pus,2023,True,True,True,False,False,False,constructed,True,True,False,amrsn2023:2.16;amrsn2023:F2.10;narsnet2023:8
+Escherichia coli,pus,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:8
+Escherichia coli,pus,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:8
+Escherichia coli,urine,2017,False,True,False,False,False,False,direct,False,True,False,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5
+Escherichia coli,urine,2018,True,True,True,False,False,False,direct,False,True,False,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2018:F7
+Escherichia coli,urine,2019,True,True,True,False,False,False,direct,True,True,False,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2019:6;narsnet2019:F17
+Escherichia coli,urine,2020,True,True,True,False,False,False,direct,True,True,False,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2020:8;narsnet2020:F20a
+Escherichia coli,urine,2021,True,True,True,False,False,False,direct,True,True,False,amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2021:6
+Escherichia coli,urine,2022,True,True,True,False,False,False,direct,True,True,False,amrsn2022:2.13;amrsn2022:F2.8;amrsn2023:3.17;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2022:7
+Escherichia coli,urine,2023,True,True,True,False,False,False,direct,True,True,False,amrsn2023:2.11;amrsn2023:3.17;amrsn2023:F2.5;amrsn2023:F3.5;amrsn2024:2.17;amrsn2024:F2.5;narsnet2023:8
+Escherichia coli,urine,2024,True,True,True,False,False,False,direct,True,True,False,amrsn2024:2.17;amrsn2024:F2.5;narsnet2024:8;narsnet2024:F12
+Escherichia coli,urine,2025,True,False,False,False,False,False,direct,True,False,False,narsnet2025:8;narsnet2025:F12
+Klebsiella pneumoniae,blood,2022,False,True,False,False,True,False,direct,False,True,False,amrsn2022:2.8;amrsn2022:F2.3
+Klebsiella pneumoniae,blood,2023,False,True,False,False,True,False,direct,False,True,False,amrsn2023:2.8;amrsn2023:F2.2
+Klebsiella pneumoniae,non-urine non-faecal,2017,False,True,False,False,False,False,constructed,False,True,False,amrsn2024:2.7
+Klebsiella pneumoniae,non-urine non-faecal,2018,False,True,False,False,False,False,constructed,False,True,False,amrsn2024:2.7
+Klebsiella pneumoniae,non-urine non-faecal,2019,False,True,False,False,False,False,constructed,False,True,False,amrsn2024:2.7
+Klebsiella pneumoniae,non-urine non-faecal,2020,False,True,False,False,False,False,constructed,False,True,False,amrsn2024:2.7
+Klebsiella pneumoniae,non-urine non-faecal,2021,False,True,False,False,False,False,constructed,False,True,False,amrsn2024:2.7
+Klebsiella pneumoniae,non-urine non-faecal,2022,False,True,False,False,False,False,constructed,False,True,False,amrsn2024:2.7
+Klebsiella pneumoniae,non-urine non-faecal,2023,False,True,False,False,False,False,constructed,False,True,False,amrsn2024:2.7
+Klebsiella pneumoniae,non-urine non-faecal,2024,False,True,False,False,False,False,constructed,False,True,False,amrsn2024:2.7
+Klebsiella pneumoniae,pus,2022,False,True,False,False,False,False,constructed,False,True,False,amrsn2022:2.20;amrsn2022:F2.15
+Klebsiella pneumoniae,pus,2023,False,True,False,False,False,False,constructed,False,True,False,amrsn2023:2.18;amrsn2023:F2.12
+Klebsiella pneumoniae,urine,2017,False,True,False,False,False,False,direct,False,True,False,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
+Klebsiella pneumoniae,urine,2018,False,True,False,False,False,False,direct,False,True,False,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
+Klebsiella pneumoniae,urine,2019,False,True,False,False,False,False,direct,False,True,False,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
+Klebsiella pneumoniae,urine,2020,False,True,False,False,False,False,direct,False,True,False,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
+Klebsiella pneumoniae,urine,2021,False,True,False,False,False,False,direct,False,True,False,amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
+Klebsiella pneumoniae,urine,2022,False,True,False,False,False,False,direct,False,True,False,amrsn2022:F2.9;amrsn2023:3.18;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
+Klebsiella pneumoniae,urine,2023,False,True,False,False,False,False,direct,False,True,False,amrsn2023:3.18;amrsn2023:F2.6;amrsn2023:F3.6;amrsn2024:2.18;amrsn2024:F2.6
+Klebsiella pneumoniae,urine,2024,False,True,False,False,False,False,direct,False,True,False,amrsn2024:2.18;amrsn2024:F2.6
+Klebsiella species,blood,2017,True,False,False,True,False,False,direct,False,False,False,narsnet2017:F9
+Klebsiella species,blood,2018,True,False,False,True,False,False,direct,False,False,False,narsnet2018:F10;narsnet2018:F6
+Klebsiella species,blood,2019,True,False,False,True,False,False,direct,True,False,False,narsnet2019:7;narsnet2019:F16;narsnet2019:F18
+Klebsiella species,blood,2020,True,False,False,True,False,False,direct,True,False,False,narsnet2020:9;narsnet2020:F20b
+Klebsiella species,blood,2021,True,False,False,True,False,False,direct,True,False,False,narsnet2021:7;narsnet2021:F12
+Klebsiella species,blood,2022,True,False,False,True,False,False,direct,True,False,False,narsnet2022:8;narsnet2022:F14
+Klebsiella species,blood,2023,True,False,False,True,False,False,direct,True,False,False,narsnet2023:9;narsnet2023:F14
+Klebsiella species,blood,2024,True,False,False,True,False,False,direct,True,False,False,narsnet2024:9;narsnet2024:F13
+Klebsiella species,blood,2025,True,False,False,True,False,False,direct,True,False,False,narsnet2025:9;narsnet2025:F13
+Klebsiella species,non-urine non-faecal,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:7
+Klebsiella species,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:9
+Klebsiella species,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:7
+Klebsiella species,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,False,narsnet2022:8
+Klebsiella species,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,False,narsnet2023:9
+Klebsiella species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:9
+Klebsiella species,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:9
+Klebsiella species,pus,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:7
+Klebsiella species,pus,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:9
+Klebsiella species,pus,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:7
+Klebsiella species,pus,2022,True,False,False,False,False,False,constructed,True,False,False,narsnet2022:8
+Klebsiella species,pus,2023,True,False,False,False,False,False,constructed,True,False,False,narsnet2023:9
+Klebsiella species,pus,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:9
+Klebsiella species,pus,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:9
+Klebsiella species,urine,2018,True,False,False,False,False,False,direct,False,False,False,narsnet2018:F7
+Klebsiella species,urine,2019,True,False,False,False,False,False,direct,True,False,False,narsnet2019:7;narsnet2019:F17
+Klebsiella species,urine,2020,True,False,False,False,False,False,direct,True,False,False,narsnet2020:9;narsnet2020:F20a
+Klebsiella species,urine,2021,True,False,False,False,False,False,direct,True,False,False,narsnet2021:7
+Klebsiella species,urine,2022,True,False,False,False,False,False,direct,True,False,False,narsnet2022:8
+Klebsiella species,urine,2023,True,False,False,False,False,False,direct,True,False,False,narsnet2023:9
+Klebsiella species,urine,2024,True,False,False,False,False,False,direct,True,False,False,narsnet2024:9
+Klebsiella species,urine,2025,True,False,False,False,False,False,direct,True,False,False,narsnet2025:9
+Pseudomonas aeruginosa,blood,2022,False,True,False,False,True,False,direct,False,True,False,amrsn2022:2.10;amrsn2022:F2.5
+Pseudomonas aeruginosa,pus,2022,False,True,False,False,False,False,constructed,False,True,False,amrsn2022:2.22;amrsn2022:F2.17
+Pseudomonas aeruginosa,pus,2023,False,True,False,False,False,False,constructed,False,True,False,amrsn2023:2.20;amrsn2023:F2.14
+Pseudomonas aeruginosa,urine,2022,False,True,False,False,False,False,direct,False,True,False,amrsn2022:2.15;amrsn2022:F2.10
+Pseudomonas aeruginosa,urine,2023,False,True,False,False,False,False,direct,False,True,False,amrsn2023:2.13;amrsn2023:F2.7
+Pseudomonas species,blood,2019,True,False,False,True,False,False,direct,True,False,False,narsnet2019:9
+Pseudomonas species,blood,2020,True,False,False,True,False,False,direct,True,False,False,narsnet2020:11
+Pseudomonas species,blood,2021,True,False,False,True,False,False,direct,True,False,False,narsnet2021:9;narsnet2021:F14
+Pseudomonas species,blood,2022,True,False,False,True,False,False,direct,True,False,False,narsnet2022:10;narsnet2022:F17
+Pseudomonas species,blood,2023,True,False,False,True,False,False,direct,True,False,False,narsnet2023:11;narsnet2023:F17
+Pseudomonas species,blood,2024,True,False,False,True,False,False,direct,True,False,False,narsnet2024:12;narsnet2024:F14
+Pseudomonas species,blood,2025,True,False,False,True,False,False,direct,True,False,False,narsnet2025:12;narsnet2025:F14
+Pseudomonas species,non-urine non-faecal,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:9
+Pseudomonas species,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:11
+Pseudomonas species,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:9
+Pseudomonas species,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,False,narsnet2022:10
+Pseudomonas species,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,False,narsnet2023:11
+Pseudomonas species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:12
+Pseudomonas species,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:12
+Pseudomonas species,pus,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:9
+Pseudomonas species,pus,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:11
+Pseudomonas species,pus,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:9
+Pseudomonas species,pus,2022,True,False,False,False,False,False,constructed,True,False,False,narsnet2022:10
+Pseudomonas species,pus,2023,True,False,False,False,False,False,constructed,True,False,False,narsnet2023:11
+Pseudomonas species,pus,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:12
+Pseudomonas species,pus,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:12
+Pseudomonas species,urine,2019,True,False,False,False,False,False,direct,True,False,False,narsnet2019:9
+Pseudomonas species,urine,2020,True,False,False,False,False,False,direct,True,False,False,narsnet2020:11
+Pseudomonas species,urine,2021,True,False,False,False,False,False,direct,True,False,False,narsnet2021:9
+Pseudomonas species,urine,2022,True,False,False,False,False,False,direct,True,False,False,narsnet2022:10
+Pseudomonas species,urine,2023,True,False,False,False,False,False,direct,True,False,False,narsnet2023:11
+Pseudomonas species,urine,2024,True,False,False,False,False,False,direct,True,False,False,narsnet2024:12
+Pseudomonas species,urine,2025,True,False,False,False,False,False,direct,True,False,False,narsnet2025:12
+Salmonella Paratyphi A,blood,2017,False,True,False,False,True,False,direct,False,True,False,amrsn2020:4.5;amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
+Salmonella Paratyphi A,blood,2018,False,True,False,False,True,False,direct,False,True,False,amrsn2020:4.5;amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
+Salmonella Paratyphi A,blood,2019,False,True,False,False,True,False,direct,False,True,False,amrsn2019:3.5;amrsn2020:4.5;amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
+Salmonella Paratyphi A,blood,2020,False,True,False,False,True,False,direct,False,True,False,amrsn2020:4.5;amrsn2020:F4.3;amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
+Salmonella Paratyphi A,blood,2021,False,True,False,False,True,False,direct,False,True,False,amrsn2021:F6.5;amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
+Salmonella Paratyphi A,blood,2022,False,True,False,False,True,False,direct,False,True,False,amrsn2022:F4.5;amrsn2024:4.4;amrsn2024:F4.5
+Salmonella Paratyphi A,blood,2023,False,True,False,False,True,False,direct,False,True,False,amrsn2023:F5.5;amrsn2024:4.4;amrsn2024:F4.5
+Salmonella Paratyphi A,blood,2024,False,True,False,False,True,False,direct,False,True,False,amrsn2024:4.4;amrsn2024:F4.5
+Salmonella Typhi,blood,2016,False,True,False,False,True,False,direct,False,True,False,amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1
+Salmonella Typhi,blood,2017,False,True,False,False,True,False,direct,False,True,False,amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
+Salmonella Typhi,blood,2018,False,True,False,False,True,False,direct,False,True,False,amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
+Salmonella Typhi,blood,2019,False,True,False,False,True,False,direct,False,True,False,amrsn2019:3.3;amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
+Salmonella Typhi,blood,2020,False,True,False,False,True,False,direct,False,True,False,amrsn2020:4.3;amrsn2020:4.4;amrsn2020:F4.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
+Salmonella Typhi,blood,2021,False,True,False,False,True,False,direct,False,True,False,amrsn2021:6.2;amrsn2021:6.3;amrsn2021:F6.1;amrsn2022:4.3;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:4.3;amrsn2024:F4.1
+Salmonella Typhi,blood,2022,False,True,False,False,True,False,direct,False,True,False,amrsn2022:2.12;amrsn2022:4.2;amrsn2022:4.3;amrsn2022:F2.7;amrsn2022:F4.1;amrsn2023:5.3;amrsn2024:F4.1
+Salmonella Typhi,blood,2023,False,True,False,False,True,False,direct,False,True,False,amrsn2023:2.10;amrsn2023:5.2;amrsn2023:5.3;amrsn2023:F2.4;amrsn2023:F5.1;amrsn2024:4.3;amrsn2024:F4.1
+Salmonella Typhi,blood,2024,False,True,False,False,True,False,direct,False,True,False,amrsn2024:4.2;amrsn2024:4.3;amrsn2024:F4.1
+Shigella species,blood,2024,True,False,False,True,False,False,direct,True,False,False,narsnet2024:11
+Shigella species,faeces,2024,True,False,False,False,False,False,direct,True,False,False,narsnet2024:11
+Shigella species,faeces,2025,True,False,False,False,False,False,direct,True,False,False,narsnet2025:11
+Shigella species,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:11
+Shigella species,pus,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:11
+Shigella species,urine,2024,True,False,False,False,False,False,direct,True,False,False,narsnet2024:11
+Staphylococcus aureus,blood,2019,True,False,False,True,False,False,direct,True,False,False,narsnet2019:4;narsnet2019:F9
+Staphylococcus aureus,blood,2020,True,True,True,True,True,False,direct,True,True,False,amrsn2020:7.5;narsnet2020:5;narsnet2020:6;narsnet2020:F10
+Staphylococcus aureus,blood,2021,True,True,True,True,True,True,direct,True,True,True,amrsn2021:4.5;amrsn2021:9.27;narsnet2021:4;narsnet2021:F8
+Staphylococcus aureus,blood,2022,True,True,True,True,True,False,direct,True,True,False,amrsn2022:2.11;amrsn2022:6.5;amrsn2022:F2.6;narsnet2022:5;narsnet2022:F9
+Staphylococcus aureus,blood,2023,True,True,True,True,True,False,direct,True,True,False,amrsn2023:7.5;narsnet2023:6;narsnet2023:F9
+Staphylococcus aureus,blood,2024,True,True,True,True,True,False,direct,True,True,False,amrsn2024:6.5;narsnet2024:6;narsnet2024:F7;narsnet2024:F8
+Staphylococcus aureus,blood,2025,True,False,False,True,False,False,direct,True,False,False,narsnet2025:6;narsnet2025:F7;narsnet2025:F8
+Staphylococcus aureus,non-urine non-faecal,2019,True,True,True,False,False,False,constructed,True,True,False,amrsn2019:6.3;amrsn2019:6.5;narsnet2019:4
+Staphylococcus aureus,non-urine non-faecal,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:5
+Staphylococcus aureus,non-urine non-faecal,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:4
+Staphylococcus aureus,non-urine non-faecal,2022,True,False,False,False,False,False,constructed,True,False,False,narsnet2022:5
+Staphylococcus aureus,non-urine non-faecal,2023,True,False,False,False,False,False,constructed,True,False,False,narsnet2023:6
+Staphylococcus aureus,non-urine non-faecal,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:6
+Staphylococcus aureus,non-urine non-faecal,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:6
+Staphylococcus aureus,pus,2019,True,False,False,False,False,False,constructed,True,False,False,narsnet2019:4
+Staphylococcus aureus,pus,2020,True,False,False,False,False,False,constructed,True,False,False,narsnet2020:5
+Staphylococcus aureus,pus,2021,True,False,False,False,False,False,constructed,True,False,False,narsnet2021:4
+Staphylococcus aureus,pus,2022,True,True,True,False,False,False,constructed,True,True,False,amrsn2022:2.19;amrsn2022:F2.14;narsnet2022:5
+Staphylococcus aureus,pus,2023,True,True,True,False,False,False,constructed,True,True,False,amrsn2023:2.17;amrsn2023:F2.11;narsnet2023:6
+Staphylococcus aureus,pus,2024,True,False,False,False,False,False,constructed,True,False,False,narsnet2024:6
+Staphylococcus aureus,pus,2025,True,False,False,False,False,False,constructed,True,False,False,narsnet2025:6
+Vibrio cholerae,blood,2025,True,False,False,True,False,False,direct,True,False,False,narsnet2025:14

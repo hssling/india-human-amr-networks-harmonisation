@@ -43,8 +43,9 @@ def organism_pair_type(a: str, b: str) -> str | None:
     cb, lb, gb = _synonyms()[_key(b)]
     if ca == cb and la == lb:
         return "direct"
-    if ga == gb and "phenotype" not in (la, lb):
-        return "constructed"
+    broad = {"genus", "group"}
+    if ga == gb and "phenotype" not in (la, lb) and ((la in broad) != (lb in broad)):
+        return "constructed"  # a genus-level or group column against a species of that genus
     return None
 
 
@@ -56,3 +57,15 @@ def pair_type(narsnet_group: str, amrsn_group: str) -> str | None:
 def matched_specimen(narsnet_group: str, amrsn_group: str) -> str | None:
     hit = _specimens().get((_key(narsnet_group), _key(amrsn_group)))
     return hit[0] if hit else None
+
+
+@lru_cache(maxsize=None)
+def _antibiotics() -> dict[str, str]:
+    df = pd.read_csv(REPO_ROOT / "data" / "antibiotic_synonyms.csv", dtype=str, keep_default_na=False)
+    return {_key(r.raw): r.canonical for r in df.itertuples()}
+
+
+def normalise_antibiotic(name: str) -> str:
+    """Canonical antibiotic name (data/antibiotic_synonyms.csv); a trailing footnote mark is ignored. Ceftriaxone and
+    cefotaxime stay separate. An unmapped name raises KeyError."""
+    return _antibiotics()[_key(str(name).rstrip("*#† "))]

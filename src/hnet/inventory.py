@@ -69,9 +69,14 @@ def caption_lines(page_text: str) -> list[str]:
 def _has_counts(page_text: str, network: str) -> bool:
     if network == "amrsn":
         return bool(re.search(r"\d+\s*/\s*\d+", page_text))
-    # a count followed by a percent and a confidence interval, in either layout ("2278 (86) 85.0-87.8", or the
-    # 2023 layout with count, percent and interval on separate lines); figure labels have no confidence interval
-    return bool(re.search(r"\d+\s+\(?\d+(?:\.\d+)?\)?\s+\d+(?:\.\d+)?\s*-\s*\d+(?:\.\d+)?", page_text))
+    # NARS-Net prints counts in three layouts: "2278 (86) 85.0-87.8" (2024), count / percent / interval on separate
+    # lines (2023), and number tested / number resistant / %R with thousands commas (2018-2021, e.g. "3,650 2,319 64").
+    # Chart labels have neither an interval nor a "tested" header.
+    if re.search(r"\d+\s+\(?\d+(?:\.\d+)?\)?\s+\d+(?:\.\d+)?\s*-\s*\d+(?:\.\d+)?", page_text):
+        return True
+    num = r"\d{1,3}(?:,\d{3})+|\d+"
+    return bool(re.search(r"\btested\b", page_text, re.I)
+                and re.search(rf"(?:{num})\s+(?:{num})\s+\d{{1,3}}(?:\.\d+)?\b", page_text))
 
 
 def inventory(source_id: str, pdf: Path, network: str, report_year: int) -> pd.DataFrame:
