@@ -110,3 +110,15 @@ def test_amrsn_staphylococci_group_columns():
     assert sorted(df["column_label"].unique()) == ["CoNS", "MRSA", "MSSA", "S. aureus"]
     assert cell(df, "Cefoxitin", "S. aureus") == "599 / 1146 (52.3)"
     assert cell(df, "Cefoxitin", "MRSA") == "0 / 557 (-)"
+
+
+def test_narsnet_2020_pooled_and_specimen_groups():
+    p = REPO_ROOT / "data_raw" / "sources" / "narsnet2020.pdf"
+    if not p.exists():
+        pytest.skip("source PDF not available")
+    df = extract_table(p, 25, "5", "narsnet")
+    assert sorted(df["column_label"].unique()) == ["Blood", "Blood+PA+OSBF", "PA+OSBF"]
+    assert cell(df, "Cefoxitin", "Blood") == "3,650 2,319 64"
+    assert cell(df, "Cefoxitin", "Blood+PA+OSBF") == "8,203 4,664 57"
+    assert cell(df, "Doxycycline", "PA+OSBF") == "2,867 402 14"
+    assert df["row_label"].nunique() == 8

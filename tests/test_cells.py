@@ -88,3 +88,21 @@ def test_label_with_value_tokens_is_detected():
     from hnet.cells import label_has_values
     assert label_has_values("1511 / Vancomycin (9")
     assert not label_has_values("Piperacillin-tazobactam")
+
+
+# ---- Phase 2 Task 1: NARS-Net 2018-2021 layout (DEV-2) -----------------------------------------------------------
+def test_narsnet_tested_resistant_percent_layout():
+    r = parse_narsnet("3,650 2,319 64")
+    assert r["status"] == "value"
+    assert (r["n_tested"], r["n_r"], r["pct_r_printed"], r["pct_decimals"]) == (3650, 2319, 64, 0)
+    assert r["flag"] == ""
+
+
+def test_narsnet_resistant_count_inconsistent_with_percent_is_flagged():
+    r = parse_narsnet("2,638 24 12")   # NARS-Net 2020 Table 5, doxycycline/blood, as printed
+    assert r["status"] == "value"
+    assert "printed 12" in r["flag"]
+
+
+def test_narsnet_older_layouts_have_no_resistant_count():
+    assert parse_narsnet("2278 (86) 85.0-87.8")["n_r"] is None

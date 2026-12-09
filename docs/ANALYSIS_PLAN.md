@@ -12,7 +12,7 @@ Frozen files (SHA-256 of the file with line endings normalised to LF):
 | File | Role | SHA-256 |
 |---|---|---|
 | `src/hnet/rules.py` | intervals, pooling, SDG reproduction, classes | 3da8a4a02161b955b6b1f4e848df82421ee31a2d68296c3b73e42022d83570a4 |
-| `src/hnet/cells.py` | cell parsing and printed-versus-computed rule | 077de1cfe6a5a405f92bd5af122cf974fe67f8c0d95c2e7b1713cfbd80964f5c |
+| `src/hnet/cells.py` | cell parsing and printed-versus-computed rule | 765c488f0d38502dfaa4daab0de860a062cc5d99d35cfd3fbfff3f6d3b760c7b (DEV-2; v0.1.0: 077de1cfe6a5) |
 | `src/hnet/matching.py` | organism, antibiotic and specimen matching | 62d5b96d684de71e5cae59c73da8b0e64ebe5ac2865bcfd5c64d486fe5b0dc25 |
 | `src/hnet/gate.py` | availability and stop rules | 7e16853ef7caed91a2ce1de2f54202506dcf510219bc665be9c8688d9268f85b |
 | `data/specimen_map.csv` | matched specimen groups | ed7e20e68b776077baeb19db42046f661294834bedd92483e766dd1b64501912 |

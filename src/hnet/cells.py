@@ -17,6 +17,8 @@ _NUM = r"\d+(?:\.\d+)?"
 # 2024-style "2278 (86) 85.0-87.8" and 2023-style "1901 87 85.9-88.9" (no brackets; then the CI is required, so a
 # lone count never parses). Whitespace is significant in the second form, so these run on single-spaced text.
 NARSNET = re.compile(r"^(\d+) ?\((\d+(?:\.(\d+))?)\)(?: ?(" + _NUM + r") ?- ?(" + _NUM + r"))?$")
+# 2018-2021 layout: number tested, number resistant, %R, with thousands commas ("3,650 2,319 64") (DEV-2)
+NARSNET_COUNTS = re.compile(r"^(\d{1,3}(?:,\d{3})+|\d+) (\d{1,3}(?:,\d{3})+|\d+) (\d+(?:\.(\d+))?)$")
 NARSNET_BARE = re.compile(r"^(\d+) (\d+(?:\.(\d+))?) (" + _NUM + r") ?- ?(" + _NUM + r")$")
 # printed vs computed percent susceptible: consistent when the count lies in the rounding interval of the printed
 # percentage at its printed precision (hnet.rules.count_interval)
@@ -57,13 +59,25 @@ def parse_amrsn(cell: str) -> dict:
 
 
 def parse_narsnet(cell: str) -> dict:
-    out = {"status": "unparsed", "n_tested": None, "pct_r_printed": None, "pct_decimals": None, "ci_lo": None,
-           "ci_hi": None, "flag": ""}
+    out = {"status": "unparsed", "n_tested": None, "n_r": None, "pct_r_printed": None, "pct_decimals": None,
+           "ci_lo": None, "ci_hi": None, "flag": ""}
     sq = _squash(cell)
     if sq in ("", "X", "x"):
         out["status"] = "not_tested"
         return out
     spaced = re.sub(r"\s+", " ", cell).strip()
+    c = NARSNET_COUNTS.match(spaced)
+    if c:
+        n, k, pct, dec = c.groups()
+        n, k = int(n.replace(",", "")), int(k.replace(",", ""))
+        d = len(dec) if dec else 0
+        if n == 0 or k > n:
+            out.update(status="implausible", n_tested=n, n_r=k, flag="resistant count above number tested")
+            return out
+        lo, hi = count_interval(n, float(pct), d)
+        flag = "" if lo <= k <= hi else f"printed {float(pct):g} != computed {100 * k / n:.1f}"
+        out.update(status="value", n_tested=n, n_r=k, pct_r_printed=float(pct), pct_decimals=d, flag=flag)
+        return out
     m = NARSNET.match(spaced) or NARSNET_BARE.match(spaced)
     if not m:
         return out

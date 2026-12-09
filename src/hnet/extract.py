@@ -43,6 +43,52 @@ def _caption_y(words: list, table_no: str) -> float:
     raise ValueError(f"caption 'Table {table_no}' not found on page")
 
 
+_GROUP_NAMES = [(r"pus\s+aspirates?", "PA"), (r"other\s+sterile\s+body\s+fluids?", "OSBF"),
+                (r"blood\s+cultures?", "Blood")]
+
+
+def _group_label(words: list) -> str:
+    text = " ".join(w[4] for w in sorted(words, key=lambda w: (round(w[1]), w[0])))
+    text = re.sub(r"\(\s*N\s*=\s*[\d,]+\s*\)", " ", text, flags=re.I)
+    for pat, short in _GROUP_NAMES:
+        text = re.sub(pat, short, text, flags=re.I)
+    text = re.sub(r"\s*\+\s*", "+", re.sub(r"\s+", " ", text)).strip(" ,")
+    return text
+
+
+def _subheader_groups(head_words: list, head_lines: list):
+    """NARS-Net column groups from the repeated sub-header ("Number tested | Number Resistant | %R", or
+    "Number Tested | (%R) | 95% CI"): one group per %R word, spanning from the previous group's end to the end of
+    this group's last sub-column; its label is the header text above that span. None if fewer than two groups."""
+    pr = sorted([w for w in head_words if re.match(r"^\(?%R\)?$", w[4])], key=lambda w: w[0])
+    if len(pr) < 2:
+        return None
+    ci = sorted([w for w in head_words if w[4].upper() == "CI"], key=lambda w: w[0])
+    ends = []
+    for w in pr:
+        after = [c for c in ci if c[0] > w[2] and (not ends or c[0] > ends[-1])]
+        nxt = [p for p in pr if p[0] > w[2]]
+        end = after[0][2] if after and (not nxt or after[0][0] < nxt[0][0]) else w[2]
+        ends.append(end)
+    sub_top = min(w[1] for w in head_words if re.match(r"^(Number|\(?%R\)?)$", w[4]))
+    numbers = sorted(w[0] for w in head_words if w[4] == "Number")
+    groups, lo = [], None
+    for i, end in enumerate(ends):
+        left = lo if lo is not None else (numbers[0] if numbers else pr[0][0]) - 4
+        nxt_start = [x for x in numbers if x > end]
+        # data columns are wider than their header words: the boundary sits midway to the next group's first
+        # sub-header word; the last group is open to the right
+        right = (end + nxt_start[0]) / 2 if nxt_start and i + 1 < len(ends) else float("inf")
+        above = [w for w in head_words if w[3] <= sub_top + 1 and left - 2 <= (w[0] + w[2]) / 2 <= min(right, 1e6)
+                 and not re.match(r"^(Antibiotic|Antimicrobials?|tested|Tested)$", w[4])]
+        groups.append((left, right, _group_label(above)))
+        lo = right
+    if groups and groups[-1][1] == float("inf"):  # the last group: open to the right, bounded generously
+        lo_last = groups[-1][0]
+        groups[-1] = (lo_last, lo_last + 2 * (ends[-1] - lo_last) + 1, groups[-1][2])
+    return groups
+
+
 def extract_table(pdf: Path, pdf_page: int, table_no: str, network: str, source_id: str | None = None,
                   anchors: list[str] | None = None) -> pd.DataFrame:
     import fitz
@@ -67,25 +113,33 @@ def extract_table(pdf: Path, pdf_page: int, table_no: str, network: str, source_
             p = merged.pop()
             w = (p[0], p[1], w[2], w[3], p[4] + w[4])
         merged.append(w)
+    groups = _subheader_groups(merged, lines[:first_data]) if network == "narsnet" and not anchors else None
     anchor_words = [w for w in merged if pattern.match(w[4])]
+    if groups:
+        anchor_words = [(lo, 0, hi, 0, lab) for lo, hi, lab in groups]
     if not anchor_words:
         raise ValueError(f"no column anchors found for Table {table_no}")
     # the column-header line is the line with most anchors (a wrapped caption such as "... across OPD, Ward and
     # ICU" also contains anchor words); most distinct anchors first ("Year-2017 ... Year-2023" beats seven
     # "Total" words beneath them), then most anchors, then the lower line
-    anchor_lines = _lines(anchor_words)
-    anchor_words = max(anchor_lines, key=lambda ln: (len({w[4].lower() for w in ln}), len(ln), min(w[1] for w in ln)))
+    if not groups:
+        anchor_lines = _lines(anchor_words)
+        anchor_words = max(anchor_lines,
+                           key=lambda ln: (len({w[4].lower() for w in ln}), len(ln), min(w[1] for w in ln)))
     # centre each column on its whole header group ("Blood (N=5,278)", "Pus Aspirate (N=11,340)"): the anchor word
     # plus the following words on its line up to the next anchor
-    yc_a = sum((w[1] + w[3]) / 2 for w in anchor_words) / len(anchor_words)
-    line_words = sorted([w for w in head_words if abs((w[1] + w[3]) / 2 - yc_a) <= 3], key=lambda w: w[0])
-    starts = sorted(w[0] for w in anchor_words)
-    centres = []
-    for w in sorted(anchor_words, key=lambda w: w[0]):
-        nxt = min([s for s in starts if s > w[0]], default=float("inf"))
-        right = max([v[2] for v in line_words if w[0] <= v[0] < nxt] + [w[2]])
-        centres.append(((w[0] + right) / 2, w[4]))
-    labels = [LABEL_MAP.get(c[1].lower(), c[1]) for c in centres]
+    if groups:
+        centres = [((lo + hi) / 2, lab) for lo, hi, lab in groups]
+    else:
+        yc_a = sum((w[1] + w[3]) / 2 for w in anchor_words) / len(anchor_words)
+        line_words = sorted([w for w in head_words if abs((w[1] + w[3]) / 2 - yc_a) <= 3], key=lambda w: w[0])
+        starts = sorted(w[0] for w in anchor_words)
+        centres = []
+        for w in sorted(anchor_words, key=lambda w: w[0]):
+            nxt = min([s for s in starts if s > w[0]], default=float("inf"))
+            right = max([v[2] for v in line_words if w[0] <= v[0] < nxt] + [w[2]])
+            centres.append(((w[0] + right) / 2, w[4]))
+    labels = [c[1] if groups else LABEL_MAP.get(c[1].lower(), c[1]) for c in centres]
     xs = [c[0] for c in centres]
     half = (xs[1] - xs[0]) / 2 if len(xs) > 1 else 80.0
     left_edge = xs[0] - half
@@ -128,7 +182,9 @@ def extract_table(pdf: Path, pdf_page: int, table_no: str, network: str, source_
         cells: dict[str, list] = {lab: [] for lab in labels}
         for w in r["words"]:
             xc = (w[0] + w[2]) / 2
-            cells[labels[min(range(len(xs)), key=lambda i: abs(xs[i] - xc))]].append(w)
+            inside = [i for i, (lo, hi, _) in enumerate(groups or []) if lo <= xc < hi]
+            k = inside[0] if inside else min(range(len(xs)), key=lambda i: abs(xs[i] - xc))
+            cells[labels[k]].append(w)
         for lab in labels:
             ws = sorted(cells[lab], key=lambda w: (round((w[1] + w[3]) / 2), w[0]))
             raw = " ".join(w[4] for w in ws)
