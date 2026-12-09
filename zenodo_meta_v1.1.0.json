@@ -1,0 +1,41 @@
+{
+ "title": "One country, two resistance figures? A pre-registered comparison of India's two national antimicrobial resistance surveillance networks and its reports to WHO GLASS - code, data and results",
+ "upload_type": "software",
+ "version": "1.1.0",
+ "publication_date": "2026-12-10",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "antimicrobial resistance",
+  "surveillance",
+  "GLASS",
+  "SDG 3.d.2",
+  "NARS-Net",
+  "AMRSN",
+  "harmonisation",
+  "pre-registration",
+  "India"
+ ],
+ "description": "<p>Version 1.1.0: final analysis for submission. Follows the analysis plan pre-registered as v0.1.0 (frozen 9 December 2026, doi:10.5281/zenodo.25017921). Changes since v1.0.0 (DEV-9 to DEV-14 in docs/DEVIATIONS.md): AMRSN 2017, 2018 and 2025 reports added and processed with the same two reads, rules and third read; the planned GLASS restriction applied from the WHO GLASS manual (2023) pathogen-antimicrobial combinations; specimen pairing limited to named specimens; Table 1 counts only definite statements; named sites counted as distinct name-and-city pairs; misprinted NARS-Net 2025 confidence intervals parsed correctly; second author check (74 of 74 cells matched; 374 of 374 overall).</p><p>Contents: extraction code and tests; the source register (sha256 per document); table inventory; all extracted cells with page references; the independent second read from page images, its comparison, the resolution rules and the third-read adjudication; the author's check; the design crosswalk and site lists with verbatim, machine-verified quotes; matched-cell comparison (G2), SDG 3.d.2 reconstruction (G3), site overlap (G4), restatements (G5), sensitivity analyses; figures and tables (docs/EXTRACTION_REPORT.md summarises reliability).</p><p>Code: MIT licence; derived data and outputs: CC BY 4.0. Source documents are not redistributed.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-human-amr-networks-harmonisation/tree/v1.1.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25021302",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}
