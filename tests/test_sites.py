@@ -17,3 +17,12 @@ def test_city_must_agree():
     a = pd.DataFrame({"site_name": ["All India Institute of Medical Sciences"], "city": ["New Delhi"]})
     b = pd.DataFrame({"site_name": ["All India Institute of Medical Sciences"], "city": ["Jodhpur"]})
     assert propose_matches(a, b).empty
+
+
+def test_named_sites_counts_same_name_in_different_cities_and_skips_sops():
+    from hnet.sites import named_sites
+    s = pd.DataFrame({"source_id": ["amrsn2019"] * 4 + ["amrsn_sop_2019"],
+                      "report_year": ["2019"] * 5,
+                      "site_name": ["AIIMS", "AIIMS", "AIIMS", "PGIMER", "Other"],
+                      "city": ["New Delhi", "Jodhpur", "new delhi ", "Chandigarh", "Pune"]})
+    assert named_sites(s) == {2019: 3}

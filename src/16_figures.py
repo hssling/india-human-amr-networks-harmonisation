@@ -24,6 +24,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.spines.
 
 def fig2() -> None:
     m = pd.read_csv(OUT / "g2_cells.csv")
+    m = m[m["glass"]]  # primary analysis: GLASS 2023 pathogen-antimicrobial combinations (DEV-10)
     m["r_mid"] = (m["r_lo"] + m["r_hi"]) / 2
     m["mean"] = (m["r_mid"] + m["ns"]) / 2
     fig, ax = plt.subplots(figsize=(6.3, 4.6))
@@ -60,7 +61,7 @@ def fig3() -> None:
         n = s[s["candidate"] == "NARS-Net"]
         for abx, part in n.groupby("antibiotic"):
             x = part["year"] + offsets.get(abx, 0)
-            ax.errorbar(x, (part["lo"] + part["hi"]) / 2, yerr=(part["hi"] - part["lo"]) / 2 + 0.4, fmt="o", ms=4,
+            ax.errorbar(x, (part["lo"] + part["hi"]) / 2, yerr=(part["hi"] - part["lo"]) / 2, capsize=2.5, fmt="o", ms=4,
                         color=BLUE, mfc=BLUE if abx in ("ceftriaxone", "cefoxitin") else "white", lw=1,
                         label=f"NARS-Net %R ({abx})")
         a = s[s["candidate"].str.startswith("AMRSN")]

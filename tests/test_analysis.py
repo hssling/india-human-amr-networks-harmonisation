@@ -3,7 +3,7 @@ from fractions import Fraction
 import pandas as pd
 import pytest
 
-from hnet.analysis import amrsn_cells, match_cells, narsnet_cells, wilson
+from hnet.analysis import amrsn_cells, in_glass, match_cells, narsnet_cells, wilson
 
 
 def v(network, organism, antibiotic, spec, year, location="all", restated=False, n_s=None, n=None, n_r=None,
@@ -127,3 +127,22 @@ def test_s5_pools_opd_and_ward_only():
                        v("amrsn", "Escherichia coli", "ceftriaxone", "blood", 2023, "ICU", n_s=63, n=329)])
     c = amrsn_cells(df, locations=("OPD", "Ward")).iloc[0]
     assert (c["n_s"], c["n_tested"]) == (217, 948)
+
+
+def test_match_cells_never_pairs_specimens_outside_the_specimen_map():
+    # both specimens default to "unstated" when a table names none; they are not a planned pair (DEV-9)
+    n = pd.DataFrame([v("narsnet", "Pseudomonas aeruginosa", "amikacin", "unstated", 2019, n=1000, pct=50),
+                      v("narsnet", "Pseudomonas aeruginosa", "amikacin", "urine", 2019, n=1000, pct=50)])
+    a = pd.DataFrame([v("amrsn", "Pseudomonas aeruginosa", "amikacin", "unstated", 2019, n_s=600, n=1000),
+                      v("amrsn", "Pseudomonas aeruginosa", "amikacin", "urine", 2019, n_s=600, n=1000)])
+    m = match_cells(narsnet_cells(n), amrsn_cells(a))
+    assert list(m["matched_specimen"]) == ["urine"]
+
+
+def test_glass_scope_uses_the_amrsn_species_and_antibiotic():
+    combos = pd.DataFrame([{"organism": "Klebsiella pneumoniae", "antibiotic": "meropenem"},
+                           {"organism": "Escherichia coli", "antibiotic": "nitrofurantoin"}])
+    m = pd.DataFrame([{"organism_amrsn": "Klebsiella pneumoniae", "antibiotic": "meropenem"},   # in scope
+                      {"organism_amrsn": "Klebsiella pneumoniae", "antibiotic": "nitrofurantoin"},  # E. coli only
+                      {"organism_amrsn": "MRSA", "antibiotic": "linezolid"}])                 # not a GLASS pathogen
+    assert list(in_glass(m, combos)) == [True, False, False]

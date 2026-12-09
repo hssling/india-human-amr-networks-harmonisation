@@ -18,6 +18,8 @@ from hnet.rules import classify, count_interval, pct_interval, pooled_parts
 
 KEY = ["organism", "antibiotic", "matched_specimen", "data_year"]
 DIRECT_SPECIMENS = {"blood", "urine", "faeces"}
+# the matched specimens of data/specimen_map.csv; anything else (e.g. "unstated") is never paired (DEV-9)
+MATCHED_SPECIMENS = {"blood", "urine", "faeces", "pus", "non-urine non-faecal"}
 
 
 def wilson(k: int, n: int, z: float = 1.959963984540054) -> tuple[float, float]:
@@ -150,6 +152,8 @@ def match_cells(nar: pd.DataFrame, amr: pd.DataFrame) -> pd.DataFrame:
     if nar.empty or amr.empty:
         return pd.DataFrame()
     for _, a in amr.iterrows():
+        if a["matched_specimen"] not in MATCHED_SPECIMENS:
+            continue
         cand = nar[(nar["antibiotic"] == a["antibiotic"]) & (nar["matched_specimen"] == a["matched_specimen"])
                    & (nar["data_year"] == a["data_year"])]
         for _, n in cand.iterrows():
@@ -203,3 +207,10 @@ def restatements(values: pd.DataFrame, min_later_report: int = 0) -> pd.DataFram
                                              "changed": a != b,
                                              "diff_pct_s": round(100 * b[0] / b[1] - 100 * a[0] / a[1], 2)})
     return pd.DataFrame(rows)
+
+
+def in_glass(m: pd.DataFrame, combos: pd.DataFrame) -> pd.Series:
+    """True where the AMRSN organism and the antibiotic form a pathogen-antimicrobial combination of the GLASS manual
+    (data/glass_combinations.csv, any specimen): the plan's primary G2 scope (DEV-10)."""
+    pairs = set(zip(combos["organism"], combos["antibiotic"]))
+    return pd.Series([(o, a) in pairs for o, a in zip(m["organism_amrsn"], m["antibiotic"])], index=m.index)

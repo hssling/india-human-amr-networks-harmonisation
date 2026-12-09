@@ -1,0 +1,166 @@
+specimen,pathogen_printed,organism,antibiotic,quote,pdf_page
+blood,Acinetobacter spp.,Acinetobacter baumannii,tigecycline,"Tigecycline, minocycline",31
+blood,Acinetobacter spp.,Acinetobacter baumannii,minocycline,"Tigecycline, minocycline",31
+blood,Acinetobacter spp.,Acinetobacter species,tigecycline,"Tigecycline, minocycline",31
+blood,Acinetobacter spp.,Acinetobacter species,minocycline,"Tigecycline, minocycline",31
+blood,Acinetobacter spp.,Acinetobacter baumannii,gentamicin,"Gentamicin, amikacin",31
+blood,Acinetobacter spp.,Acinetobacter baumannii,amikacin,"Gentamicin, amikacin",31
+blood,Acinetobacter spp.,Acinetobacter species,gentamicin,"Gentamicin, amikacin",31
+blood,Acinetobacter spp.,Acinetobacter species,amikacin,"Gentamicin, amikacin",31
+blood,Acinetobacter spp.,Acinetobacter baumannii,imipenem,"Imipenem, meropenem, doripenem",31
+blood,Acinetobacter spp.,Acinetobacter baumannii,meropenem,"Imipenem, meropenem, doripenem",31
+blood,Acinetobacter spp.,Acinetobacter species,imipenem,"Imipenem, meropenem, doripenem",31
+blood,Acinetobacter spp.,Acinetobacter species,meropenem,"Imipenem, meropenem, doripenem",31
+blood,Acinetobacter spp.,Acinetobacter baumannii,colistin,Colistin,31
+blood,Acinetobacter spp.,Acinetobacter species,colistin,Colistin,31
+blood,E. coli and K. pneumoniae,Escherichia coli,trimethoprim-sulfamethoxazole,Co-trimoxazole,31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,Co-trimoxazole,31
+blood,E. coli and K. pneumoniae,Escherichia coli,ciprofloxacin,"Ciprofloxacin, levofloxacin",31
+blood,E. coli and K. pneumoniae,Escherichia coli,levofloxacin,"Ciprofloxacin, levofloxacin",31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,ciprofloxacin,"Ciprofloxacin, levofloxacin",31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,levofloxacin,"Ciprofloxacin, levofloxacin",31
+blood,E. coli and K. pneumoniae,Escherichia coli,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",31
+blood,E. coli and K. pneumoniae,Escherichia coli,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",31
+blood,E. coli and K. pneumoniae,Escherichia coli,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",31
+blood,E. coli and K. pneumoniae,Escherichia coli,cefepime,Cefepime,31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,cefepime,Cefepime,31
+blood,E. coli and K. pneumoniae,Escherichia coli,imipenem,"Imipenem, meropenem, ertapenem, doripenem",31
+blood,E. coli and K. pneumoniae,Escherichia coli,meropenem,"Imipenem, meropenem, ertapenem, doripenem",31
+blood,E. coli and K. pneumoniae,Escherichia coli,ertapenem,"Imipenem, meropenem, ertapenem, doripenem",31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,imipenem,"Imipenem, meropenem, ertapenem, doripenem",31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,meropenem,"Imipenem, meropenem, ertapenem, doripenem",31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,ertapenem,"Imipenem, meropenem, ertapenem, doripenem",31
+blood,E. coli and K. pneumoniae,Escherichia coli,colistin,Colistin,31
+blood,E. coli and K. pneumoniae,Klebsiella pneumoniae,colistin,Colistin,31
+blood,P. aeruginosa,Pseudomonas aeruginosa,ceftazidime,Ceftazidime,31
+blood,P. aeruginosa,Pseudomonas aeruginosa,piperacillin-tazobactam,Piperacillin/tazobactam,31
+blood,P. aeruginosa,Pseudomonas aeruginosa,gentamicin,"Gentamicin, amikacin, tobramycin",31
+blood,P. aeruginosa,Pseudomonas aeruginosa,amikacin,"Gentamicin, amikacin, tobramycin",31
+blood,P. aeruginosa,Pseudomonas aeruginosa,tobramycin,"Gentamicin, amikacin, tobramycin",31
+blood,P. aeruginosa,Pseudomonas aeruginosa,imipenem,"Imipenem, meropenem, doripenem",31
+blood,P. aeruginosa,Pseudomonas aeruginosa,meropenem,"Imipenem, meropenem, doripenem",31
+blood,P. aeruginosa,Pseudomonas aeruginosa,colistin,Colistin,31
+blood,S. aureus,Staphylococcus aureus,oxacillin,Oxacillin,31
+blood,S. aureus,Staphylococcus aureus,cefoxitin,Cefoxitin d,31
+lower respiratory tract,Acinetobacter spp.,Acinetobacter baumannii,tigecycline,"Tigecycline, minocycline",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter baumannii,minocycline,"Tigecycline, minocycline",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter species,tigecycline,"Tigecycline, minocycline",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter species,minocycline,"Tigecycline, minocycline",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter baumannii,gentamicin,"Gentamicin, amikacin",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter baumannii,amikacin,"Gentamicin, amikacin",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter species,gentamicin,"Gentamicin, amikacin",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter species,amikacin,"Gentamicin, amikacin",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter baumannii,imipenem,"Imipenem, meropenem, doripenem",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter baumannii,meropenem,"Imipenem, meropenem, doripenem",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter species,imipenem,"Imipenem, meropenem, doripenem",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter species,meropenem,"Imipenem, meropenem, doripenem",33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter baumannii,colistin,Colistin,33
+lower respiratory tract,Acinetobacter spp.,Acinetobacter species,colistin,Colistin,33
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,trimethoprim-sulfamethoxazole,Co-trimoxazole,34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,Co-trimoxazole,34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,ciprofloxacin,"Ciprofloxacin, levofloxacin",34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,levofloxacin,"Ciprofloxacin, levofloxacin",34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,ciprofloxacin,"Ciprofloxacin, levofloxacin",34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,levofloxacin,"Ciprofloxacin, levofloxacin",34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,cefepime,Cefepime,34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,cefepime,Cefepime,34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,imipenem,"Imipenem, meropenem, ertapenem, doripenem",34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,meropenem,"Imipenem, meropenem, ertapenem, doripenem",34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,ertapenem,"Imipenem, meropenem, ertapenem, doripenem",34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,imipenem,"Imipenem, meropenem, ertapenem, doripenem",34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,meropenem,"Imipenem, meropenem, ertapenem, doripenem",34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,ertapenem,"Imipenem, meropenem, ertapenem, doripenem",34
+lower respiratory tract,E. coli and K. pneumoniae,Escherichia coli,colistin,Colistin,34
+lower respiratory tract,E. coli and K. pneumoniae,Klebsiella pneumoniae,colistin,Colistin,34
+lower respiratory tract,P. aeruginosa,Pseudomonas aeruginosa,ceftazidime,Ceftazidime,34
+lower respiratory tract,P. aeruginosa,Pseudomonas aeruginosa,piperacillin-tazobactam,Piperacillin/tazobactam,34
+lower respiratory tract,P. aeruginosa,Pseudomonas aeruginosa,gentamicin,"Gentamicin, amikacin, tobramycin",34
+lower respiratory tract,P. aeruginosa,Pseudomonas aeruginosa,amikacin,"Gentamicin, amikacin, tobramycin",34
+lower respiratory tract,P. aeruginosa,Pseudomonas aeruginosa,tobramycin,"Gentamicin, amikacin, tobramycin",34
+lower respiratory tract,P. aeruginosa,Pseudomonas aeruginosa,imipenem,"Imipenem, meropenem, doripenem",34
+lower respiratory tract,P. aeruginosa,Pseudomonas aeruginosa,meropenem,"Imipenem, meropenem, doripenem",34
+lower respiratory tract,P. aeruginosa,Pseudomonas aeruginosa,colistin,Colistin,34
+lower respiratory tract,S. aureus,Staphylococcus aureus,oxacillin,Oxacillin,33
+lower respiratory tract,S. aureus,Staphylococcus aureus,cefoxitin,Cefoxitin d,33
+blood,Salmonella spp.,Salmonella species,ciprofloxacin,"Ciprofloxacin, levofloxacin",32
+blood,Salmonella spp.,Salmonella species,levofloxacin,"Ciprofloxacin, levofloxacin",32
+blood,Salmonella spp.,Salmonella species,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella spp.,Salmonella species,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella spp.,Salmonella species,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella spp.,Salmonella species,imipenem,"Imipenem, meropenem, ertapenem, doripenem",32
+blood,Salmonella spp.,Salmonella species,meropenem,"Imipenem, meropenem, ertapenem, doripenem",32
+blood,Salmonella spp.,Salmonella species,ertapenem,"Imipenem, meropenem, ertapenem, doripenem",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi,chloramphenicol,Chloramphenicol,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Paratyphi A,chloramphenicol,Chloramphenicol,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi and Paratyphi,chloramphenicol,Chloramphenicol,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi,ampicillin,Ampicillin,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Paratyphi A,ampicillin,Ampicillin,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi and Paratyphi,ampicillin,Ampicillin,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi,trimethoprim-sulfamethoxazole,Co-trimoxazole,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Paratyphi A,trimethoprim-sulfamethoxazole,Co-trimoxazole,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi and Paratyphi,trimethoprim-sulfamethoxazole,Co-trimoxazole,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi,ciprofloxacin,"Ciprofloxacin, levofloxacin",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi,levofloxacin,"Ciprofloxacin, levofloxacin",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Paratyphi A,ciprofloxacin,"Ciprofloxacin, levofloxacin",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Paratyphi A,levofloxacin,"Ciprofloxacin, levofloxacin",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi and Paratyphi,ciprofloxacin,"Ciprofloxacin, levofloxacin",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi and Paratyphi,levofloxacin,"Ciprofloxacin, levofloxacin",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Paratyphi A,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Paratyphi A,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Paratyphi A,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi and Paratyphi,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi and Paratyphi,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi and Paratyphi,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi,azithromycin,Azithromycin,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Paratyphi A,azithromycin,Azithromycin,32
+blood,Salmonella enterica serovar Typhi and Salmonella enterica serovar Paratyphi A,Salmonella Typhi and Paratyphi,azithromycin,Azithromycin,32
+urine,E. coli and K. pneumoniae,Escherichia coli,nitrofurantoin,Nitrofurantoin (for E. coli),32
+urine,E. coli and K. pneumoniae,Escherichia coli,trimethoprim-sulfamethoxazole,Co-trimoxazole,32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,Co-trimoxazole,32
+urine,E. coli and K. pneumoniae,Escherichia coli,ciprofloxacin,"Ciprofloxacin, levofloxacin",32
+urine,E. coli and K. pneumoniae,Escherichia coli,levofloxacin,"Ciprofloxacin, levofloxacin",32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,ciprofloxacin,"Ciprofloxacin, levofloxacin",32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,levofloxacin,"Ciprofloxacin, levofloxacin",32
+urine,E. coli and K. pneumoniae,Escherichia coli,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",32
+urine,E. coli and K. pneumoniae,Escherichia coli,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",32
+urine,E. coli and K. pneumoniae,Escherichia coli,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",32
+urine,E. coli and K. pneumoniae,Escherichia coli,cefepime,Cefepime,32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,cefepime,Cefepime,32
+urine,E. coli and K. pneumoniae,Escherichia coli,imipenem,"Imipenem, meropenem, ertapenem, doripenem",32
+urine,E. coli and K. pneumoniae,Escherichia coli,meropenem,"Imipenem, meropenem, ertapenem, doripenem",32
+urine,E. coli and K. pneumoniae,Escherichia coli,ertapenem,"Imipenem, meropenem, ertapenem, doripenem",32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,imipenem,"Imipenem, meropenem, ertapenem, doripenem",32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,meropenem,"Imipenem, meropenem, ertapenem, doripenem",32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,ertapenem,"Imipenem, meropenem, ertapenem, doripenem",32
+urine,E. coli and K. pneumoniae,Escherichia coli,colistin,Colistin,32
+urine,E. coli and K. pneumoniae,Klebsiella pneumoniae,colistin,Colistin,32
+faeces,Salmonella spp.,Salmonella species,ciprofloxacin,"Ciprofloxacin, levofloxacin",33
+faeces,Salmonella spp.,Salmonella species,levofloxacin,"Ciprofloxacin, levofloxacin",33
+faeces,Salmonella spp.,Salmonella species,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",33
+faeces,Salmonella spp.,Salmonella species,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",33
+faeces,Salmonella spp.,Salmonella species,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",33
+faeces,Salmonella spp.,Salmonella species,imipenem,"Imipenem, meropenem, ertapenem, doripenem",33
+faeces,Salmonella spp.,Salmonella species,meropenem,"Imipenem, meropenem, ertapenem, doripenem",33
+faeces,Salmonella spp.,Salmonella species,ertapenem,"Imipenem, meropenem, ertapenem, doripenem",33
+faeces,Shigella spp.,Shigella species,trimethoprim-sulfamethoxazole,Co-trimoxazole,33
+faeces,Shigella spp.,Shigella species,ciprofloxacin,"Ciprofloxacin, levofloxacin",33
+faeces,Shigella spp.,Shigella species,levofloxacin,"Ciprofloxacin, levofloxacin",33
+faeces,Shigella spp.,Shigella species,ceftriaxone,"Ceftriaxone, cefotaxime, ceftazidime",33
+faeces,Shigella spp.,Shigella species,cefotaxime,"Ceftriaxone, cefotaxime, ceftazidime",33
+faeces,Shigella spp.,Shigella species,ceftazidime,"Ceftriaxone, cefotaxime, ceftazidime",33
+faeces,Shigella spp.,Shigella species,azithromycin,Azithromycin,33

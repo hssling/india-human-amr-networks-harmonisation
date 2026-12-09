@@ -113,3 +113,13 @@ def test_narsnet_2018_number_and_percent_sign_layout():
     assert r["status"] == "value"
     assert (r["n_tested"], r["pct_r_printed"], r["pct_decimals"], r["n_r"]) == (3962, 69, 0, None)
     assert parse_narsnet("10,607 63%")["n_tested"] == 10607
+
+
+def test_narsnet_misprinted_ci_is_not_read_as_a_resistant_count():
+    # NARS-Net 2025 Table 9 (blood) prints 'tested %R' and, in place of the CI, a long decimal: no report prints a
+    # percentage to more than two decimals, so this is the 'N %R CI' layout with a misprinted CI, not 'N resistant %R'
+    p = parse_narsnet("4399 69 2.068652")
+    assert p["status"] == "value" and p["n_tested"] == 4399 and p["pct_r_printed"] == 69.0
+    assert p["n_r"] is None and p["ci_lo"] is None
+    assert p["flag"] == "CI misprinted (2.068652)"
+    assert parse_narsnet("3,650 2,319 64")["n_r"] == 2319          # the 2018-2021 layout is unchanged

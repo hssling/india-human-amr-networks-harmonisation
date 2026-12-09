@@ -1,4 +1,6 @@
-"""G2: matched cells and agreement summary (plan section 3), with S1, S2 and S5 variants.
+"""G2: matched cells and agreement summary (plan section 3). Primary scope: GLASS pathogen-antimicrobial combinations
+(data/glass_combinations.csv, GLASS manual 2023 Table 7.2; DEV-10); S1, S2 and S5 within that scope; S8 = all matched
+cells.
 
 Run: python -I src/11_g2.py   -> outputs/g2_cells.csv, outputs/g2_summary.csv, outputs/analysed_pages.csv
 """
@@ -11,13 +13,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pandas as pd  # noqa: E402
 
 from hnet import REPO_ROOT  # noqa: E402
-from hnet.analysis import amrsn_cells, match_cells, narsnet_cells  # noqa: E402
+from hnet.analysis import amrsn_cells, in_glass, match_cells, narsnet_cells  # noqa: E402
 
 OUT = REPO_ROOT / "outputs"
-# WHO GLASS early-implementation priority pathogens (2015): E. coli, K. pneumoniae, A. baumannii, S. aureus,
-# S. pneumoniae, Salmonella spp., Shigella spp., N. gonorrhoeae (matched by genus: S7, DEV-6)
-GLASS_GENERA = {"Escherichia", "Klebsiella", "Acinetobacter", "Staphylococcus", "Streptococcus", "Salmonella",
-                "Shigella", "Neisseria"}
+GLASS = pd.read_csv(REPO_ROOT / "data" / "glass_combinations.csv", dtype=str)
 G3 = {("Escherichia coli", "ceftriaxone"), ("Escherichia coli", "cefotaxime"),
       ("Staphylococcus aureus", "cefoxitin"), ("Staphylococcus aureus", "oxacillin"), ("MRSA", "cefoxitin")}
 
@@ -38,15 +37,17 @@ def main() -> int:
     vals = pd.read_csv(OUT / ("values_final.csv" if (OUT / "values_final.csv").exists() else "values_all.csv"), dtype=str, keep_default_na=False)
     nar, amr = narsnet_cells(vals), amrsn_cells(vals)
     m = match_cells(nar, amr)
+    m["glass"] = in_glass(m, GLASS)
     m.to_csv(OUT / "g2_cells.csv", index=False)
-    small = (m["n_narsnet"] < 30) | (m["n_amrsn"] < 30)
+    g = m[m["glass"]]
+    small = (g["n_narsnet"] < 30) | (g["n_amrsn"] < 30)
     m5 = match_cells(nar, amrsn_cells(vals, locations=("OPD", "Ward")))
-    glass = m["organism_narsnet"].str.split().str[0].isin(GLASS_GENERA)
-    rows = [summarise(m, "primary"),
-            summarise(m[(m["pair_type"] == "direct") & ~m["restated"]], "S1 direct, first-published only"),
-            summarise(m[~small], "S2 >= 30 isolates in both"),
+    m5 = m5[in_glass(m5, GLASS)]
+    rows = [summarise(g, "primary"),
+            summarise(g[(g["pair_type"] == "direct") & ~g["restated"]], "S1 direct, first-published only"),
+            summarise(g[~small], "S2 >= 30 isolates in both"),
             summarise(m5, "S5 AMRSN location tables pooled OPD+Ward"),
-            summarise(m[glass], "S7 GLASS early-implementation pathogens only")]
+            summarise(m, "S8 all matched cells (no GLASS restriction)")]
     pd.DataFrame(rows).to_csv(OUT / "g2_summary.csv", index=False)
     # analysed pages: every page holding a matched cell or a G3 input
     refs = set()

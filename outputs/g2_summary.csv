@@ -1,6 +1,6 @@
 set,cells,direct,R_exceeds_NS,NS_exceeds_R,consistent,within_5pp,within_10pp,median_diff_pp,years
-primary,386,111,107,264,15,0.3627,0.5984,4.73,2018-2024
-"S1 direct, first-published only",82,82,40,34,8,0.5244,0.7683,-0.38,2020-2024
-S2 >= 30 isolates in both,385,111,107,263,15,0.3636,0.6,4.71,2018-2024
-S5 AMRSN location tables pooled OPD+Ward,386,111,112,263,11,0.3731,0.6269,4.05,2018-2024
-S7 GLASS early-implementation pathogens only,302,111,82,206,14,0.3675,0.596,5.28,2018-2024
+primary,270,75,65,191,14,0.4,0.6333,4.27,2018-2025
+"S1 direct, first-published only",49,49,22,20,7,0.4898,0.7959,-0.26,2020-2025
+S2 >= 30 isolates in both,270,75,65,191,14,0.4,0.6333,4.27,2018-2025
+S5 AMRSN location tables pooled OPD+Ward,270,75,70,190,10,0.4111,0.6593,3.74,2018-2025
+S8 all matched cells (no GLASS restriction),444,132,121,303,20,0.3761,0.6104,4.59,2018-2025

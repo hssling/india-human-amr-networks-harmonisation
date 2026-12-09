@@ -65,6 +65,10 @@ def main() -> int:
     print(out.groupby("kind").size().to_string())
     print(out.groupby(["source_id", "pdf_page"])["kind"].apply(lambda s: (s == "match").mean()).round(3)
           .sort_values().head(15).to_string())
+    from hnet.merge import resolve   # fixed resolution rules -> outputs/reads_resolved.csv (input to 13)
+    res = resolve(out)
+    res.to_csv(REPO_ROOT / "outputs" / "reads_resolved.csv", index=False)
+    print(res["resolution"].value_counts().to_string())
     return 0
 
 

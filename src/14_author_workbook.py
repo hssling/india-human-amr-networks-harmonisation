@@ -1,8 +1,12 @@
 """The author's check workbook (plan section 5): seeded random 10% of analysed cells, capped at 300, plus every
 unresolved disagreement (none after adjudication). Refuses to overwrite a workbook the author has started.
 
-Run: python -I src/14_author_workbook.py  -> data_local/author/author_check.xlsx
+Run: python -I src/14_author_workbook.py        -> data_local/author/author_check.xlsx
+     python -I src/14_author_workbook.py --add  -> data_local/author/author_check_add.xlsx: the same check (seed
+     20261210) on the pages first analysed after release v1.0.0 (DEV-11), leaving the completed first check untouched.
 """
+import io
+import subprocess
 import sys
 from pathlib import Path
 
@@ -16,11 +20,13 @@ from hnet import REPO_ROOT  # noqa: E402
 from hnet.author import author_sample  # noqa: E402
 from hnet.xlsafe import guard_author_file, safe_frame  # noqa: E402
 
-OUT = REPO_ROOT / "data_local" / "author" / "author_check.xlsx"
+ADD = "--add" in sys.argv
+OUT = REPO_ROOT / "data_local" / "author" / ("author_check_add.xlsx" if ADD else "author_check.xlsx")
+SEED = 20261210 if ADD else 20261209
 AUTHOR_COLS = ["VALUE_ON_PAGE", "MATCH_Y_N", "NOTE"]
 
 STEPS = [
-    "HOW TO CHECK (about 300 cells; roughly 1-2 hours)",
+    "HOW TO CHECK (about 70 cells; roughly 20-30 minutes)" if ADD else "HOW TO CHECK (about 300 cells; roughly 1-2 hours)",
     "",
     "1. Go to the sheet 'Cells'. Each row is one table cell that the study extracted from a published report.",
     "2. Open the page: click the link in column 'page_image' (a picture of the exact PDF page, 200 dpi) or the link "
@@ -33,6 +39,7 @@ STEPS = [
     "   - NARS-Net cells look like 'tested (percent resistant) CI', e.g. '2278 (86) 85.0-87.8', or "
     "'tested resistant %R', e.g. '3,650 2,319 64', or 'tested %R%', e.g. '3962 69%'.",
     "   - 'X', 'x' or a blank cell means not tested.",
+    "   - AMRSN 2018 pages are pictures inside the PDF (no selectable text): compare by eye.",
     "5. In 'MATCH_Y_N' type Y if every number matches (spacing does not matter), N if anything differs.",
     "6. If N, type in 'VALUE_ON_PAGE' exactly what is printed in the cell. Leave it empty when Y.",
     "7. 'NOTE' is optional (e.g. 'cell is shaded', 'page prints a typo').",
@@ -49,12 +56,16 @@ def main() -> int:
     v = pd.read_csv(out / "values_final.csv", dtype=str, keep_default_na=False)
     pages = pd.read_csv(out / "analysed_pages.csv", dtype=str)
     key = set(zip(pages["source_id"], pages["pdf_page"]))
+    if ADD:
+        v1 = pd.read_csv(io.StringIO(subprocess.check_output(["git", "show", "v1.0.0:outputs/analysed_pages.csv"],
+                                                             cwd=REPO_ROOT, text=True)), dtype=str)
+        key -= set(zip(v1["source_id"], v1["pdf_page"]))
     pool = v[[(s, p) in key for s, p in zip(v["source_id"], v["pdf_page"])]]
     pool = pool[(pool["status"] == "value") & (pool["organism"] != "") & (pool["antibiotic"] != "")].copy()
     pool = pool.reset_index(drop=True)
     pool["cell_id"] = [f"C{i:05d}" for i in range(len(pool))]
     pool["unresolved"] = False
-    pick = author_sample(pool[["cell_id", "unresolved"]], seed=20261209)
+    pick = author_sample(pool[["cell_id", "unresolved"]], seed=SEED)
     s = pool.merge(pick[["cell_id", "reason"]], on="cell_id").sort_values(["source_id", "pdf_page", "table_no"])
     reg = pd.read_csv(REPO_ROOT / "data" / "source_register.csv", dtype=str, keep_default_na=False).set_index("source_id")
     s["pdf_file"] = [str((REPO_ROOT / reg.loc[x, "local_file"]).resolve()) for x in s["source_id"]]

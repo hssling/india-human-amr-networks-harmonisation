@@ -58,3 +58,24 @@ cells, 9 Dec) was drawn before these corrections; its cells are a subset of the 
 
 10 Dec 2026: every registered source with an address (29) was re-fetched and re-hashed; all 29 unchanged
 (`outputs/cutoff_recheck.csv`).
+
+## Scope extension and final-review fixes (10 Dec 2026; DEV-9 to DEV-14)
+
+- Sources: AMRSN 2017, 2018 and 2025 reports and the WHO GLASS manual 2023 added from the author's copies (sha256
+  recorded; AMRSN 2017, 2018 and 2025 identical to the live ICMR files). Register: 37 documents. Extraction: 489 tables,
+  14,729 cells (the 12,527 earlier cells unchanged except four NARS-Net 2025 cells corrected by DEV-14).
+- GLASS 2023 combinations: `data/glass_combinations.csv` (165 rows, quotes from Table 7.2, pages 31-34). Primary G2 =
+  270 cells within those combinations; S8 (no restriction) = 444.
+- Second read: 88 pages (11 added: amrsn2025 p69, 71, 106, 108, 178; narsnet2025 p34; amrsn2018 p43, 47, 74, 85, 86;
+  narsnet2018 p15). AMRSN 2018 tables are images, so the script reads nothing there and both reads come from the
+  image. Keyed cells 4,826, agreed 3,964 (82.1%; 91.9% on pages with a text layer). Image read taken for 711.
+- Third read: 535 new image-resolved cells on 6 pages (amrsn2018 p43, 47, 74, 85, 86; amrsn2025 p178): all 535
+  confirmed the image read. Adjudicated in total: 738 cells on 21 pages; coverage of every image-resolved cell is
+  checked by key in the manuscript's nums.py. Unresolved: 0.
+- Crosswalk and sites: 63 crosswalk rows and 93 site rows added (all 132 quotes verified by `hnet.quotes`). Site
+  counts are now distinct name-and-city pairs (`src/09_sites.py`, DEV-13); every same-city pair was checked by hand
+  (`outputs/site_city_pairs.csv`): no institution is named by both networks in any year.
+- Source inconsistencies on analysed pages: 28 beyond rounding (18 NARS-Net, 10 AMRSN), 51 within rounding, 106
+  AMRSN cells printed 0/0 (94 of them in AMRSN 2018).
+- Author check, second round: `data_local/author/author_check_add.xlsx` (74 cells on 11 pages first analysed after
+  v1.0.0; seed 20261210; `python -I src/14_author_workbook.py --add`).

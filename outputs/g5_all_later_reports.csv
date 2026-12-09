@@ -1,4 +1,12 @@
 organism,antibiotic,matched_specimen,data_year,location,first_report,later_report,first_n_s,first_n,later_n_s,later_n,changed,diff_pct_s
+Acinetobacter baumannii,amikacin,all except faeces,2024,all,2024,2025,1638,10351,1638,10351,False,0.0
+Acinetobacter baumannii,cefepime,all except faeces,2024,all,2024,2025,869,9741,869,9741,False,0.0
+Acinetobacter baumannii,ceftazidime,all except faeces,2024,all,2024,2025,1081,10351,1081,10351,False,0.0
+Acinetobacter baumannii,colistin,all except faeces,2024,all,2024,2025,5194,5331,5194,5331,False,0.0
+Acinetobacter baumannii,imipenem,all except faeces,2024,all,2024,2025,826,9852,826,9852,False,0.0
+Acinetobacter baumannii,levofloxacin,all except faeces,2024,all,2024,2025,830,6809,830,6809,False,0.0
+Acinetobacter baumannii,meropenem,all except faeces,2024,all,2024,2025,924,10304,924,10304,False,0.0
+Acinetobacter baumannii,minocycline,all except faeces,2024,all,2024,2025,5873,8368,5873,8368,False,0.0
 Enterococcus faecalis,ampicillin,all samples,2019,all,2019,2020,1989,2461,1993,2467,True,-0.03
 Enterococcus faecalis,ampicillin,all samples,2019,all,2019,2022,1989,2461,1993,2467,True,-0.03
 Enterococcus faecalis,ampicillin,all samples,2019,all,2019,2024,1989,2461,1993,2467,True,-0.03
@@ -51,307 +59,481 @@ Enterococcus faecium,ampicillin,all samples,2019,all,2019,2020,412,2278,414,2290
 Enterococcus faecium,ampicillin,all samples,2019,all,2019,2022,412,2278,414,2290,True,-0.01
 Enterococcus faecium,ampicillin,all samples,2019,all,2019,2023,412,2278,414,2290,True,-0.01
 Enterococcus faecium,ampicillin,all samples,2019,all,2019,2024,412,2278,414,2290,True,-0.01
+Enterococcus faecium,ampicillin,all samples,2019,all,2019,2025,412,2278,414,2290,True,-0.01
 Enterococcus faecium,ampicillin,all samples,2020,all,2020,2022,200,1810,200,1810,False,0.0
 Enterococcus faecium,ampicillin,all samples,2020,all,2020,2023,200,1810,200,1810,False,0.0
 Enterococcus faecium,ampicillin,all samples,2020,all,2020,2024,200,1810,200,1810,False,0.0
+Enterococcus faecium,ampicillin,all samples,2020,all,2020,2025,200,1810,200,1810,False,0.0
 Enterococcus faecium,ampicillin,all samples,2022,all,2022,2023,400,2580,400,2580,False,0.0
 Enterococcus faecium,ampicillin,all samples,2022,all,2022,2024,400,2580,400,2580,False,0.0
+Enterococcus faecium,ampicillin,all samples,2022,all,2022,2025,400,2580,400,2580,False,0.0
 Enterococcus faecium,ampicillin,all samples,2023,all,2023,2024,479,2599,479,2599,False,0.0
+Enterococcus faecium,ampicillin,all samples,2023,all,2023,2025,479,2599,479,2599,False,0.0
+Enterococcus faecium,ampicillin,all samples,2024,all,2024,2025,464,2756,464,2756,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2019,all,2019,2020,79,984,79,984,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2019,all,2019,2022,79,984,79,984,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2019,all,2019,2023,79,984,79,984,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2019,all,2019,2024,79,984,79,984,False,0.0
+Enterococcus faecium,ciprofloxacin,all samples,2019,all,2019,2025,79,984,79,984,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2020,all,2020,2022,38,544,38,544,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2020,all,2020,2023,38,544,38,544,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2020,all,2020,2024,38,544,38,544,False,0.0
+Enterococcus faecium,ciprofloxacin,all samples,2020,all,2020,2025,38,544,38,544,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2022,all,2022,2023,140,1141,140,1141,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2022,all,2022,2024,140,1141,140,1141,False,0.0
+Enterococcus faecium,ciprofloxacin,all samples,2022,all,2022,2025,140,1141,140,1141,False,0.0
 Enterococcus faecium,ciprofloxacin,all samples,2023,all,2023,2024,50,1112,50,1112,False,0.0
+Enterococcus faecium,ciprofloxacin,all samples,2023,all,2023,2025,50,1112,50,1112,False,0.0
+Enterococcus faecium,ciprofloxacin,all samples,2024,all,2024,2025,75,1429,75,1429,False,0.0
 Enterococcus faecium,gentamicin high-level,all samples,2019,all,2019,2020,832,2380,836,2392,True,-0.01
 Enterococcus faecium,gentamicin high-level,all samples,2019,all,2019,2022,832,2380,836,2392,True,-0.01
 Enterococcus faecium,gentamicin high-level,all samples,2019,all,2019,2023,832,2380,836,2392,True,-0.01
 Enterococcus faecium,gentamicin high-level,all samples,2019,all,2019,2024,832,2380,836,2392,True,-0.01
+Enterococcus faecium,gentamicin high-level,all samples,2019,all,2019,2025,832,2380,836,2392,True,-0.01
 Enterococcus faecium,gentamicin high-level,all samples,2020,all,2020,2022,577,1696,577,1696,False,0.0
 Enterococcus faecium,gentamicin high-level,all samples,2020,all,2020,2023,577,1696,577,1696,False,0.0
 Enterococcus faecium,gentamicin high-level,all samples,2020,all,2020,2024,577,1696,577,1696,False,0.0
+Enterococcus faecium,gentamicin high-level,all samples,2020,all,2020,2025,577,1696,577,1696,False,0.0
 Enterococcus faecium,gentamicin high-level,all samples,2022,all,2022,2023,1008,2571,1008,2571,False,0.0
 Enterococcus faecium,gentamicin high-level,all samples,2022,all,2022,2024,1008,2571,1008,2571,False,0.0
+Enterococcus faecium,gentamicin high-level,all samples,2022,all,2022,2025,1008,2571,1008,2571,False,0.0
 Enterococcus faecium,gentamicin high-level,all samples,2023,all,2023,2024,914,2492,914,2492,False,0.0
+Enterococcus faecium,gentamicin high-level,all samples,2023,all,2023,2025,914,2492,914,2492,False,0.0
+Enterococcus faecium,gentamicin high-level,all samples,2024,all,2024,2025,807,2106,807,2106,False,0.0
 Enterococcus faecium,linezolid,all samples,2019,all,2019,2020,2553,2630,2562,2644,True,-0.17
 Enterococcus faecium,linezolid,all samples,2019,all,2019,2022,2553,2630,2562,2644,True,-0.17
 Enterococcus faecium,linezolid,all samples,2019,all,2019,2023,2553,2630,2562,2644,True,-0.17
 Enterococcus faecium,linezolid,all samples,2019,all,2019,2024,2553,2630,2562,2644,True,-0.17
+Enterococcus faecium,linezolid,all samples,2019,all,2019,2025,2553,2630,2562,2644,True,-0.17
 Enterococcus faecium,linezolid,all samples,2020,all,2020,2022,1813,1896,1813,1896,False,0.0
 Enterococcus faecium,linezolid,all samples,2020,all,2020,2023,1813,1896,1813,1896,False,0.0
 Enterococcus faecium,linezolid,all samples,2020,all,2020,2024,1813,1896,1813,1896,False,0.0
+Enterococcus faecium,linezolid,all samples,2020,all,2020,2025,1813,1896,1813,1896,False,0.0
 Enterococcus faecium,linezolid,all samples,2022,all,2022,2023,2670,2909,2670,2909,False,0.0
 Enterococcus faecium,linezolid,all samples,2022,all,2022,2024,2670,2909,2670,2909,False,0.0
+Enterococcus faecium,linezolid,all samples,2022,all,2022,2025,2670,2909,2670,2909,False,0.0
 Enterococcus faecium,linezolid,all samples,2023,all,2023,2024,2544,2746,2544,2746,False,0.0
+Enterococcus faecium,linezolid,all samples,2023,all,2023,2025,2544,2746,2544,2746,False,0.0
+Enterococcus faecium,linezolid,all samples,2024,all,2024,2025,2575,2832,2575,2832,False,0.0
 Enterococcus faecium,nitrofurantoin,all samples,2019,all,2019,2020,558,1219,559,1221,True,0.01
 Enterococcus faecium,nitrofurantoin,all samples,2019,all,2019,2022,558,1219,559,1221,True,0.01
 Enterococcus faecium,nitrofurantoin,all samples,2019,all,2019,2023,558,1219,559,1221,True,0.01
 Enterococcus faecium,nitrofurantoin,all samples,2019,all,2019,2024,558,1219,559,1221,True,0.01
+Enterococcus faecium,nitrofurantoin,all samples,2019,all,2019,2025,558,1219,559,1221,True,0.01
 Enterococcus faecium,nitrofurantoin,all samples,2020,all,2020,2022,319,779,319,779,False,0.0
 Enterococcus faecium,nitrofurantoin,all samples,2020,all,2020,2023,319,779,319,779,False,0.0
 Enterococcus faecium,nitrofurantoin,all samples,2020,all,2020,2024,319,779,319,779,False,0.0
+Enterococcus faecium,nitrofurantoin,all samples,2020,all,2020,2025,319,779,319,779,False,0.0
 Enterococcus faecium,nitrofurantoin,all samples,2022,all,2022,2023,449,918,449,918,False,0.0
 Enterococcus faecium,nitrofurantoin,all samples,2022,all,2022,2024,449,918,449,918,False,0.0
+Enterococcus faecium,nitrofurantoin,all samples,2022,all,2022,2025,449,918,449,918,False,0.0
 Enterococcus faecium,nitrofurantoin,all samples,2023,all,2023,2024,318,878,318,878,False,0.0
+Enterococcus faecium,nitrofurantoin,all samples,2023,all,2023,2025,318,878,318,878,False,0.0
+Enterococcus faecium,nitrofurantoin,all samples,2024,all,2024,2025,431,1252,431,1252,False,0.0
 Enterococcus faecium,teicoplanin,all samples,2019,all,2019,2020,2197,2626,2206,2638,True,-0.04
 Enterococcus faecium,teicoplanin,all samples,2019,all,2019,2022,2197,2626,2206,2638,True,-0.04
 Enterococcus faecium,teicoplanin,all samples,2019,all,2019,2023,2197,2626,2206,2638,True,-0.04
 Enterococcus faecium,teicoplanin,all samples,2019,all,2019,2024,2197,2626,2206,2638,True,-0.04
+Enterococcus faecium,teicoplanin,all samples,2019,all,2019,2025,2197,2626,2206,2638,True,-0.04
 Enterococcus faecium,teicoplanin,all samples,2020,all,2020,2022,1570,1947,1570,1947,False,0.0
 Enterococcus faecium,teicoplanin,all samples,2020,all,2020,2023,1570,1947,1570,1947,False,0.0
 Enterococcus faecium,teicoplanin,all samples,2020,all,2020,2024,1570,1947,1570,1947,False,0.0
+Enterococcus faecium,teicoplanin,all samples,2020,all,2020,2025,1570,1947,1570,1947,False,0.0
 Enterococcus faecium,teicoplanin,all samples,2022,all,2022,2023,2207,2917,2207,2917,False,0.0
 Enterococcus faecium,teicoplanin,all samples,2022,all,2022,2024,2207,2917,2207,2917,False,0.0
+Enterococcus faecium,teicoplanin,all samples,2022,all,2022,2025,2207,2917,2207,2917,False,0.0
 Enterococcus faecium,teicoplanin,all samples,2023,all,2023,2024,1797,2475,1797,2475,False,0.0
+Enterococcus faecium,teicoplanin,all samples,2023,all,2023,2025,1797,2475,1797,2475,False,0.0
 Enterococcus faecium,vancomycin,all samples,2019,all,2019,2020,2205,2669,2214,2683,True,-0.1
 Enterococcus faecium,vancomycin,all samples,2019,all,2019,2022,2205,2669,2214,2683,True,-0.1
 Enterococcus faecium,vancomycin,all samples,2019,all,2019,2023,2205,2669,2214,2683,True,-0.1
 Enterococcus faecium,vancomycin,all samples,2019,all,2019,2024,2205,2669,2214,2683,True,-0.1
+Enterococcus faecium,vancomycin,all samples,2019,all,2019,2025,2205,2669,2214,2683,True,-0.1
 Enterococcus faecium,vancomycin,all samples,2020,all,2020,2022,1546,1966,1546,1966,False,0.0
 Enterococcus faecium,vancomycin,all samples,2020,all,2020,2023,1546,1966,1546,1966,False,0.0
 Enterococcus faecium,vancomycin,all samples,2020,all,2020,2024,1546,1966,1546,1966,False,0.0
+Enterococcus faecium,vancomycin,all samples,2020,all,2020,2025,1546,1966,1546,1966,False,0.0
 Enterococcus faecium,vancomycin,all samples,2022,all,2022,2023,2229,2984,2229,2984,False,0.0
 Enterococcus faecium,vancomycin,all samples,2022,all,2022,2024,2229,2984,2229,2984,False,0.0
+Enterococcus faecium,vancomycin,all samples,2022,all,2022,2025,2229,2984,2229,2984,False,0.0
 Enterococcus faecium,vancomycin,all samples,2023,all,2023,2024,1957,2746,1957,2746,False,0.0
+Enterococcus faecium,vancomycin,all samples,2023,all,2023,2025,1957,2746,1957,2746,False,0.0
+Enterococcus faecium,vancomycin,all samples,2024,all,2024,2025,1783,2538,1783,2538,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2019,all,2019,2020,9862,12453,9936,12549,True,-0.02
 Escherichia coli,amikacin,non-urine non-faecal,2019,all,2019,2021,9862,12453,9936,12549,True,-0.02
 Escherichia coli,amikacin,non-urine non-faecal,2019,all,2019,2022,9862,12453,9936,12549,True,-0.02
 Escherichia coli,amikacin,non-urine non-faecal,2019,all,2019,2023,9862,12453,9936,12549,True,-0.02
 Escherichia coli,amikacin,non-urine non-faecal,2019,all,2019,2024,9862,12453,9936,12549,True,-0.02
+Escherichia coli,amikacin,non-urine non-faecal,2019,all,2019,2025,9862,12453,9936,12549,True,-0.02
 Escherichia coli,amikacin,non-urine non-faecal,2020,all,2020,2021,6451,7935,6451,7935,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2020,all,2020,2022,6451,7935,6451,7935,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2020,all,2020,2023,6451,7935,6451,7935,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2020,all,2020,2024,6451,7935,6451,7935,False,0.0
+Escherichia coli,amikacin,non-urine non-faecal,2020,all,2020,2025,6451,7935,6451,7935,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2021,all,2021,2022,10326,13209,10326,13209,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2021,all,2021,2023,10326,13209,10326,13209,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2021,all,2021,2024,10326,13209,10326,13209,False,0.0
+Escherichia coli,amikacin,non-urine non-faecal,2021,all,2021,2025,10326,13209,10326,13209,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2022,all,2022,2023,11138,14477,11138,14477,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2022,all,2022,2024,11138,14477,11138,14477,False,0.0
+Escherichia coli,amikacin,non-urine non-faecal,2022,all,2022,2025,11138,14477,11138,14477,False,0.0
 Escherichia coli,amikacin,non-urine non-faecal,2023,all,2023,2024,5196,7611,5196,7611,False,0.0
+Escherichia coli,amikacin,non-urine non-faecal,2023,all,2023,2025,5196,7611,5196,7611,False,0.0
+Escherichia coli,amikacin,non-urine non-faecal,2024,all,2024,2025,9024,12445,9024,12445,False,0.0
 Escherichia coli,amikacin,urine,2023,all,2023,2024,4163,5858,4163,5858,False,0.0
+Escherichia coli,amikacin,urine,2023,all,2023,2025,4163,5858,4163,5858,False,0.0
+Escherichia coli,amikacin,urine,2024,all,2024,2025,10221,13476,10221,13476,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2019,all,2019,2020,0,1,0,1,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2019,all,2019,2021,0,1,0,1,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2019,all,2019,2022,0,1,0,1,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2019,all,2019,2023,0,1,0,1,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2019,all,2019,2024,0,1,0,1,False,0.0
+Escherichia coli,cefazolin,non-urine non-faecal,2019,all,2019,2025,0,1,0,1,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2020,all,2020,2021,0,4,0,4,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2020,all,2020,2022,0,4,0,4,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2020,all,2020,2023,0,4,0,4,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2020,all,2020,2024,0,4,0,4,False,0.0
+Escherichia coli,cefazolin,non-urine non-faecal,2020,all,2020,2025,0,4,0,4,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2021,all,2021,2022,0,1,0,1,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2021,all,2021,2023,0,1,0,1,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2021,all,2021,2024,0,1,0,1,False,0.0
+Escherichia coli,cefazolin,non-urine non-faecal,2021,all,2021,2025,0,1,0,1,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2022,all,2022,2023,5,22,5,22,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2022,all,2022,2024,5,22,5,22,False,0.0
+Escherichia coli,cefazolin,non-urine non-faecal,2022,all,2022,2025,5,22,5,22,False,0.0
 Escherichia coli,cefazolin,non-urine non-faecal,2023,all,2023,2024,8,18,8,18,False,0.0
+Escherichia coli,cefazolin,non-urine non-faecal,2023,all,2023,2025,8,18,8,18,False,0.0
+Escherichia coli,cefazolin,non-urine non-faecal,2024,all,2024,2025,21,94,21,94,False,0.0
 Escherichia coli,cefazolin,urine,2023,all,2023,2024,255,2446,255,2446,False,0.0
+Escherichia coli,cefazolin,urine,2023,all,2023,2025,255,2446,255,2446,False,0.0
+Escherichia coli,cefazolin,urine,2024,all,2024,2025,453,3727,453,3727,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2019,all,2019,2020,1531,10569,1537,10646,True,-0.05
 Escherichia coli,cefotaxime,non-urine non-faecal,2019,all,2019,2021,1531,10569,1537,10646,True,-0.05
 Escherichia coli,cefotaxime,non-urine non-faecal,2019,all,2019,2022,1531,10569,1537,10646,True,-0.05
 Escherichia coli,cefotaxime,non-urine non-faecal,2019,all,2019,2023,1531,10569,1537,10646,True,-0.05
 Escherichia coli,cefotaxime,non-urine non-faecal,2019,all,2019,2024,1531,10569,1537,10646,True,-0.05
+Escherichia coli,cefotaxime,non-urine non-faecal,2019,all,2019,2025,1531,10569,1537,10646,True,-0.05
 Escherichia coli,cefotaxime,non-urine non-faecal,2020,all,2020,2021,1063,6835,1063,6835,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2020,all,2020,2022,1063,6835,1063,6835,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2020,all,2020,2023,1063,6835,1063,6835,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2020,all,2020,2024,1063,6835,1063,6835,False,0.0
+Escherichia coli,cefotaxime,non-urine non-faecal,2020,all,2020,2025,1063,6835,1063,6835,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2021,all,2021,2022,1656,10613,1656,10613,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2021,all,2021,2023,1656,10613,1656,10613,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2021,all,2021,2024,1656,10613,1656,10613,False,0.0
+Escherichia coli,cefotaxime,non-urine non-faecal,2021,all,2021,2025,1656,10613,1656,10613,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2022,all,2022,2023,2311,12718,2311,12718,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2022,all,2022,2024,2311,12718,2311,12718,False,0.0
+Escherichia coli,cefotaxime,non-urine non-faecal,2022,all,2022,2025,2311,12718,2311,12718,False,0.0
 Escherichia coli,cefotaxime,non-urine non-faecal,2023,all,2023,2024,1021,6833,1021,6833,False,0.0
+Escherichia coli,cefotaxime,non-urine non-faecal,2023,all,2023,2025,1021,6833,1021,6833,False,0.0
+Escherichia coli,cefotaxime,non-urine non-faecal,2024,all,2024,2025,1629,10279,1629,10279,False,0.0
 Escherichia coli,cefotaxime,urine,2023,all,2023,2024,1253,5356,1253,5356,False,0.0
+Escherichia coli,cefotaxime,urine,2023,all,2023,2025,1253,5356,1253,5356,False,0.0
+Escherichia coli,cefotaxime,urine,2024,all,2024,2025,1913,7422,1913,7422,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2019,all,2019,2020,1496,7492,1501,7540,True,-0.06
 Escherichia coli,ceftazidime,non-urine non-faecal,2019,all,2019,2021,1496,7492,1501,7540,True,-0.06
 Escherichia coli,ceftazidime,non-urine non-faecal,2019,all,2019,2022,1496,7492,1501,7540,True,-0.06
 Escherichia coli,ceftazidime,non-urine non-faecal,2019,all,2019,2023,1496,7492,1501,7540,True,-0.06
 Escherichia coli,ceftazidime,non-urine non-faecal,2019,all,2019,2024,1496,7492,1501,7540,True,-0.06
+Escherichia coli,ceftazidime,non-urine non-faecal,2019,all,2019,2025,1496,7492,1501,7540,True,-0.06
 Escherichia coli,ceftazidime,non-urine non-faecal,2020,all,2020,2021,943,5072,943,5072,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2020,all,2020,2022,943,5072,943,5072,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2020,all,2020,2023,943,5072,943,5072,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2020,all,2020,2024,943,5072,943,5072,False,0.0
+Escherichia coli,ceftazidime,non-urine non-faecal,2020,all,2020,2025,943,5072,943,5072,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2021,all,2021,2022,1220,6786,1220,6786,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2021,all,2021,2023,1220,6786,1220,6786,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2021,all,2021,2024,1220,6786,1220,6786,False,0.0
+Escherichia coli,ceftazidime,non-urine non-faecal,2021,all,2021,2025,1220,6786,1220,6786,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2022,all,2022,2023,1697,8988,1697,8988,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2022,all,2022,2024,1697,8988,1697,8988,False,0.0
+Escherichia coli,ceftazidime,non-urine non-faecal,2022,all,2022,2025,1697,8988,1697,8988,False,0.0
 Escherichia coli,ceftazidime,non-urine non-faecal,2023,all,2023,2024,935,4859,935,4859,False,0.0
+Escherichia coli,ceftazidime,non-urine non-faecal,2023,all,2023,2025,935,4859,935,4859,False,0.0
+Escherichia coli,ceftazidime,non-urine non-faecal,2024,all,2024,2025,1237,4500,1237,4500,False,0.0
 Escherichia coli,ceftazidime,urine,2023,all,2023,2024,727,3289,727,3289,False,0.0
+Escherichia coli,ceftazidime,urine,2023,all,2023,2025,727,3289,727,3289,False,0.0
+Escherichia coli,ceftazidime,urine,2024,all,2024,2025,1600,4722,1600,4722,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2019,all,2019,2020,2414,11613,2427,11700,True,-0.04
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2019,all,2019,2022,2414,11613,2427,11700,True,-0.04
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2019,all,2019,2023,2414,11613,2427,11700,True,-0.04
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2019,all,2019,2024,2414,11613,2427,11700,True,-0.04
+Escherichia coli,ciprofloxacin,non-urine non-faecal,2019,all,2019,2025,2414,11613,2427,11700,True,-0.04
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2019,all,2019,2021,2414,11613,2427,11700,True,-0.04
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2020,all,2020,2022,1580,7092,1580,7092,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2020,all,2020,2023,1580,7092,1580,7092,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2020,all,2020,2024,1580,7092,1580,7092,False,0.0
+Escherichia coli,ciprofloxacin,non-urine non-faecal,2020,all,2020,2025,1580,7092,1580,7092,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2020,all,2020,2021,1580,7092,1580,7092,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2021,all,2021,2022,2287,12013,2287,12013,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2021,all,2021,2023,2287,12013,2287,12013,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2021,all,2021,2024,2287,12013,2287,12013,False,0.0
+Escherichia coli,ciprofloxacin,non-urine non-faecal,2021,all,2021,2025,2287,12013,2287,12013,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2022,all,2022,2023,1797,14564,1797,14564,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2022,all,2022,2024,1797,14564,1797,14564,False,0.0
+Escherichia coli,ciprofloxacin,non-urine non-faecal,2022,all,2022,2025,1797,14564,1797,14564,False,0.0
 Escherichia coli,ciprofloxacin,non-urine non-faecal,2023,all,2023,2024,969,7597,969,7597,False,0.0
+Escherichia coli,ciprofloxacin,non-urine non-faecal,2023,all,2023,2025,969,7597,969,7597,False,0.0
+Escherichia coli,ciprofloxacin,non-urine non-faecal,2024,all,2024,2025,1312,12361,1312,12361,False,0.0
 Escherichia coli,ciprofloxacin,urine,2023,all,2023,2024,1050,5858,1050,5858,False,0.0
+Escherichia coli,ciprofloxacin,urine,2023,all,2023,2025,1050,5858,1050,5858,False,0.0
+Escherichia coli,ciprofloxacin,urine,2024,all,2024,2025,3020,13476,3020,13476,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2019,all,2019,2020,6612,9309,6633,9335,True,0.03
 Escherichia coli,ertapenem,non-urine non-faecal,2019,all,2019,2021,6612,9309,6633,9335,True,0.03
 Escherichia coli,ertapenem,non-urine non-faecal,2019,all,2019,2022,6612,9309,6633,9335,True,0.03
 Escherichia coli,ertapenem,non-urine non-faecal,2019,all,2019,2023,6612,9309,6633,9335,True,0.03
 Escherichia coli,ertapenem,non-urine non-faecal,2019,all,2019,2024,6612,9309,6633,9335,True,0.03
+Escherichia coli,ertapenem,non-urine non-faecal,2019,all,2019,2025,6612,9309,6633,9335,True,0.03
 Escherichia coli,ertapenem,non-urine non-faecal,2020,all,2020,2021,4067,5729,4067,5729,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2020,all,2020,2022,4067,5729,4067,5729,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2020,all,2020,2023,4067,5729,4067,5729,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2020,all,2020,2024,4067,5729,4067,5729,False,0.0
+Escherichia coli,ertapenem,non-urine non-faecal,2020,all,2020,2025,4067,5729,4067,5729,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2021,all,2021,2022,5334,7933,5334,7933,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2021,all,2021,2023,5334,7933,5334,7933,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2021,all,2021,2024,5334,7933,5334,7933,False,0.0
+Escherichia coli,ertapenem,non-urine non-faecal,2021,all,2021,2025,5334,7933,5334,7933,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2022,all,2022,2023,6257,9965,6257,9965,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2022,all,2022,2024,6257,9965,6257,9965,False,0.0
+Escherichia coli,ertapenem,non-urine non-faecal,2022,all,2022,2025,6257,9965,6257,9965,False,0.0
 Escherichia coli,ertapenem,non-urine non-faecal,2023,all,2023,2024,3364,5625,3364,5625,False,0.0
+Escherichia coli,ertapenem,non-urine non-faecal,2023,all,2023,2025,3364,5625,3364,5625,False,0.0
+Escherichia coli,ertapenem,non-urine non-faecal,2024,all,2024,2025,6457,10484,6457,10484,False,0.0
 Escherichia coli,ertapenem,urine,2023,all,2023,2024,3639,4972,3639,4972,False,0.0
+Escherichia coli,ertapenem,urine,2023,all,2023,2025,3639,4972,3639,4972,False,0.0
+Escherichia coli,ertapenem,urine,2024,all,2024,2025,6975,9066,6975,9066,False,0.0
 Escherichia coli,fosfomycin,urine,2023,all,2023,2024,3477,3711,3477,3711,False,0.0
+Escherichia coli,fosfomycin,urine,2023,all,2023,2025,3477,3711,3477,3711,False,0.0
+Escherichia coli,fosfomycin,urine,2024,all,2024,2025,6288,6821,6288,6821,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2019,all,2019,2020,6433,10158,6497,10254,True,0.03
 Escherichia coli,imipenem,non-urine non-faecal,2019,all,2019,2021,6433,10158,6497,10254,True,0.03
 Escherichia coli,imipenem,non-urine non-faecal,2019,all,2019,2022,6433,10158,6497,10254,True,0.03
 Escherichia coli,imipenem,non-urine non-faecal,2019,all,2019,2023,6433,10158,6497,10254,True,0.03
 Escherichia coli,imipenem,non-urine non-faecal,2019,all,2019,2024,6433,10158,6497,10254,True,0.03
+Escherichia coli,imipenem,non-urine non-faecal,2019,all,2019,2025,6433,10158,6497,10254,True,0.03
 Escherichia coli,imipenem,non-urine non-faecal,2020,all,2020,2021,5176,7191,5176,7191,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2020,all,2020,2022,5176,7191,5176,7191,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2020,all,2020,2023,5176,7191,5176,7191,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2020,all,2020,2024,5176,7191,5176,7191,False,0.0
+Escherichia coli,imipenem,non-urine non-faecal,2020,all,2020,2025,5176,7191,5176,7191,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2021,all,2021,2022,7903,12338,7903,12338,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2021,all,2021,2023,7903,12338,7903,12338,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2021,all,2021,2024,7903,12338,7903,12338,False,0.0
+Escherichia coli,imipenem,non-urine non-faecal,2021,all,2021,2025,7903,12338,7903,12338,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2022,all,2022,2023,9211,13921,9211,13921,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2022,all,2022,2024,9211,13921,9211,13921,False,0.0
+Escherichia coli,imipenem,non-urine non-faecal,2022,all,2022,2025,9211,13921,9211,13921,False,0.0
 Escherichia coli,imipenem,non-urine non-faecal,2023,all,2023,2024,4686,7472,4686,7472,False,0.0
+Escherichia coli,imipenem,non-urine non-faecal,2023,all,2023,2025,4686,7472,4686,7472,False,0.0
+Escherichia coli,imipenem,non-urine non-faecal,2024,all,2024,2025,6715,11662,6715,11662,False,0.0
 Escherichia coli,imipenem,urine,2023,all,2023,2024,4055,5630,4055,5630,False,0.0
+Escherichia coli,imipenem,urine,2023,all,2023,2025,4055,5630,4055,5630,False,0.0
+Escherichia coli,imipenem,urine,2024,all,2024,2025,5989,8708,5989,8708,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2019,all,2019,2020,1138,5987,1145,6050,True,-0.08
 Escherichia coli,levofloxacin,non-urine non-faecal,2019,all,2019,2021,1138,5987,1145,6050,True,-0.08
 Escherichia coli,levofloxacin,non-urine non-faecal,2019,all,2019,2022,1138,5987,1145,6050,True,-0.08
 Escherichia coli,levofloxacin,non-urine non-faecal,2019,all,2019,2023,1138,5987,1145,6050,True,-0.08
 Escherichia coli,levofloxacin,non-urine non-faecal,2019,all,2019,2024,1138,5987,1145,6050,True,-0.08
+Escherichia coli,levofloxacin,non-urine non-faecal,2019,all,2019,2025,1138,5987,1145,6050,True,-0.08
 Escherichia coli,levofloxacin,non-urine non-faecal,2020,all,2020,2021,717,3762,717,3762,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2020,all,2020,2022,717,3762,717,3762,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2020,all,2020,2023,717,3762,717,3762,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2020,all,2020,2024,717,3762,717,3762,False,0.0
+Escherichia coli,levofloxacin,non-urine non-faecal,2020,all,2020,2025,717,3762,717,3762,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2021,all,2021,2022,866,5143,866,5143,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2021,all,2021,2023,866,5143,866,5143,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2021,all,2021,2024,866,5143,866,5143,False,0.0
+Escherichia coli,levofloxacin,non-urine non-faecal,2021,all,2021,2025,866,5143,866,5143,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2022,all,2022,2023,969,6199,969,6199,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2022,all,2022,2024,969,6199,969,6199,False,0.0
+Escherichia coli,levofloxacin,non-urine non-faecal,2022,all,2022,2025,969,6199,969,6199,False,0.0
 Escherichia coli,levofloxacin,non-urine non-faecal,2023,all,2023,2024,567,3500,567,3500,False,0.0
+Escherichia coli,levofloxacin,non-urine non-faecal,2023,all,2023,2025,567,3500,567,3500,False,0.0
+Escherichia coli,levofloxacin,non-urine non-faecal,2024,all,2024,2025,676,4269,676,4269,False,0.0
 Escherichia coli,levofloxacin,urine,2023,all,2023,2024,517,2752,517,2752,False,0.0
+Escherichia coli,levofloxacin,urine,2023,all,2023,2025,517,2752,517,2752,False,0.0
+Escherichia coli,levofloxacin,urine,2024,all,2024,2025,951,4330,951,4330,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2019,all,2019,2020,9039,12072,9110,12167,True,-0.0
 Escherichia coli,meropenem,non-urine non-faecal,2019,all,2019,2021,9039,12072,9110,12167,True,-0.0
 Escherichia coli,meropenem,non-urine non-faecal,2019,all,2019,2022,9039,12072,9110,12167,True,-0.0
 Escherichia coli,meropenem,non-urine non-faecal,2019,all,2019,2023,9039,12072,9110,12167,True,-0.0
 Escherichia coli,meropenem,non-urine non-faecal,2019,all,2019,2024,9039,12072,9110,12167,True,-0.0
+Escherichia coli,meropenem,non-urine non-faecal,2019,all,2019,2025,9039,12072,9110,12167,True,-0.0
 Escherichia coli,meropenem,non-urine non-faecal,2020,all,2020,2021,5683,7499,5683,7499,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2020,all,2020,2022,5683,7499,5683,7499,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2020,all,2020,2023,5683,7499,5683,7499,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2020,all,2020,2024,5683,7499,5683,7499,False,0.0
+Escherichia coli,meropenem,non-urine non-faecal,2020,all,2020,2025,5683,7499,5683,7499,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2021,all,2021,2022,8872,12774,8872,12774,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2021,all,2021,2023,8872,12774,8872,12774,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2021,all,2021,2024,8872,12774,8872,12774,False,0.0
+Escherichia coli,meropenem,non-urine non-faecal,2021,all,2021,2025,8872,12774,8872,12774,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2022,all,2022,2023,9980,14304,9980,14304,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2022,all,2022,2024,9980,14304,9980,14304,False,0.0
+Escherichia coli,meropenem,non-urine non-faecal,2022,all,2022,2025,9980,14304,9980,14304,False,0.0
 Escherichia coli,meropenem,non-urine non-faecal,2023,all,2023,2024,5006,7582,5006,7582,False,0.0
+Escherichia coli,meropenem,non-urine non-faecal,2023,all,2023,2025,5006,7582,5006,7582,False,0.0
+Escherichia coli,meropenem,non-urine non-faecal,2024,all,2024,2025,7587,12061,7587,12061,False,0.0
 Escherichia coli,meropenem,urine,2023,all,2023,2024,4526,5859,4526,5859,False,0.0
+Escherichia coli,meropenem,urine,2023,all,2023,2025,4526,5859,4526,5859,False,0.0
+Escherichia coli,meropenem,urine,2024,all,2024,2025,7476,10241,7476,10241,False,0.0
 Escherichia coli,nitrofurantoin,urine,2023,all,2023,2024,4289,4999,4289,4999,False,0.0
+Escherichia coli,nitrofurantoin,urine,2023,all,2023,2025,4289,4999,4289,4999,False,0.0
+Escherichia coli,nitrofurantoin,urine,2024,all,2024,2025,8981,11119,8981,11119,False,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2019,all,2019,2020,6580,12030,6620,12121,True,-0.08
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2019,all,2019,2021,6580,12030,6620,12121,True,-0.08
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2019,all,2019,2022,6580,12030,6620,12121,True,-0.08
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2019,all,2019,2023,6580,12030,6620,12121,True,-0.08
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2019,all,2019,2024,6580,12030,6620,12121,True,-0.08
+Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2019,all,2019,2025,6580,12030,6620,12121,True,-0.08
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2020,all,2020,2021,4211,7890,4211,7890,False,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2020,all,2020,2022,4211,7890,4211,7890,False,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2020,all,2020,2023,4211,7890,4211,7890,False,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2020,all,2020,2024,4211,7890,4211,7890,False,0.0
+Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2020,all,2020,2025,4211,7890,4211,7890,False,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2021,all,2021,2022,6126,12935,6126,12935,False,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2021,all,2021,2023,6126,12935,6126,12935,False,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2021,all,2021,2024,6126,12935,6126,12935,False,0.0
+Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2021,all,2021,2025,6126,12935,6126,12935,False,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2022,all,2022,2023,5170,14729,5170,14729,False,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2022,all,2022,2024,5170,14729,5170,14728,True,0.0
+Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2022,all,2022,2025,5170,14729,5170,14728,True,0.0
 Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2023,all,2023,2024,3205,7559,3205,7559,False,0.0
+Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2023,all,2023,2025,3205,7559,3205,7559,False,0.0
+Escherichia coli,piperacillin-tazobactam,non-urine non-faecal,2024,all,2024,2025,4818,11679,4818,11679,False,0.0
 Escherichia coli,piperacillin-tazobactam,urine,2023,all,2023,2024,3277,5845,3277,5845,False,0.0
+Escherichia coli,piperacillin-tazobactam,urine,2023,all,2023,2025,3277,5845,3277,5845,False,0.0
+Escherichia coli,piperacillin-tazobactam,urine,2024,all,2024,2025,5182,9269,5182,9269,False,0.0
 Escherichia coli,trimethoprim-sulfamethoxazole,urine,2023,all,2023,2024,2334,4954,2334,4954,False,0.0
+Escherichia coli,trimethoprim-sulfamethoxazole,urine,2023,all,2023,2025,2334,4954,2334,4954,False,0.0
+Escherichia coli,trimethoprim-sulfamethoxazole,urine,2024,all,2024,2025,4486,9094,4486,9094,False,0.0
 Klebsiella pneumoniae,amikacin,all samples,2019,all,2019,2020,6446,12878,6507,13018,True,-0.07
 Klebsiella pneumoniae,amikacin,all samples,2019,all,2019,2023,6446,12878,6507,13018,True,-0.07
 Klebsiella pneumoniae,amikacin,all samples,2020,all,2020,2023,4171,8828,4171,8828,False,0.0
 Klebsiella pneumoniae,amikacin,non-urine non-faecal,2021,all,2021,2022,6174,13451,6174,13451,False,0.0
 Klebsiella pneumoniae,amikacin,non-urine non-faecal,2021,all,2021,2024,6174,13451,6174,13451,False,0.0
+Klebsiella pneumoniae,amikacin,non-urine non-faecal,2021,all,2021,2025,6174,13451,6174,13451,False,0.0
 Klebsiella pneumoniae,amikacin,non-urine non-faecal,2022,all,2022,2024,6838,14888,6838,14888,False,0.0
+Klebsiella pneumoniae,amikacin,non-urine non-faecal,2022,all,2022,2025,6838,14888,6838,14888,False,0.0
+Klebsiella pneumoniae,amikacin,non-urine non-faecal,2024,all,2024,2025,4994,12517,4994,12517,False,0.0
 Klebsiella pneumoniae,amikacin,urine,2023,all,2023,2024,890,2006,890,2006,False,0.0
+Klebsiella pneumoniae,amikacin,urine,2023,all,2023,2025,890,2006,890,2006,False,0.0
+Klebsiella pneumoniae,amikacin,urine,2024,all,2024,2025,2435,4871,2435,4871,False,0.0
 Klebsiella pneumoniae,cefazolin,all samples,2019,all,2019,2020,0,1,0,1,False,0.0
 Klebsiella pneumoniae,cefazolin,all samples,2019,all,2019,2023,0,1,0,1,False,0.0
 Klebsiella pneumoniae,cefazolin,all samples,2020,all,2020,2023,0,3,0,3,False,0.0
 Klebsiella pneumoniae,cefazolin,non-urine non-faecal,2021,all,2021,2022,1,3,1,3,False,0.0
 Klebsiella pneumoniae,cefazolin,non-urine non-faecal,2021,all,2021,2024,1,3,1,3,False,0.0
+Klebsiella pneumoniae,cefazolin,non-urine non-faecal,2021,all,2021,2025,1,3,1,3,False,0.0
 Klebsiella pneumoniae,cefazolin,non-urine non-faecal,2022,all,2022,2024,5,16,5,16,False,0.0
+Klebsiella pneumoniae,cefazolin,non-urine non-faecal,2022,all,2022,2025,5,16,5,16,False,0.0
+Klebsiella pneumoniae,cefazolin,non-urine non-faecal,2024,all,2024,2025,12,36,12,36,False,0.0
 Klebsiella pneumoniae,cefazolin,urine,2023,all,2023,2024,72,824,72,824,False,0.0
+Klebsiella pneumoniae,cefazolin,urine,2023,all,2023,2025,72,824,72,824,False,0.0
+Klebsiella pneumoniae,cefazolin,urine,2024,all,2024,2025,169,1283,169,1283,False,0.0
 Klebsiella pneumoniae,cefotaxime,all samples,2019,all,2019,2020,2386,11176,2400,11292,True,-0.1
 Klebsiella pneumoniae,cefotaxime,all samples,2019,all,2019,2023,2386,11176,2400,11292,True,-0.1
 Klebsiella pneumoniae,cefotaxime,all samples,2020,all,2020,2023,1472,7658,1472,7658,False,0.0
 Klebsiella pneumoniae,cefotaxime,non-urine non-faecal,2021,all,2021,2022,2217,10879,2217,10879,False,0.0
 Klebsiella pneumoniae,cefotaxime,non-urine non-faecal,2021,all,2021,2024,2217,10879,2217,10879,False,0.0
+Klebsiella pneumoniae,cefotaxime,non-urine non-faecal,2021,all,2021,2025,2217,10879,2217,10879,False,0.0
 Klebsiella pneumoniae,cefotaxime,non-urine non-faecal,2022,all,2022,2024,2754,12919,2754,12919,False,0.0
+Klebsiella pneumoniae,cefotaxime,non-urine non-faecal,2022,all,2022,2025,2754,12919,2754,12919,False,0.0
+Klebsiella pneumoniae,cefotaxime,non-urine non-faecal,2024,all,2024,2025,2038,10032,2038,10032,False,0.0
 Klebsiella pneumoniae,cefotaxime,urine,2023,all,2023,2024,390,1782,390,1782,False,0.0
+Klebsiella pneumoniae,cefotaxime,urine,2023,all,2023,2025,390,1782,390,1782,False,0.0
+Klebsiella pneumoniae,cefotaxime,urine,2024,all,2024,2025,799,2764,799,2764,False,0.0
 Klebsiella pneumoniae,ceftazidime,all samples,2019,all,2019,2020,1979,7825,1985,7908,True,-0.19
 Klebsiella pneumoniae,ceftazidime,all samples,2019,all,2019,2023,1979,7825,1985,7908,True,-0.19
 Klebsiella pneumoniae,ceftazidime,all samples,2020,all,2020,2023,1147,5334,1147,5334,False,0.0
 Klebsiella pneumoniae,ceftazidime,non-urine non-faecal,2021,all,2021,2022,1452,7507,1452,7507,False,0.0
 Klebsiella pneumoniae,ceftazidime,non-urine non-faecal,2021,all,2021,2024,1452,7507,1452,7507,False,0.0
+Klebsiella pneumoniae,ceftazidime,non-urine non-faecal,2021,all,2021,2025,1452,7507,1452,7507,False,0.0
 Klebsiella pneumoniae,ceftazidime,non-urine non-faecal,2022,all,2022,2024,1852,9500,1852,9500,False,0.0
+Klebsiella pneumoniae,ceftazidime,non-urine non-faecal,2022,all,2022,2025,1852,9500,1852,9500,False,0.0
+Klebsiella pneumoniae,ceftazidime,non-urine non-faecal,2024,all,2024,2025,1280,5404,1280,5404,False,0.0
 Klebsiella pneumoniae,ceftazidime,urine,2023,all,2023,2024,214,1193,214,1193,False,0.0
+Klebsiella pneumoniae,ceftazidime,urine,2023,all,2023,2025,214,1193,214,1193,False,0.0
+Klebsiella pneumoniae,ceftazidime,urine,2024,all,2024,2025,468,1858,468,1858,False,0.0
 Klebsiella pneumoniae,ciprofloxacin,all samples,2019,all,2019,2020,4113,11425,4144,11560,True,-0.15
 Klebsiella pneumoniae,ciprofloxacin,all samples,2019,all,2019,2023,4113,11425,4144,11560,True,-0.15
 Klebsiella pneumoniae,ciprofloxacin,all samples,2020,all,2020,2023,2420,7218,2420,7218,False,0.0
 Klebsiella pneumoniae,ciprofloxacin,non-urine non-faecal,2021,all,2021,2022,3621,11712,3621,11712,False,0.0
 Klebsiella pneumoniae,ciprofloxacin,non-urine non-faecal,2021,all,2021,2024,3621,11712,3621,11712,False,0.0
+Klebsiella pneumoniae,ciprofloxacin,non-urine non-faecal,2021,all,2021,2025,3621,11712,3621,11712,False,0.0
 Klebsiella pneumoniae,ciprofloxacin,non-urine non-faecal,2022,all,2022,2024,3016,14827,3016,14827,False,0.0
+Klebsiella pneumoniae,ciprofloxacin,non-urine non-faecal,2022,all,2022,2025,3016,14827,3016,14827,False,0.0
+Klebsiella pneumoniae,ciprofloxacin,non-urine non-faecal,2024,all,2024,2025,2502,12271,2502,12271,False,0.0
 Klebsiella pneumoniae,ciprofloxacin,urine,2023,all,2023,2024,410,2005,410,2005,False,0.0
+Klebsiella pneumoniae,ciprofloxacin,urine,2023,all,2023,2025,410,2005,410,2005,False,0.0
+Klebsiella pneumoniae,ciprofloxacin,urine,2024,all,2024,2025,1363,4850,1363,4850,False,0.0
 Klebsiella pneumoniae,ertapenem,all samples,2019,all,2019,2020,4348,9618,4362,9650,True,-0.0
 Klebsiella pneumoniae,ertapenem,all samples,2019,all,2019,2023,4348,9618,4362,9650,True,-0.0
 Klebsiella pneumoniae,ertapenem,all samples,2020,all,2020,2023,2560,6255,2560,6255,False,0.0
 Klebsiella pneumoniae,ertapenem,non-urine non-faecal,2021,all,2021,2022,3526,8298,3526,8298,False,0.0
 Klebsiella pneumoniae,ertapenem,non-urine non-faecal,2021,all,2021,2024,3526,8298,3526,8298,False,0.0
+Klebsiella pneumoniae,ertapenem,non-urine non-faecal,2021,all,2021,2025,3526,8298,3526,8298,False,0.0
 Klebsiella pneumoniae,ertapenem,non-urine non-faecal,2022,all,2022,2024,3978,9845,3978,9845,False,0.0
+Klebsiella pneumoniae,ertapenem,non-urine non-faecal,2022,all,2022,2025,3978,9845,3978,9845,False,0.0
+Klebsiella pneumoniae,ertapenem,non-urine non-faecal,2024,all,2024,2025,3762,10212,3762,10212,False,0.0
 Klebsiella pneumoniae,ertapenem,urine,2023,all,2023,2024,744,1712,744,1712,False,0.0
+Klebsiella pneumoniae,ertapenem,urine,2023,all,2023,2025,744,1712,744,1712,False,0.0
+Klebsiella pneumoniae,ertapenem,urine,2024,all,2024,2025,1637,3305,1637,3305,False,0.0
 Klebsiella pneumoniae,imipenem,all samples,2019,all,2019,2020,4962,10892,5039,11031,True,0.12
 Klebsiella pneumoniae,imipenem,all samples,2019,all,2019,2023,4962,10892,5039,11031,True,0.12
 Klebsiella pneumoniae,imipenem,all samples,2020,all,2020,2023,3771,8392,3771,8392,False,0.0
 Klebsiella pneumoniae,imipenem,non-urine non-faecal,2021,all,2021,2022,5474,12660,5474,12660,False,0.0
 Klebsiella pneumoniae,imipenem,non-urine non-faecal,2021,all,2021,2024,5474,12660,5474,12660,False,0.0
+Klebsiella pneumoniae,imipenem,non-urine non-faecal,2021,all,2021,2025,5474,12660,5474,12660,False,0.0
 Klebsiella pneumoniae,imipenem,non-urine non-faecal,2022,all,2022,2024,6115,14474,6115,14474,False,0.0
+Klebsiella pneumoniae,imipenem,non-urine non-faecal,2022,all,2022,2025,6115,14474,6115,14474,False,0.0
+Klebsiella pneumoniae,imipenem,non-urine non-faecal,2024,all,2024,2025,3634,11641,3634,11641,False,0.0
 Klebsiella pneumoniae,imipenem,urine,2023,all,2023,2024,796,1931,796,1931,False,0.0
+Klebsiella pneumoniae,imipenem,urine,2023,all,2023,2025,796,1931,796,1931,False,0.0
+Klebsiella pneumoniae,imipenem,urine,2024,all,2024,2025,1388,3244,1388,3244,False,0.0
 Klebsiella pneumoniae,levofloxacin,all samples,2019,all,2019,2020,2564,7330,2596,7432,True,-0.05
 Klebsiella pneumoniae,levofloxacin,all samples,2019,all,2019,2023,2564,7330,2596,7432,True,-0.05
 Klebsiella pneumoniae,levofloxacin,all samples,2020,all,2020,2023,1391,4913,1391,4913,False,0.0
 Klebsiella pneumoniae,levofloxacin,non-urine non-faecal,2021,all,2021,2022,1830,6101,1830,6101,False,0.0
 Klebsiella pneumoniae,levofloxacin,non-urine non-faecal,2021,all,2021,2024,1830,6101,1830,6101,False,0.0
+Klebsiella pneumoniae,levofloxacin,non-urine non-faecal,2021,all,2021,2025,1830,6101,1830,6101,False,0.0
 Klebsiella pneumoniae,levofloxacin,non-urine non-faecal,2022,all,2022,2024,1712,6782,1712,6782,False,0.0
+Klebsiella pneumoniae,levofloxacin,non-urine non-faecal,2022,all,2022,2025,1712,6782,1712,6782,False,0.0
+Klebsiella pneumoniae,levofloxacin,non-urine non-faecal,2024,all,2024,2025,1270,5113,1270,5113,False,0.0
 Klebsiella pneumoniae,levofloxacin,urine,2023,all,2023,2024,159,1078,159,1078,False,0.0
+Klebsiella pneumoniae,levofloxacin,urine,2023,all,2023,2025,159,1078,159,1078,False,0.0
+Klebsiella pneumoniae,levofloxacin,urine,2024,all,2024,2025,415,1656,415,1656,False,0.0
 Klebsiella pneumoniae,meropenem,all samples,2019,all,2019,2020,6005,12024,6081,12164,True,0.05
 Klebsiella pneumoniae,meropenem,all samples,2019,all,2019,2023,6005,12024,6081,12164,True,0.05
 Klebsiella pneumoniae,meropenem,all samples,2020,all,2020,2023,3660,7771,3660,7771,False,0.0
 Klebsiella pneumoniae,meropenem,non-urine non-faecal,2021,all,2021,2022,5707,12678,5707,12678,False,0.0
 Klebsiella pneumoniae,meropenem,non-urine non-faecal,2021,all,2021,2024,5707,12678,5707,12678,False,0.0
+Klebsiella pneumoniae,meropenem,non-urine non-faecal,2021,all,2021,2025,5707,12678,5707,12678,False,0.0
 Klebsiella pneumoniae,meropenem,non-urine non-faecal,2022,all,2022,2024,6404,14619,6404,14619,False,0.0
+Klebsiella pneumoniae,meropenem,non-urine non-faecal,2022,all,2022,2025,6404,14619,6404,14619,False,0.0
+Klebsiella pneumoniae,meropenem,non-urine non-faecal,2024,all,2024,2025,4276,12189,4276,12189,False,0.0
 Klebsiella pneumoniae,meropenem,urine,2023,all,2023,2024,903,2006,903,2006,False,0.0
+Klebsiella pneumoniae,meropenem,urine,2023,all,2023,2025,903,2006,903,2006,False,0.0
+Klebsiella pneumoniae,meropenem,urine,2024,all,2024,2025,1981,4078,1981,4078,False,0.0
 Klebsiella pneumoniae,nitrofurantoin,urine,2023,all,2023,2024,607,1655,607,1655,False,0.0
+Klebsiella pneumoniae,nitrofurantoin,urine,2023,all,2023,2025,607,1655,607,1655,False,0.0
+Klebsiella pneumoniae,nitrofurantoin,urine,2024,all,2024,2025,736,3479,736,3479,False,0.0
 Klebsiella pneumoniae,piperacillin-tazobactam,all samples,2019,all,2019,2020,4811,12366,4872,12502,True,0.06
 Klebsiella pneumoniae,piperacillin-tazobactam,all samples,2019,all,2019,2023,4811,12366,4872,12502,True,0.06
 Klebsiella pneumoniae,piperacillin-tazobactam,all samples,2020,all,2020,2023,3165,8669,3165,8669,False,0.0
 Klebsiella pneumoniae,piperacillin-tazobactam,non-urine non-faecal,2021,all,2021,2022,4393,13185,4393,13185,False,0.0
 Klebsiella pneumoniae,piperacillin-tazobactam,non-urine non-faecal,2021,all,2021,2024,4393,13185,4393,13185,False,0.0
+Klebsiella pneumoniae,piperacillin-tazobactam,non-urine non-faecal,2021,all,2021,2025,4393,13185,4393,13185,False,0.0
 Klebsiella pneumoniae,piperacillin-tazobactam,non-urine non-faecal,2022,all,2022,2024,3300,14953,3300,14953,False,0.0
+Klebsiella pneumoniae,piperacillin-tazobactam,non-urine non-faecal,2022,all,2022,2025,3300,14953,3300,14953,False,0.0
+Klebsiella pneumoniae,piperacillin-tazobactam,non-urine non-faecal,2024,all,2024,2025,3024,11650,3024,11650,False,0.0
 Klebsiella pneumoniae,piperacillin-tazobactam,urine,2023,all,2023,2024,671,1998,671,1998,False,0.0
+Klebsiella pneumoniae,piperacillin-tazobactam,urine,2023,all,2023,2025,671,1998,671,1998,False,0.0
+Klebsiella pneumoniae,piperacillin-tazobactam,urine,2024,all,2024,2025,1182,3499,1182,3499,False,0.0
 Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,urine,2023,all,2023,2024,689,1722,689,1722,False,0.0
+Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,urine,2023,all,2023,2025,689,1722,689,1722,False,0.0
+Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,urine,2024,all,2024,2025,1537,3417,1537,3417,False,0.0
 MRSA,cefoxitin,all samples,2019,all,2019,2020,0,4544,0,4578,True,0.0
 MRSA,cefoxitin,all samples,2019,all,2019,2021,0,4544,0,4578,True,0.0
 MRSA,cefoxitin,all samples,2019,all,2019,2022,0,4544,0,4578,True,0.0
@@ -468,69 +650,113 @@ MRSA,vancomycin,all samples,2022,all,2022,2023,3348,3348,3315,3348,True,-0.99
 Pseudomonas aeruginosa,amikacin,all samples,2019,all,2019,2020,8287,12209,8340,12329,True,-0.23
 Pseudomonas aeruginosa,amikacin,all samples,2019,all,2019,2022,8287,12209,8340,12329,True,-0.23
 Pseudomonas aeruginosa,amikacin,all samples,2019,all,2019,2024,8287,12209,8340,12329,True,-0.23
+Pseudomonas aeruginosa,amikacin,all samples,2019,all,2019,2025,8287,12209,8340,12329,True,-0.23
 Pseudomonas aeruginosa,amikacin,all samples,2020,all,2020,2022,5276,7723,5276,7723,False,0.0
 Pseudomonas aeruginosa,amikacin,all samples,2020,all,2020,2024,5276,7723,5276,7723,False,0.0
+Pseudomonas aeruginosa,amikacin,all samples,2020,all,2020,2025,5276,7723,5276,7723,False,0.0
 Pseudomonas aeruginosa,amikacin,all samples,2022,all,2022,2024,9000,13133,9000,13133,False,0.0
+Pseudomonas aeruginosa,amikacin,all samples,2022,all,2022,2025,9000,13133,9000,13133,False,0.0
+Pseudomonas aeruginosa,amikacin,all samples,2024,all,2024,2025,7017,9578,7017,9578,False,0.0
 Pseudomonas aeruginosa,cefepime,all samples,2019,all,2019,2020,7592,11917,7660,12038,True,-0.08
 Pseudomonas aeruginosa,cefepime,all samples,2019,all,2019,2022,7592,11917,7660,12038,True,-0.08
 Pseudomonas aeruginosa,cefepime,all samples,2019,all,2019,2024,7592,11917,7660,12038,True,-0.08
+Pseudomonas aeruginosa,cefepime,all samples,2019,all,2019,2025,7592,11917,7660,12038,True,-0.08
 Pseudomonas aeruginosa,cefepime,all samples,2020,all,2020,2022,4497,7355,4497,7355,False,0.0
 Pseudomonas aeruginosa,cefepime,all samples,2020,all,2020,2024,4497,7355,4497,7355,False,0.0
+Pseudomonas aeruginosa,cefepime,all samples,2020,all,2020,2025,4497,7355,4497,7355,False,0.0
 Pseudomonas aeruginosa,cefepime,all samples,2022,all,2022,2024,7887,12625,7887,12625,False,0.0
+Pseudomonas aeruginosa,cefepime,all samples,2022,all,2022,2025,7887,12625,7887,12625,False,0.0
+Pseudomonas aeruginosa,cefepime,all samples,2024,all,2024,2025,6964,10317,6964,10317,False,0.0
 Pseudomonas aeruginosa,ceftazidime,all samples,2019,all,2019,2020,7479,11855,7545,11977,True,-0.09
 Pseudomonas aeruginosa,ceftazidime,all samples,2019,all,2019,2022,7479,11855,7545,11977,True,-0.09
 Pseudomonas aeruginosa,ceftazidime,all samples,2019,all,2019,2024,7479,11855,7545,11977,True,-0.09
+Pseudomonas aeruginosa,ceftazidime,all samples,2019,all,2019,2025,7479,11855,7545,11977,True,-0.09
 Pseudomonas aeruginosa,ceftazidime,all samples,2020,all,2020,2022,4647,7635,4647,7635,False,0.0
 Pseudomonas aeruginosa,ceftazidime,all samples,2020,all,2020,2024,4647,7635,4647,7635,False,0.0
+Pseudomonas aeruginosa,ceftazidime,all samples,2020,all,2020,2025,4647,7635,4647,7635,False,0.0
 Pseudomonas aeruginosa,ceftazidime,all samples,2022,all,2022,2024,7528,12767,7528,12767,False,0.0
+Pseudomonas aeruginosa,ceftazidime,all samples,2022,all,2022,2025,7528,12767,7528,12767,False,0.0
+Pseudomonas aeruginosa,ceftazidime,all samples,2024,all,2024,2025,7306,11381,7306,11381,False,0.0
 Pseudomonas aeruginosa,ciprofloxacin,all samples,2019,all,2019,2020,6243,10827,6281,10945,True,-0.27
 Pseudomonas aeruginosa,ciprofloxacin,all samples,2019,all,2019,2022,6243,10827,6281,10945,True,-0.27
 Pseudomonas aeruginosa,ciprofloxacin,all samples,2019,all,2019,2024,6243,10827,6281,10945,True,-0.27
+Pseudomonas aeruginosa,ciprofloxacin,all samples,2019,all,2019,2025,6243,10827,6281,10945,True,-0.27
 Pseudomonas aeruginosa,ciprofloxacin,all samples,2020,all,2020,2022,3768,6541,3768,6541,False,0.0
 Pseudomonas aeruginosa,ciprofloxacin,all samples,2020,all,2020,2024,3768,6541,3768,6541,False,0.0
+Pseudomonas aeruginosa,ciprofloxacin,all samples,2020,all,2020,2025,3768,6541,3768,6541,False,0.0
 Pseudomonas aeruginosa,ciprofloxacin,all samples,2022,all,2022,2024,6039,12719,6039,12719,False,0.0
+Pseudomonas aeruginosa,ciprofloxacin,all samples,2022,all,2022,2025,6039,12719,6039,12719,False,0.0
+Pseudomonas aeruginosa,ciprofloxacin,all samples,2024,all,2024,2025,6397,11222,6397,11222,False,0.0
 Pseudomonas aeruginosa,colistin,all samples,2019,all,2019,2020,1722,1854,1767,1899,True,0.17
 Pseudomonas aeruginosa,colistin,all samples,2019,all,2019,2022,1722,1854,1767,1899,True,0.17
 Pseudomonas aeruginosa,colistin,all samples,2019,all,2019,2024,1722,1854,1767,1899,True,0.17
+Pseudomonas aeruginosa,colistin,all samples,2019,all,2019,2025,1722,1854,1767,1899,True,0.17
 Pseudomonas aeruginosa,colistin,all samples,2020,all,2020,2022,1291,1355,1291,1355,False,0.0
 Pseudomonas aeruginosa,colistin,all samples,2020,all,2020,2024,1291,1355,1291,1355,False,0.0
+Pseudomonas aeruginosa,colistin,all samples,2020,all,2020,2025,1291,1355,1291,1355,False,0.0
 Pseudomonas aeruginosa,colistin,all samples,2022,all,2022,2024,6675,6885,6675,6885,False,0.0
+Pseudomonas aeruginosa,colistin,all samples,2022,all,2022,2025,6675,6885,6675,6885,False,0.0
+Pseudomonas aeruginosa,colistin,all samples,2024,all,2024,2025,5281,5408,5281,5408,False,0.0
 Pseudomonas aeruginosa,gentamicin,all samples,2019,all,2019,2020,5766,9270,5820,9383,True,-0.17
 Pseudomonas aeruginosa,gentamicin,all samples,2019,all,2019,2022,5766,9270,5820,9383,True,-0.17
 Pseudomonas aeruginosa,gentamicin,all samples,2019,all,2019,2024,5766,9270,5820,9383,True,-0.17
+Pseudomonas aeruginosa,gentamicin,all samples,2019,all,2019,2025,5766,9270,5820,9383,True,-0.17
 Pseudomonas aeruginosa,gentamicin,all samples,2020,all,2020,2022,3241,5341,3241,5341,False,0.0
 Pseudomonas aeruginosa,gentamicin,all samples,2020,all,2020,2024,3241,5341,3241,5341,False,0.0
+Pseudomonas aeruginosa,gentamicin,all samples,2020,all,2020,2025,3241,5341,3241,5341,False,0.0
 Pseudomonas aeruginosa,gentamicin,all samples,2022,all,2022,2024,6321,9896,6321,9896,False,0.0
+Pseudomonas aeruginosa,gentamicin,all samples,2022,all,2022,2025,6321,9896,6321,9896,False,0.0
+Pseudomonas aeruginosa,gentamicin,all samples,2024,all,2024,2025,2373,3399,2373,3399,False,0.0
 Pseudomonas aeruginosa,imipenem,all samples,2019,all,2019,2020,6360,10112,6425,10230,True,-0.09
 Pseudomonas aeruginosa,imipenem,all samples,2019,all,2019,2022,6360,10112,6425,10230,True,-0.09
 Pseudomonas aeruginosa,imipenem,all samples,2019,all,2019,2024,6360,10112,6425,10230,True,-0.09
+Pseudomonas aeruginosa,imipenem,all samples,2019,all,2019,2025,6360,10112,6425,10230,True,-0.09
 Pseudomonas aeruginosa,imipenem,all samples,2020,all,2020,2022,4411,7036,4411,7036,False,0.0
 Pseudomonas aeruginosa,imipenem,all samples,2020,all,2020,2024,4411,7036,4411,7036,False,0.0
+Pseudomonas aeruginosa,imipenem,all samples,2020,all,2020,2025,4411,7036,4411,7036,False,0.0
 Pseudomonas aeruginosa,imipenem,all samples,2022,all,2022,2024,8183,12795,8183,12795,False,0.0
+Pseudomonas aeruginosa,imipenem,all samples,2022,all,2022,2025,8183,12795,8183,12795,False,0.0
+Pseudomonas aeruginosa,imipenem,all samples,2024,all,2024,2025,5944,10443,5944,10443,False,0.0
 Pseudomonas aeruginosa,levofloxacin,all samples,2019,all,2019,2020,6108,10804,6148,10922,True,-0.24
 Pseudomonas aeruginosa,levofloxacin,all samples,2019,all,2019,2022,6108,10804,6148,10922,True,-0.24
 Pseudomonas aeruginosa,levofloxacin,all samples,2019,all,2019,2024,6108,10804,6148,10922,True,-0.24
+Pseudomonas aeruginosa,levofloxacin,all samples,2019,all,2019,2025,6108,10804,6148,10922,True,-0.24
 Pseudomonas aeruginosa,levofloxacin,all samples,2020,all,2020,2022,3771,6743,3771,6743,False,0.0
 Pseudomonas aeruginosa,levofloxacin,all samples,2020,all,2020,2024,3771,6743,3771,6743,False,0.0
+Pseudomonas aeruginosa,levofloxacin,all samples,2020,all,2020,2025,3771,6743,3771,6743,False,0.0
 Pseudomonas aeruginosa,levofloxacin,all samples,2022,all,2022,2024,5635,11048,5635,11048,False,0.0
+Pseudomonas aeruginosa,levofloxacin,all samples,2022,all,2022,2025,5635,11048,5635,11048,False,0.0
+Pseudomonas aeruginosa,levofloxacin,all samples,2024,all,2024,2025,4537,8407,4537,8407,False,0.0
 Pseudomonas aeruginosa,meropenem,all samples,2019,all,2019,2020,8189,12119,8255,12242,True,-0.14
 Pseudomonas aeruginosa,meropenem,all samples,2019,all,2019,2022,8189,12119,8255,12242,True,-0.14
 Pseudomonas aeruginosa,meropenem,all samples,2019,all,2019,2024,8189,12119,8255,12242,True,-0.14
+Pseudomonas aeruginosa,meropenem,all samples,2019,all,2019,2025,8189,12119,8255,12242,True,-0.14
 Pseudomonas aeruginosa,meropenem,all samples,2020,all,2020,2022,4955,7661,4955,7661,False,0.0
 Pseudomonas aeruginosa,meropenem,all samples,2020,all,2020,2024,4955,7661,4955,7661,False,0.0
+Pseudomonas aeruginosa,meropenem,all samples,2020,all,2020,2025,4955,7661,4955,7661,False,0.0
 Pseudomonas aeruginosa,meropenem,all samples,2022,all,2022,2024,8524,12898,8524,12898,False,0.0
+Pseudomonas aeruginosa,meropenem,all samples,2022,all,2022,2025,8524,12898,8524,12898,False,0.0
+Pseudomonas aeruginosa,meropenem,all samples,2024,all,2024,2025,6730,10857,6730,10857,False,0.0
 Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2019,all,2019,2020,8338,11307,8416,11430,True,-0.11
 Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2019,all,2019,2022,8338,11307,8416,11430,True,-0.11
 Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2019,all,2019,2024,8338,11307,8416,11430,True,-0.11
+Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2019,all,2019,2025,8338,11307,8416,11430,True,-0.11
 Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2020,all,2020,2022,5012,7418,5012,7418,False,0.0
 Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2020,all,2020,2024,5012,7418,5012,7418,False,0.0
+Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2020,all,2020,2025,5012,7418,5012,7418,False,0.0
 Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2022,all,2022,2024,9017,113156,9017,13156,True,60.57
+Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2022,all,2022,2025,9017,113156,9017,13156,True,60.57
+Pseudomonas aeruginosa,piperacillin-tazobactam,all samples,2024,all,2024,2025,7242,10443,7242,10443,False,0.0
 Pseudomonas aeruginosa,tobramycin,all samples,2019,all,2019,2020,4569,6664,4627,6783,True,-0.35
 Pseudomonas aeruginosa,tobramycin,all samples,2019,all,2019,2022,4569,6664,4627,6783,True,-0.35
 Pseudomonas aeruginosa,tobramycin,all samples,2019,all,2019,2024,4569,6664,4627,6783,True,-0.35
+Pseudomonas aeruginosa,tobramycin,all samples,2019,all,2019,2025,4569,6664,4627,6783,True,-0.35
 Pseudomonas aeruginosa,tobramycin,all samples,2020,all,2020,2022,2907,4331,2907,4331,False,0.0
 Pseudomonas aeruginosa,tobramycin,all samples,2020,all,2020,2024,2907,4331,2907,4331,False,0.0
+Pseudomonas aeruginosa,tobramycin,all samples,2020,all,2020,2025,2907,4331,2907,4331,False,0.0
 Pseudomonas aeruginosa,tobramycin,all samples,2022,all,2022,2024,4364,6379,4364,6379,False,0.0
+Pseudomonas aeruginosa,tobramycin,all samples,2022,all,2022,2025,4364,6379,4364,6379,False,0.0
+Pseudomonas aeruginosa,tobramycin,all samples,2024,all,2024,2025,3099,4522,3099,4522,False,0.0
 Staphylococcus aureus,cefoxitin,all samples,2019,all,2019,2020,6225,10754,6272,10835,True,0.0
 Staphylococcus aureus,cefoxitin,all samples,2019,all,2019,2022,6225,10754,6272,10835,True,0.0
 Staphylococcus aureus,cefoxitin,all samples,2019,all,2019,2023,6225,10754,6272,10835,True,0.0

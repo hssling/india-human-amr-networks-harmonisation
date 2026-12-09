@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pandas as pd  # noqa: E402
 
 from hnet import REPO_ROOT  # noqa: E402
-from hnet.analysis import amrsn_cells, match_cells, narsnet_cells, restatements  # noqa: E402
+from hnet.analysis import amrsn_cells, in_glass, match_cells, narsnet_cells, restatements  # noqa: E402
 from hnet.g3 import narsnet_outcome  # noqa: E402
 
 OUT = REPO_ROOT / "outputs"
@@ -21,6 +21,7 @@ g5.to_csv(OUT / "g5.csv", index=False)
 print("G5:", len(g5), "restated cells;", int(g5["changed"].sum()) if len(g5) else 0, "changed")
 nar6, amr = narsnet_cells(vals, use_counts=False), amrsn_cells(vals)
 m6 = match_cells(nar6, amr)
+m6 = m6[in_glass(m6, pd.read_csv(REPO_ROOT / "data" / "glass_combinations.csv", dtype=str))]  # primary scope
 d = m6["diff_pp"].abs()
 pd.DataFrame([{"set": "S6 NARS-Net printed %R", "cells": len(m6),
                "R_exceeds_NS": int((m6["class"] == "R_exceeds_NS").sum()),

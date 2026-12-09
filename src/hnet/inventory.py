@@ -97,3 +97,9 @@ def inventory(source_id: str, pdf: Path, network: str, report_year: int) -> pd.D
                     rows.append({"source_id": source_id, "network": network, "report_year": report_year,
                                  "pdf_page": i, **c, "has_counts": _has_counts(text, network)})
     return pd.DataFrame(rows, columns=COLUMNS)
+
+
+def resistant_count_layout(caption: str) -> bool:
+    """AMRSN 2017 tables print resistant/tested (%R), not susceptible/tested (%S): the AMRSN cell parser must not read
+    them. Such tables are recorded but not used in G2 or G5 (different metric)."""
+    return bool(re.match(r"^Table\s+[\d.]+\s*[:.]?\s*Resistance\s+(percentages|pattern)", str(caption), re.I))

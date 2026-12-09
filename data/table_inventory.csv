@@ -430,6 +430,160 @@ narsnet_bull_2026h1,narsnet,2026,8,table,7,Table 7- Resistance profile of Shigel
 narsnet_bull_2026h1,narsnet,2026,9,table,8,"Table 8- Resistance profile of Pseudomonas species (N=15,961)",Pseudomonas species,,specimen,True
 narsnet_bull_2026h1,narsnet,2026,9,table,9,"Table 9- Resistance profile of Acinetobacter species (N=13,935)",Acinetobacter species,,specimen,True
 narsnet_bull_2026h1,narsnet,2026,10,figure,F11,"Fig. 11- Resistance Profile of a) Pseudomonas species (N=2,685) and b) Acinetobacter species (N=5,572) in blood by",a) Pseudomonas species,blood by,specimen,True
+amrsn2017,amrsn,2017,9,table,1.1,Table 1.1: Isolation rates of Salmonellae from different sample types,Salmonellae,,single,False
+amrsn2017,amrsn,2017,10,table,1.2,Table 1.2: Resistance pattern of Salmonella isolates. (If number of isolates of particular species ≥ 20).,Salmonella isolates. (If number of isolates of particular species ≥ 20).,,single,True
+amrsn2017,amrsn,2017,12,table,2.1,Table 2.1: Isolation rates of bacterial pathogens from faeces.,bacterial pathogens,faeces.,single,False
+amrsn2017,amrsn,2017,13,table,2.2,Table 2.2: Resistance percentages of Aeromonas isolates. (If isolates ≥20),Aeromonas isolates. (If isolates ≥20),,single,True
+amrsn2017,amrsn,2017,14,table,2.3,Table 2.3 : Resistance pattern of Shigella isolates. (If number of isolates of particular species ≥ 20).,Shigella isolates. (If number of isolates of particular species ≥ 20).,,single,True
+amrsn2017,amrsn,2017,15,table,2.4,Table 2.4: Resistance pattern of Vibrio isolates. (If number of isolates of particular species ≥ 20).,Vibrio isolates. (If number of isolates of particular species ≥ 20).,,single,True
+amrsn2017,amrsn,2017,18,table,3.1,Table 3.1: Isolation rates of different Staphylococci from different specimens,different Staphylococci,,single,False
+amrsn2017,amrsn,2017,20,table,3.2,Table 3.2: Isolation rates of different Enterococci from different specimens,different Enterococci,,single,False
+amrsn2017,amrsn,2017,23,table,3.4,Table 3.4: Resistance percentages of Staphylococci isolated from different health care area from all specimen,Staphylococci,all specimen,single,True
+amrsn2017,amrsn,2017,25,table,3.5,Table 3.5: Resistance percentages of CoNS isolated from all specimen,CoNS,all specimen,single,True
+amrsn2017,amrsn,2017,27,table,3.6,Table 3.6: Resistance percentages of Enterococci isolated from different specimen (except urine),Enterococci,,single,True
+amrsn2017,amrsn,2017,28,table,3.7,Table 3.7: Resistance percentages of Enterococci isolated from different health care areas from all specimen,Enterococci,all specimen,single,True
+amrsn2017,amrsn,2017,30,table,4.1,Table 4.1: Isolation rates of different fungi from different specimens,different fungi,,single,False
+amrsn2017,amrsn,2017,32,table,4.2,Table 4.2: Resistance percentages of Candida spp. isolated from all specimen.,Candida spp.,all specimen.,single,True
+amrsn2017,amrsn,2017,33,table,4.3,Table 4.3: Resistance percentages of Aspergillus spp. isolated from all,Aspergillus spp.,all,single,True
+amrsn2017,amrsn,2017,35,table,5.1,Table 5.1: Isolation rates of different NFGNB from different specimens.,different NFGNB,,single,False
+amrsn2017,amrsn,2017,37,table,5.2,Table 5.2: Resistance percentages of Acinetobacter baumannii isolated,Acinetobacter baumannii,,single,True
+amrsn2017,amrsn,2017,38,table,5.2.1,Table 5.2.1: Resistance pattern of Acinetobacter baumannii isolated in different,Acinetobacter baumannii,,single,True
+amrsn2017,amrsn,2017,40,table,5.3,Table 5.3: Resistance percentages of Pseudomonas aeruginosa isolated from,Pseudomonas aeruginosa,,single,True
+amrsn2017,amrsn,2017,41,table,5.3.1,Table 5.3.1: Resistance pattern of Pseudomonas aeruginosa isolated in,Pseudomonas aeruginosa,,single,True
+amrsn2017,amrsn,2017,42,table,5.3.2,Table 5.3.2: Resistance pattern of Carbapenem-resistant and susceptible records,Carbapenem-resistant and susceptible records,,single,True
+amrsn2017,amrsn,2017,43,table,5.4,Table 5.4: Resistance percentages of Burkholderia cepacia isolated,Burkholderia cepacia,,single,True
+amrsn2017,amrsn,2017,44,table,5.5,Table 5.5: Resistance percentages of Stenotrophomonas,Stenotrophomonas,,single,True
+amrsn2017,amrsn,2017,45,table,6.1,Table 6.1. Genera of Enterobacteriaceae specimen wise.,Enterobacteriaceae specimen wise.,,single,False
+amrsn2017,amrsn,2017,46,figure,F6.0,Figure 6.0 . Distribution of genera of Enterobacteriaceae specimen wise.,genera of Enterobacteriaceae specimen wise.,,single,False
+amrsn2017,amrsn,2017,47,figure,F6.1,Figure 6.1 . Antibiotic wise susceptibility of genera of Enterobacteriaceae from all,genera of Enterobacteriaceae,all,single,False
+amrsn2017,amrsn,2017,48,figure,F6.2,Figure 6.2 . Genus wise susceptibility of Enterobacteriaceae to various antibiotics.,Enterobacteriaceae to various antibiotics.,,single,False
+amrsn2017,amrsn,2017,48,figure,F6.3,Figure 6.3 . Antibiotic wise susceptibility of genera of Enterobacteriaceae from blood.,genera of Enterobacteriaceae,blood.,single,False
+amrsn2017,amrsn,2017,49,figure,F6.4,Figure 6.4 . Genus wise susceptibility of Enterobacteriaceae isolated from blood to,Enterobacteriaceae,blood to,single,False
+amrsn2017,amrsn,2017,49,table,6.2,"Table 6.2. Antibiotic susceptibility of Enterobacteriaceae from blood, genus wise. NI:",Enterobacteriaceae,"blood, genus wise. NI:",single,False
+amrsn2017,amrsn,2017,50,figure,F6.3,Figure 6.3. Antibiotic wise susceptibility of genera of Enterobacteriaceae from urine.,genera of Enterobacteriaceae,urine.,single,False
+amrsn2017,amrsn,2017,50,figure,F6.4,Figure 6.4. Genus wise susceptibility of Enterobacteriaceae isolated from urine to,Enterobacteriaceae,urine to,single,False
+amrsn2017,amrsn,2017,51,table,6.3,"Table 6.3 . Antibiotic susceptibility of Enterobacteriaceae from urine,",Enterobacteriaceae,urine,single,False
+amrsn2018,amrsn,2018,5,table,1.1,Table 1.1 Specimen wise distribution of major groups of organisms,major groups of organisms,,single,False
+amrsn2018,amrsn,2018,5,table,1.2,"Table 1.2 Distribution of species of organisms in isolates from OPD, ward and ICU",species of organisms in isolates,,location,False
+amrsn2018,amrsn,2018,6,figure,F1.1,Figure 1.1 Specimen wise distribution of major groups of organisms,major groups of organisms,,single,False
+amrsn2018,amrsn,2018,8,table,1.3,Table 1.3 Specimen wise distribution of major species of family Enterobacteriaceae,major species of family Enterobacteriaceae,,single,False
+amrsn2018,amrsn,2018,8,table,1.4,Table 1.4 Geographical area wise distribution of major species of family,major species of family,,single,False
+amrsn2018,amrsn,2018,10,figure,F1.4,Figure 1.4 Geographical area wise distribution of major species of family,major species of family,,single,False
+amrsn2018,amrsn,2018,10,figure,F1.5,Figure 1.5. Species wise distribution of Salmonella species,Salmonella species,,single,False
+amrsn2018,amrsn,2018,12,figure,F1.6,Figure 1.6 Specimen wise distribution of NFGNB,NFGNB,,single,False
+amrsn2018,amrsn,2018,13,figure,F1.7,Figure 1.7 Geographical area wise distribution of NFGNB,NFGNB,,single,False
+amrsn2018,amrsn,2018,18,table,2.1,Table 2.1 Results of susceptibility of Enterobacteriaceae to various antibiotics tested,susceptibility of Enterobacteriaceae to various antibiotics tested,,single,False
+amrsn2018,amrsn,2018,19,figure,F2.1,Figure 2.1 Results of susceptibility of Enterobacteriaceae to various antibiotics tested.,susceptibility of Enterobacteriaceae to various antibiotics tested.,,single,False
+amrsn2018,amrsn,2018,19,table,2.2,"Table 2.2 Susceptibility of E. coli, Klebsiella spp and Enterobacter spp from blood.","E. coli, Klebsiella spp and Enterobacter spp",blood.,single,False
+amrsn2018,amrsn,2018,19,figure,F2.2,"Figure 2.2 Susceptibility of E. coli, Klebsiellaspp and Enterobacterspp from blood.","E. coli, Klebsiellaspp and Enterobacterspp",blood.,single,False
+amrsn2018,amrsn,2018,20,table,2.3,"Table 2.3 Susceptibility of E. coli, Klebsiella spp and Enterobacter spp from lower","E. coli, Klebsiella spp and Enterobacter spp",,single,False
+amrsn2018,amrsn,2018,20,figure,F2.3,"Figure 2.3 Susceptibility of E. coli, Klebsiella spp and Enterobacter spp from lower","E. coli, Klebsiella spp and Enterobacter spp",,single,False
+amrsn2018,amrsn,2018,20,table,2.4,"Table 2.4 Susceptibility of E. coli, Klebsiella spp and Enterobacter spp from skin and","E. coli, Klebsiella spp and Enterobacter spp",,single,False
+amrsn2018,amrsn,2018,21,figure,F2.4,"Figure 2.4 Susceptibility of E. coli, Klebsiella spp and Enterobacter spp from skin and","E. coli, Klebsiella spp and Enterobacter spp",,single,False
+amrsn2018,amrsn,2018,21,table,2.5,"Table 2.5 Susceptibility of E. coli, Klebsiella spp and Enterobacter spp from urine.","E. coli, Klebsiella spp and Enterobacter spp",urine.,single,False
+amrsn2018,amrsn,2018,21,figure,F2.5,"Figure 2.5 Susceptibility of E. coli, Klebsiella spp and Enterobacter spp from urine.","E. coli, Klebsiella spp and Enterobacter spp",urine.,single,False
+amrsn2018,amrsn,2018,22,table,2.6,"Table 2.6 Comparative susceptibility of major species from blood, lower respiratory",major species,"blood, lower respiratory",single,False
+amrsn2018,amrsn,2018,22,figure,F2.6,"Figure 2.6 Comparative susceptibility of major species from blood, lower respiratory",major species,"blood, lower respiratory",single,False
+amrsn2018,amrsn,2018,23,table,2.7,"Table 2.7 Susceptibility of E. coli from OPD, ward and ICU.",E. coli,,location,False
+amrsn2018,amrsn,2018,23,figure,F2.7,"Figure 2.7 Susceptibility of E. coli from OPD, ward and ICU.",E. coli,,location,False
+amrsn2018,amrsn,2018,23,table,2.8,"Table 2.8 Susceptibility of Klebsiella pneumoniae from OPD, ward and ICU.",Klebsiella pneumoniae,,location,False
+amrsn2018,amrsn,2018,24,figure,F2.8,"Figure 2.8 Susceptibility of Klebsiella pneumoniae from OPD, ward and ICU.",Klebsiella pneumoniae,,location,False
+amrsn2018,amrsn,2018,24,table,2.9,"Table 2.9 Susceptibility of Enterobacter spp from OPD, ward and ICU.",Enterobacter spp,,location,False
+amrsn2018,amrsn,2018,24,figure,F2.9,"Figure 2.9 Susceptibility of Enterobacter spp from OPD, ward and ICU.",Enterobacter spp,,location,False
+amrsn2018,amrsn,2018,24,table,2.10,"Table 2.10 Susceptibility of Citrobacter spp from OPD, ward and ICU.",Citrobacter spp,,location,False
+amrsn2018,amrsn,2018,25,figure,F2.10,"Figure 2.10 Susceptibility of Citrobacter spp from OPD, ward and ICU.",Citrobacter spp,,location,False
+amrsn2018,amrsn,2018,25,table,2.11,"Table 2.11 Susceptibility of Serratia spp, Proteus spp, Providencia spp and","Serratia spp, Proteus spp, Providencia spp and",,single,False
+amrsn2018,amrsn,2018,25,figure,F2.11,"Figure 2.11 Susceptibility of Serratia spp, Proteus spp, Providencia spp and","Serratia spp, Proteus spp, Providencia spp and",,single,False
+amrsn2018,amrsn,2018,26,table,2.12,Table 2.12 Susceptibility of Enterobacter species from all specimens (Except urine & feces) OPD/Ward/ICU wise,Enterobacter species,all specimens (Except urine & feces) OPD/Ward/ICU wise,location,False
+amrsn2018,amrsn,2018,26,figure,F2.12,Figure 2.12 Susceptibility of Enterobacter species from all specimens (Except urine & feces) OPD/Ward/ICU wise,Enterobacter species,all specimens (Except urine & feces) OPD/Ward/ICU wise,location,False
+amrsn2018,amrsn,2018,26,table,2.13,Table 2.13 Susceptibility of Citrobacter species from all specimens (Except urine & feces) OPD/Ward/ICU wise,Citrobacter species,all specimens (Except urine & feces) OPD/Ward/ICU wise,location,False
+amrsn2018,amrsn,2018,27,figure,F2.13,Figure 2.13 Susceptibility of Citrobacter species from all specimens (Except urine & feces) OPD/Ward/ICU wise,Citrobacter species,all specimens (Except urine & feces) OPD/Ward/ICU wise,location,True
+amrsn2018,amrsn,2018,27,table,2.14,Table 2.14 Number of isolates tested centre wise and species wise.,isolates tested centre wise and species wise.,,single,True
+amrsn2018,amrsn,2018,27,table,2.15,Table 2.15 Gene targets and amplicon sizes for molecular analysis,,,single,True
+amrsn2018,amrsn,2018,28,table,2.16,Table 2.16 Overall prevalence of β-lactamase genes in E. coli and K. pneumoniae.,β-lactamase genes in E. coli and K. pneumoniae.,,single,True
+amrsn2018,amrsn,2018,28,table,2.17,Table 2.17 Overall prevalence of extended spectrum β-lactamase genes in E. coli,extended spectrum β-lactamase genes in E. coli,,single,True
+amrsn2018,amrsn,2018,28,table,2.18,Table 2.18 Overall prevalence of AmpC β-lactamase genes in E. coli and Klebsiella,AmpC β-lactamase genes in E. coli and Klebsiella,,single,True
+amrsn2018,amrsn,2018,28,table,2.19,Table 2.19 Overall prevalence of carbapenemase genes in E. coli and Klebsiella,carbapenemase genes in E. coli and Klebsiella,,single,True
+amrsn2018,amrsn,2018,29,table,2.20,Table 2.20 Prevalence of β-lactamase genes centre wise.,β-lactamase genes centre wise.,,single,True
+amrsn2018,amrsn,2018,29,table,2.21,Table 2.21 Prevalence of extended spectrum β-lactamase genes centre wise.,extended spectrum β-lactamase genes centre wise.,,single,True
+amrsn2018,amrsn,2018,30,table,2.22,Table 2.22 Prevalence of carbapenemase genes centre wise.,carbapenemase genes centre wise.,,single,True
+amrsn2018,amrsn,2018,31,table,2.23,Table 2.23 Prevalence of AmpC β-lactamase genes centre wise.,AmpC β-lactamase genes centre wise.,,single,False
+amrsn2018,amrsn,2018,33,figure,F3.1,Figure 3.1 Location-wise Isolation pattern of Salmonella species isolated from,Salmonella species,,location,False
+amrsn2018,amrsn,2018,34,figure,F3.2,Figure 3.2 Yearly-isolation trend of Salmonella Typhi from All Samples (except Faeces),Salmonella Typhi,All Samples (except Faeces),trend,False
+amrsn2018,amrsn,2018,35,table,3.1,Table 3.1: Susceptibility pattern of Salmonella species isolated from Blood,Salmonella species,Blood,single,True
+amrsn2018,amrsn,2018,36,table,3.2,Table 3.2 Susceptibility pattern of Salmonella Paratyphi A from Blood across,Salmonella Paratyphi A,Blood across,single,True
+amrsn2018,amrsn,2018,37,table,3.3,Table 3.3: Yearly susceptibility trends of Salmonella Paratyphi A from Blood,Salmonella Paratyphi A,Blood,trend,True
+amrsn2018,amrsn,2018,37,table,3.4,Table 3.4: Susceptibility pattern of Salmonella Typhi from Blood,Salmonella Typhi,Blood,single,True
+amrsn2018,amrsn,2018,38,table,3.5,Table 3.5 Yearly susceptibility trends of Salmonella Typhi from Blood,Salmonella Typhi,Blood,trend,True
+amrsn2018,amrsn,2018,41,figure,F4.1,"Figure 4.1: Location-wise Isolation pattern of P aeruginosa, Stenotrophomonas","P aeruginosa, Stenotrophomonas",,location,False
+amrsn2018,amrsn,2018,42,figure,F4.2,"Figure 4.2: Yearly Isolation trend of P aeruginosa, Stenotrophomonas maltophilia,","P aeruginosa, Stenotrophomonas maltophilia",,trend,False
+amrsn2018,amrsn,2018,43,table,4.1,Table 4.1: Location-wise susceptible percentage of A. baumanii isolated from all samples,A. baumanii,all samples,location,False
+amrsn2018,amrsn,2018,43,table,4.2,Table 4.2: Sample-wise susceptible percentage of A.baumanii,A.baumanii,,specimen,False
+amrsn2018,amrsn,2018,44,table,4.3,Table 4.3: Yearly susceptible trend of A. baumannii isolated from all samples.,A. baumannii,all samples.,trend,False
+amrsn2018,amrsn,2018,45,figure,F4.3,Figure 4.3: Yearly susceptible trend of A. baumannii isolated from all samples.,A. baumannii,all samples.,trend,False
+amrsn2018,amrsn,2018,45,table,4.4,Table 4.4: Location-wise susceptible percentage of Pseudomonas aeruginosa isolated,Pseudomonas aeruginosa,,location,False
+amrsn2018,amrsn,2018,46,table,4.5,Table 4.5: Sample-wise susceptible percentage of Pseudomonas aeruginosa.,Pseudomonas aeruginosa.,,specimen,False
+amrsn2018,amrsn,2018,48,table,4.6,Table 4.6: Yearly susceptible trend of Pseudomonas aeruginosa isolated from all,Pseudomonas aeruginosa,all,trend,False
+amrsn2018,amrsn,2018,48,figure,F4.4,Figure 4.4: Yearly susceptible trend of pseudomonas aeruginosa isolated from all,pseudomonas aeruginosa,all,trend,False
+amrsn2018,amrsn,2018,49,table,4.7,Table 4.7: Location-wise susceptible percentage of Burkholderia cepacia isolated from,Burkholderia cepacia,,location,False
+amrsn2018,amrsn,2018,50,table,4.8,Table 4.8: Sample-wise susceptible percentage of Burkholderia cepacia.,Burkholderia cepacia.,,specimen,False
+amrsn2018,amrsn,2018,50,table,4.9,Table 4.9: Yearly susceptible trend of Burkholderia cepacia isolated from all samples.,Burkholderia cepacia,all samples.,trend,False
+amrsn2018,amrsn,2018,51,figure,F4.5,Figure 4.5: Yearly susceptible trend of Burkholderia cepacia isolated from all samples.,Burkholderia cepacia,all samples.,trend,False
+amrsn2018,amrsn,2018,51,table,4.10,Table 4.10: Location-wise susceptible percentage of Stenotrophomonas maltophilia,Stenotrophomonas maltophilia,,location,False
+amrsn2018,amrsn,2018,52,table,4.11,Table 4.11: Sample-wise susceptible percentage of Stenotrophomonas maltophilia.,Stenotrophomonas maltophilia.,,specimen,False
+amrsn2018,amrsn,2018,52,table,4.12,Table 4.12: Yearly susceptible trend of Stenotrophomonas maltophilia isolated from all,Stenotrophomonas maltophilia,all,trend,False
+amrsn2018,amrsn,2018,53,figure,F4.6,Figure 4.6: Yearly susceptible trend of Stenotrophomonas maltophilia isolated from all,Stenotrophomonas maltophilia,all,trend,False
+amrsn2018,amrsn,2018,57,figure,F5.1,"Figure 5.1 Location-wise Isolation pattern of Aeromonas species, Salmonella faecal,","Aeromonas species, Salmonella faecal",,location,False
+amrsn2018,amrsn,2018,58,figure,F5.2,"Figure 5.2 Yearly Isolation trends of Aeromonas species, Salmonella spp. faecal,","Aeromonas species, Salmonella spp. faecal",,trend,False
+amrsn2018,amrsn,2018,58,table,5.1,Table 5.1: Isolation rates of Faecal isolates isolated in 2018.,Faecal isolates,,single,False
+amrsn2018,amrsn,2018,59,table,5.2,Table 5.2 Susceptible pattern of Aeromonas spp isolated in 2018,Aeromonas spp,,single,False
+amrsn2018,amrsn,2018,60,table,5.3,Table 5.3 Yearly susceptible trends of Aeromonas spp.,Aeromonas spp.,,trend,False
+amrsn2018,amrsn,2018,60,figure,F5.3,Figure 5.3 Yearly susceptible trends of Aeromonas spp,Aeromonas spp,,trend,False
+amrsn2018,amrsn,2018,61,table,5.4,Table 5.4 Susceptible pattern of Shigella species isolated in 2018,Shigella species,,single,False
+amrsn2018,amrsn,2018,61,table,5.5,Table 5.5 Yearly susceptible trends of Shigella flexneri,Shigella flexneri,,trend,False
+amrsn2018,amrsn,2018,62,figure,F5.4,Figure 5.4 Yearly susceptible trends of Shigella flexneri,Shigella flexneri,,trend,False
+amrsn2018,amrsn,2018,62,table,5.6,Table 5.6 Yearly susceptible trends of Shigella sonnei,Shigella sonnei,,trend,False
+amrsn2018,amrsn,2018,63,figure,F5.5,Figure 5.5 Yearly susceptible trends of Shigella sonnei,Shigella sonnei,,trend,False
+amrsn2018,amrsn,2018,63,table,5.7,Table 5.7 Susceptible pattern of Vibrio cholerae isolated in 2018,Vibrio cholerae,,single,False
+amrsn2018,amrsn,2018,64,table,5.8,Table 5.8 Yearly susceptible trends of Vibrio cholerae,Vibrio cholerae,,trend,False
+amrsn2018,amrsn,2018,64,figure,F5.6,Figure 5.6 Yearly susceptible trends of Vibrio Cholerae,Vibrio Cholerae,,trend,False
+amrsn2018,amrsn,2018,65,table,5.9,Table 5.9 Molecular identification of antimicrobial resistance mechanism in S flexneri,antimicrobial resistance mechanism in S flexneri,,single,False
+amrsn2018,amrsn,2018,66,figure,F5.7,Figure 5.7 Distribution of AMR genes among Shigella spp as observed by whole genome,AMR genes among Shigella spp as observed by whole genome,,single,False
+amrsn2018,amrsn,2018,66,table,5.10,Table 5.10 Molecular identification of antimicrobial resistance mechanism in S sonnei,antimicrobial resistance mechanism in S sonnei,,single,False
+amrsn2018,amrsn,2018,67,table,5.11,Table 5.11 Antimicrobial susceptibility and PCR results for mcr positive Aeromonas,,,single,False
+amrsn2018,amrsn,2018,68,table,5.12,Table 5.12 Whole genome sequencing of V cholerae isolates,V cholerae isolates,,single,False
+amrsn2018,amrsn,2018,71,figure,F6.1,"Figure 6.1 Location-wise Isolation pattern of Staph aureus, CoNS, MRSA, MSSA isolated","Staph aureus, CoNS, MRSA, MSSA",,location,False
+amrsn2018,amrsn,2018,72,table,6.1,"Table 6.1 Percentage Susceptibility of Staphylococcus aureus, CoNS, MRSA, MSSA","Staphylococcus aureus, CoNS, MRSA, MSSA",,single,False
+amrsn2018,amrsn,2018,74,table,6.2,"Table 6.2 Location-wise susceptibility of Staphylococcus aureus, MRSA, MSSA isolated","Staphylococcus aureus, MRSA, MSSA",,location,False
+amrsn2018,amrsn,2018,75,table,6.3,Table 6.3 Susceptibility pattern of Staphylococcus aureus isolated from all samples,Staphylococcus aureus,all samples,single,False
+amrsn2018,amrsn,2018,75,table,6.3,Table 6.3 demonstrates the susceptibility of S.aureus isolates region wise. There were,S.aureus isolates region wise. There were,,single,False
+amrsn2018,amrsn,2018,76,table,6.4,Table 6.4 Year wise susceptibility trends of Staphylococcus aureus from all samples,Staphylococcus aureus,all samples,trend,False
+amrsn2018,amrsn,2018,77,figure,F6.2,Figure 6.2 Year wise susceptibility trends of Staphylococcus aureus from all samples,Staphylococcus aureus,all samples,trend,False
+amrsn2018,amrsn,2018,77,table,6.5,Table 6.5 Susceptibility pattern of MRSA isolated from all samples except faeces and,MRSA,all samples except faeces and,single,False
+amrsn2018,amrsn,2018,78,table,6.6,Table 6.6 Year wise susceptibility trends of MRSA from all samples,MRSA,all samples,trend,False
+amrsn2018,amrsn,2018,79,figure,F6.3,Figure 6.3 Year wise susceptibility trends of MRSA from All Samples,MRSA,All Samples,trend,False
+amrsn2018,amrsn,2018,80,table,6.7,Table 6.7 Susceptibility pattern of MSSA isolated from All samples except faeces and,MSSA,All samples except faeces and,single,False
+amrsn2018,amrsn,2018,81,table,6.8,Table 6.8 Year wise susceptibility trends of MSSA from all samples,MSSA,all samples,trend,False
+amrsn2018,amrsn,2018,82,figure,F6.4,Figure 6.4 Year wise susceptibility trends of MSSA from All Samples,MSSA,All Samples,trend,False
+amrsn2018,amrsn,2018,82,table,6.9,Table 6.9 Susceptibility percentages of CoNS isolated from all specimens,CoNS,all specimens,single,False
+amrsn2018,amrsn,2018,83,table,6.10,Table 6.10 Susceptibility pattern of CoNS isolated from all samples except faeces and,CoNS,all samples except faeces and,single,False
+amrsn2018,amrsn,2018,84,table,6.11,Table 6.11 Year wise susceptibility trends of CoNS from All Samples,CoNS,All Samples,trend,False
+amrsn2018,amrsn,2018,85,figure,F6.5,Figure 6.5 Year wise susceptibility trends of CoNS from All Samples,CoNS,All Samples,trend,False
+amrsn2018,amrsn,2018,85,table,6.12,Table 6.12 Susceptibility pattern of Enterococci from all samples except urine,Enterococci,all samples except urine,single,False
+amrsn2018,amrsn,2018,86,table,6.13,Table 6.13 Susceptibility pattern of Enterococci from Urine,Enterococci,Urine,single,False
+amrsn2018,amrsn,2018,87,table,6.14,Table 6.14 Susceptibility pattern of Enterococci from all samples (except faeces) across,Enterococci,all samples (except faeces) across,single,False
+amrsn2018,amrsn,2018,88,table,6.15,Table 6.15 Year wise susceptibility trends of Enterococcus faecalis from all samples,Enterococcus faecalis,all samples,trend,False
+amrsn2018,amrsn,2018,89,figure,F6.6,Figure 6.6 Year wise susceptibility trends of Enterococcus faecalis from all samples,Enterococcus faecalis,all samples,trend,False
+amrsn2018,amrsn,2018,89,table,6.16,Table 6.16 Year wise susceptibility trends of Enterococcus faecium from all samples,Enterococcus faecium,all samples,trend,False
+amrsn2018,amrsn,2018,90,figure,F6.7,Figure 6.7 Year wise susceptibility trends of Enterococci faecium from all samples,Enterococci faecium,all samples,trend,False
+amrsn2018,amrsn,2018,92,figure,F7.1,Figure 7.1 Yearly Trends for isolation of Candida species isolated from All Samples.,Candida species,All Samples.,trend,False
+amrsn2018,amrsn,2018,92,figure,F7.2,Figure 7.2 Location-wise Isolation pattern of Candida species isolated from All Samples,Candida species,All Samples,location,False
+amrsn2018,amrsn,2018,93,table,7.1,"Table 7.1 Isolation pattern of Candida species isolated from All Samples across OPD,",Candida species,All Samples across OPD,location,False
+amrsn2018,amrsn,2018,93,table,7.2,Table 7.2 Susceptible pattern of Candida species isolated from All samples,Candida species,All samples,single,False
+amrsn2018,amrsn,2018,94,table,7.3,Table 7.3 Susceptible pattern of Candida species isolated from Blood,Candida species,Blood,single,False
+amrsn2018,amrsn,2018,94,table,7.4,Table 7.4 Susceptible pattern of Candida species isolated from Urine,Candida species,Urine,single,False
+amrsn2018,amrsn,2018,95,table,7.5,Table 7.5 Susceptible pattern of Candida species isolated from Genital samples,Candida species,,single,False
+amrsn2018,amrsn,2018,95,table,7.6,Table 7.6 Susceptible pattern of Aspergillus species isolated from All Samples,Aspergillus species,All Samples,single,False
 amrsn2019,amrsn,2019,6,table,1.1,Table 1.1: Specimen wise distributions of major groups of organisms,major groups of organisms,,single,False
 amrsn2019,amrsn,2019,8,table,1.2,"Table 1.2: Distribution of species of organisms in isolates from OPD, ward and ICU",species of organisms in isolates,,location,False
 amrsn2019,amrsn,2019,10,table,1.3,Table 1.3: Specimen wise distributions of major species of family Enterobacteriaceae,major species of family Enterobacteriaceae,,single,False
@@ -1695,3 +1849,186 @@ amrsn2024,amrsn,2024,202,figure,F9.7,"Figure 9.7: AMS profile of Gram-positive o
 amrsn2024,amrsn,2024,203,table,9.42,Table 9.42: Demographic details of VAP patients under HAI surveillance network (2024),VAP patients under HAI surveillance network (2024),,single,True
 amrsn2024,amrsn,2024,204,table,9.43,Table 9.43: Distribution of organisms isolated from VAP patients (2024),organisms,,single,True
 amrsn2024,amrsn,2024,204,table,9.44,Table 9.44: AMS pattern for Gram-negative organisms isolated from VAP patients (2024),,,single,True
+amrsn2025,amrsn,2025,18,figure,F1.2,Figure 1.2. Escherichia coli was most commonly isolated (24.4%) followed by the Klebsiella,,,single,False
+amrsn2025,amrsn,2025,19,table,1.1,Table 1.1: Specimen wise distribution of major groups of organisms,major groups of organisms,,single,False
+amrsn2025,amrsn,2025,20,figure,F1.1,Figure 1.1: Specimen wise distribution of major groups of organisms,major groups of organisms,,single,False
+amrsn2025,amrsn,2025,21,table,1.2,Table 1.2: Top 10 isolates overall and their isolation rates from different specimens,,,single,True
+amrsn2025,amrsn,2025,22,figure,F1.2,Figure 1.2: Isolation distribution of the top ten isolates from different specimens,the top ten isolates,,single,False
+amrsn2025,amrsn,2025,23,table,1.3,"Table 1.3: Distribution of top 10 isolates from all specimens across OPD, ward and ICU",top 10 isolates,"all specimens across OPD, ward and ICU",location,True
+amrsn2025,amrsn,2025,23,figure,F1.3,"Figure 1.3: Distribution of top 5 isolates from all specimens across OPD, ward and ICU",top 5 isolates,"all specimens across OPD, ward and ICU",location,True
+amrsn2025,amrsn,2025,24,table,1.4,Table 1.4: Yearly isolation trends of top 10 isolates from all samples,top 10 isolates,all samples,trend,True
+amrsn2025,amrsn,2025,25,figure,F1.4,Figure 1.4: Yearly isolation trends of top 5 isolates from all samples,top 5 isolates,all samples,trend,False
+amrsn2025,amrsn,2025,26,table,1.5,Table 1.5: Specimen wise distributions of major species of Family Enterobacterales except Salmonella and Shigella,major species of Family Enterobacterales except Salmonella and Shigella,,single,False
+amrsn2025,amrsn,2025,27,table,1.6,Table 1.6: Regional centre wise distribution of major species of family Enterobacterales (except Salmonella) in all specimens,major species of family Enterobacterales (except Salmonella) in all specimens,all specimens,single,True
+amrsn2025,amrsn,2025,29,table,1.7,Table 1.7: Isolates percentages across Regional Centres of Typhoidal Salmonella isolated from,Typhoidal Salmonella,,single,True
+amrsn2025,amrsn,2025,30,table,1.8,Table 1.8: Location wise distribution of Typhoidal Salmonella isolates from blood,Typhoidal Salmonella isolates,blood,location,True
+amrsn2025,amrsn,2025,30,figure,F1.6,Figure 1.6: Location-wise Isolation pattern of Typhoidal Salmonella isolated from blood,Typhoidal Salmonella,blood,location,True
+amrsn2025,amrsn,2025,31,table,1.9,Table 1.9: Yearly-isolation trend of Salmonella Typhi from blood across different regions,Salmonella Typhi,blood across different regions,trend,True
+amrsn2025,amrsn,2025,31,figure,F1.7,Figure 1.7: Yearly-isolation trends of Salmonella Typhi from blood across different regions,Salmonella Typhi,blood across different regions,trend,True
+amrsn2025,amrsn,2025,33,table,1.10,Table 1.10: Specimen-wise distribution of NFGNB,NFGNB,,specimen,False
+amrsn2025,amrsn,2025,34,table,1.11,"Table 1.11: Isolates percentages across Regional Centres of Pseudomonas aeruginosa,",Pseudomonas aeruginosa,,single,True
+amrsn2025,amrsn,2025,35,figure,F1.8,"Figure 1.8: Location-wise isolation pattern of A. baumannii, P. aeruginosa, and","A. baumannii, P. aeruginosa, and",,location,True
+amrsn2025,amrsn,2025,36,figure,F1.9,"Figure 1.9: Yearly Isolation trend of P. aeruginosa, A. baumannii and S. maltophilia isolated","P. aeruginosa, A. baumannii and S. maltophilia",,trend,True
+amrsn2025,amrsn,2025,38,table,1.13,Table 1.13: Specimen wise relative distribution of S. aureus and SOSA species,S. aureus and SOSA species,,single,False
+amrsn2025,amrsn,2025,39,figure,F1.10,Figure 1.10: Specimen wise relative distributions of MSSA and MRSA,MSSA and MRSA,,single,False
+amrsn2025,amrsn,2025,40,table,1.14,"Table 1.14 Isolates percentages across Regional Centres of S. aureus, MRSA, MSSA and SOSA species isolated from all samples","S. aureus, MRSA, MSSA and SOSA species",all samples,single,True
+amrsn2025,amrsn,2025,42,table,1.15,"Table 1.15: Location-wise isolates percentage of S. aureus, MSSA, MRSA and SOSA from all","S. aureus, MSSA, MRSA and SOSA",all,location,True
+amrsn2025,amrsn,2025,42,figure,F1.11,"Figure 1.11: Location-wise Isolation pattern of Staphylococcus aureus, CoNS, MRSA, MSSA","Staphylococcus aureus, CoNS, MRSA, MSSA",,location,True
+amrsn2025,amrsn,2025,43,table,1.16,Table 1.16: Yearly isolation trend of Staphylococcus species,Staphylococcus species,,trend,True
+amrsn2025,amrsn,2025,43,figure,F1.12,Figure 1.12 Yearly isolation trends of Staphylococcus species,Staphylococcus species,,trend,True
+amrsn2025,amrsn,2025,45,table,1.17,Table 1.17: Specimen wise distribution of Enterococcus species,Enterococcus species,,single,False
+amrsn2025,amrsn,2025,45,figure,F1.13,Figure 1.13: Specimen wise distribution of Enterococcus species,Enterococcus species,,single,False
+amrsn2025,amrsn,2025,47,table,1.19,Table 1.19: Yearly isolation trend of Enterococcus species,Enterococcus species,,trend,True
+amrsn2025,amrsn,2025,47,figure,F1.14,Figure 1.14 Yearly isolation trends of Enterococcus species,Enterococcus species,,trend,True
+amrsn2025,amrsn,2025,49,table,1.20,Table 1.20: Candida species isolated from different sample types,,,single,False
+amrsn2025,amrsn,2025,50,table,1.21,"Table 1.21: Candida species isolated from all samples across OPD, Ward and ICUs",,"all samples across OPD, Ward and ICUs",location,True
+amrsn2025,amrsn,2025,50,figure,F1.15,"Figure 1.15: Location-wise pattern of Candida species isolated from all samples across OPD,",Candida species,all samples across OPD,location,True
+amrsn2025,amrsn,2025,51,table,1.22,Table 1.22: Isolation patterns of Aspergillus species from all specimens,Aspergillus species,all specimens,single,True
+amrsn2025,amrsn,2025,51,table,1.23,Table 1.23: Yearly trends for isolation of Candida species isolated from all samples,Candida species,all samples,trend,True
+amrsn2025,amrsn,2025,52,figure,F1.16,Figure 1.16: Yearly trends for isolation of Candida species isolated from all samples,Candida species,all samples,trend,True
+amrsn2025,amrsn,2025,52,table,1.24,Table 1.24: Isolation rates of faecal isolates from faeces samples,faecal isolates,faeces samples,single,True
+amrsn2025,amrsn,2025,53,table,1.25,"Table 1.25: Location-wise Isolation pattern of top 5 faecal isolates isolated from OPD, Ward",top 5 faecal isolates,,location,True
+amrsn2025,amrsn,2025,54,figure,F1.17,Figure 1.17: Location-wise Isolation pattern of top 5 faecal isolates isolated from faeces across,top 5 faecal isolates,faeces across,location,True
+amrsn2025,amrsn,2025,54,table,1.27,Table 1.27: Yearly Isolation trends of top 5 faecal isolates isolated from faeces,top 5 faecal isolates,faeces,trend,True
+amrsn2025,amrsn,2025,55,figure,F1.18,Figure 1.18: Yearly Isolation trends of top faecal isolates isolated from faeces,top faecal isolates,faeces,trend,False
+amrsn2025,amrsn,2025,56,table,1.28,Table 1.28: Sample-wise Isolation pattern of Streptococcus species,Streptococcus species,,specimen,False
+amrsn2025,amrsn,2025,57,table,1.29,Table 1.29: Location-wise Isolation pattern of Streptococcus isolated from all specimens,Streptococcus,all specimens,location,True
+amrsn2025,amrsn,2025,57,figure,F1.19,Figure 1.19: Location-wise isolation of Streptococcus species,Streptococcus species,,location,True
+amrsn2025,amrsn,2025,60,table,2.1,Table 2.1: Species-wise susceptibility of Enterobacterales isolated from all specimens (except urine and faeces),Enterobacterales,all specimens (except urine and faeces),single,True
+amrsn2025,amrsn,2025,63,table,2.2,"Table 2.2: Location-wise susceptibility percentages of Escherichia coli isolated from OPD,",Escherichia coli,,location,True
+amrsn2025,amrsn,2025,65,table,2.3,"Table 2.3: Comparison of susceptibility of Klebsiella pneumoniae isolated from OPD, ward,",susceptibility of Klebsiella pneumoniae,,location,True
+amrsn2025,amrsn,2025,66,table,2.4,"Table 2.4: Comparison of susceptibility of Enterobacter cloacae isolated from OPD, ward,",susceptibility of Enterobacter cloacae,,location,True
+amrsn2025,amrsn,2025,67,table,2.5,"Table 2.5: Comparison of susceptibility of Citrobacter koseri isolated from OPD, ward, and",susceptibility of Citrobacter koseri,,location,True
+amrsn2025,amrsn,2025,69,table,2.6,Table 2.6: Yearly susceptibility trend of E. coli isolated from all samples (except faeces and urine),E. coli,all samples (except faeces and urine),trend,True
+amrsn2025,amrsn,2025,70,figure,F2.1,Figure 2.1: Yearly susceptibility trend of E. coli isolated from all samples (except faeces and urine),E. coli,all samples (except faeces and urine),trend,False
+amrsn2025,amrsn,2025,71,table,2.7,Table 2.7: Yearly susceptibility trend of K. pneumoniae isolated from all samples (except faeces and urine),K. pneumoniae,all samples (except faeces and urine),trend,True
+amrsn2025,amrsn,2025,72,figure,F2.2,Figure 2.2: Yearly susceptibility trend of K. pneumoniae isolated from all samples (except faeces and urine),K. pneumoniae,all samples (except faeces and urine),trend,False
+amrsn2025,amrsn,2025,73,table,2.8,Table 2.8: Yearly susceptibility trend of Enterobacter species isolated from all samples (except faeces and urine),Enterobacter species,all samples (except faeces and urine),trend,True
+amrsn2025,amrsn,2025,74,figure,F2.3,Figure 2.3: Yearly susceptibility trend of Enterobacter species isolated from all samples,Enterobacter species,all samples,trend,False
+amrsn2025,amrsn,2025,75,table,2.9,Table 2.9: Yearly susceptibility trend of Citrobacter species isolated from all samples (except faeces and urine),Citrobacter species,all samples (except faeces and urine),trend,True
+amrsn2025,amrsn,2025,76,figure,F2.4,Figure 2.4: Yearly susceptibility trend of Citrobacter species isolated from all samples,Citrobacter species,all samples,trend,False
+amrsn2025,amrsn,2025,77,table,2.10,Table 2.10: RC-wise Antimicrobial Susceptibility (AMS) percentages of Escherichia coli from total samples (except faeces & urine),Escherichia coli,total samples (except faeces & urine),single,True
+amrsn2025,amrsn,2025,81,table,2.11,Table 2.11: RC-wise AMS percentages of K. pneumoniae from total samples (except faeces & urine),K. pneumoniae,total samples (except faeces & urine),single,True
+amrsn2025,amrsn,2025,85,table,2.12,Table 2.12: RC-wise AMS percentages of Proteus mirabilis from total samples (except faeces & urine),Proteus mirabilis,total samples (except faeces & urine),single,True
+amrsn2025,amrsn,2025,88,table,2.13,Table 2.13: RC-wise AMS percentages of Enterobacter cloacae from total samples (except faeces & urine),Enterobacter cloacae,total samples (except faeces & urine),single,True
+amrsn2025,amrsn,2025,93,table,2.14,Table 2.14: Species-wise susceptibility of Enterobacterales isolated from urine,Enterobacterales,urine,single,True
+amrsn2025,amrsn,2025,96,table,2.15,Table 2.15: RC-wise AMS percentages of Escherichia coli from urine,Escherichia coli,urine,single,True
+amrsn2025,amrsn,2025,101,table,2.16,Table 2.16: RC-wise AMS percentages of Klebsiella pneumoniae from urine,Klebsiella pneumoniae,urine,single,True
+amrsn2025,amrsn,2025,106,table,2.17,Table 2.17: Yearly susceptibility trend of E. coli isolated from urine,E. coli,urine,trend,True
+amrsn2025,amrsn,2025,107,figure,F2.5,Figure 2.5: Yearly susceptibility trends of E. coli isolated from urine,E. coli,urine,trend,False
+amrsn2025,amrsn,2025,108,table,2.18,Table 2.18: Yearly susceptibility trends of K. pneumoniae isolated from urine,K. pneumoniae,urine,trend,True
+amrsn2025,amrsn,2025,109,figure,F2.6,Figure 2.6: Yearly susceptibility trend of K. pneumoniae isolated from urine,K. pneumoniae,urine,trend,False
+amrsn2025,amrsn,2025,111,figure,F2.7,Figure 2.7: Percentage positivity of AMR associated genetic determinants in E. coli (2025),AMR associated genetic determinants in E. coli (2025),,single,False
+amrsn2025,amrsn,2025,111,table,2.19,Table 2.19: Percentage positivity of resistant genes in E. coli from each centre,resistant genes in E. coli,,single,False
+amrsn2025,amrsn,2025,112,figure,F2.8,Figure 2.8: Various resistance genes found in E. coli isolates from different regional centres,E. coli isolates,,single,False
+amrsn2025,amrsn,2025,114,figure,F2.9,Figure 2.9: Percentage positivity of AMR associated genetic determinants in K. pneumoniae,AMR associated genetic determinants in K. pneumoniae,,single,False
+amrsn2025,amrsn,2025,114,table,2.20,Table 2.20: Percentage positivity of resistant genes in K. pneumoniae from each centre,resistant genes in K. pneumoniae,,single,False
+amrsn2025,amrsn,2025,115,figure,F2.10,Figure 2.10: Various resistance genes found in K. pneumoniae isolates from different regional,K. pneumoniae isolates,,single,False
+amrsn2025,amrsn,2025,116,figure,F2.11,Figure 2.11: Comparison of resistance genes present in E. coli and K. pneumoniae isolates from,resistance genes present in E. coli and K. pneumoniae isolates,,single,False
+amrsn2025,amrsn,2025,120,table,3.1,Table 3.1: Location-wise susceptibility percentages of Pseudomonas aeruginosa isolated,Pseudomonas aeruginosa,,location,True
+amrsn2025,amrsn,2025,120,table,3.2,Table 3.2: Sample-wise susceptibility percentages of Pseudomonas aeruginosa,Pseudomonas aeruginosa,,specimen,True
+amrsn2025,amrsn,2025,121,table,3.3,Table 3.3: Yearly susceptibility trend of Pseudomonas aeruginosa isolated from all samples,Pseudomonas aeruginosa,all samples,trend,True
+amrsn2025,amrsn,2025,122,figure,F3.1,Figure 3.1: Yearly susceptibility trend of Pseudomonas aeruginosa isolated from all,Pseudomonas aeruginosa,all,trend,False
+amrsn2025,amrsn,2025,123,table,3.4,Table 3.4: Location-wise susceptibility percentages of A. baumannii isolated from all,A. baumannii,all,location,True
+amrsn2025,amrsn,2025,123,table,3.5,Table 3.5: Sample-wise susceptibility percentages of A. baumannii,A. baumannii,,specimen,True
+amrsn2025,amrsn,2025,124,table,3.6,Table 3.6: Yearly susceptibility trend of A. baumannii isolated from all samples (except faeces),A. baumannii,all samples (except faeces),trend,True
+amrsn2025,amrsn,2025,125,figure,F3.2,Figure 3.2: Yearly susceptibility trend of A. baumannii isolated from all samples (except faeces),A. baumannii,all samples (except faeces),trend,False
+amrsn2025,amrsn,2025,126,table,3.7,Table 3.7: Location-wise susceptibility percentages of Stenotrophomonas maltophilia,Stenotrophomonas maltophilia,,location,True
+amrsn2025,amrsn,2025,126,table,3.8,Table 3.8: Sample-wise susceptibility percentages of Stenotrophomonas maltophilia,Stenotrophomonas maltophilia,,specimen,True
+amrsn2025,amrsn,2025,127,table,3.9,Table 3.9: Yearly susceptibility trend of Stenotrophomonas maltophilia isolated from all samples,Stenotrophomonas maltophilia,all samples,trend,True
+amrsn2025,amrsn,2025,127,figure,F3.3,Figure 3.3: Yearly susceptibility trend of Stenotrophomonas maltophilia isolated from all samples,Stenotrophomonas maltophilia,all samples,trend,True
+amrsn2025,amrsn,2025,129,table,3.10,Table 3.10: Yearly evaluation of molecular resistance mechanisms in Pseudomonas aeruginosa,molecular resistance mechanisms in Pseudomonas aeruginosa,,trend,False
+amrsn2025,amrsn,2025,131,table,3.11,Table 3.11: Yearly evaluation of molecular resistance mechanisms in Acinetobacter baumannii,molecular resistance mechanisms in Acinetobacter baumannii,,trend,False
+amrsn2025,amrsn,2025,135,table,4.1,Table 4.1: Susceptibility pattern of Salmonella species from blood,Salmonella species,blood,single,True
+amrsn2025,amrsn,2025,136,table,4.2,Table 4.2: Susceptibility pattern of S. Typhi from blood across different regions of India,S. Typhi,blood across different regions of India,single,True
+amrsn2025,amrsn,2025,137,table,4.3,Table 4.3: Yearly susceptibility trends of S. Typhi from blood,S. Typhi,blood,trend,True
+amrsn2025,amrsn,2025,138,figure,F4.1,Figure 4.1: Year-wise antimicrobial susceptibility trends among S. Typhi isolates,,,trend,False
+amrsn2025,amrsn,2025,139,table,4.4,"Table 4.4: Year-wise antimicrobial susceptibility trends among S.Paratyphi A isolates recovered from blood, 2017–2025",,"blood, 2017–2025",trend,True
+amrsn2025,amrsn,2025,140,figure,F4.2,Figure 4.2: Year-wise antimicrobial susceptibility trends among S.Paratyphi A isolates,,,trend,False
+amrsn2025,amrsn,2025,143,table,4.5,Table 4.5: Genotypic and phenotypic details of isolates selected for molecular characterization,isolates selected for molecular characterization,,single,True
+amrsn2025,amrsn,2025,149,table,4.6,Table 4.6: Phenotypic Characterization of extensively drug-resistant S. Typhi,extensively drug-resistant S. Typhi,,single,True
+amrsn2025,amrsn,2025,149,table,4.7,Table 4.7: Genotypic Characterization of extensively drug-resistant S. Typhi,extensively drug-resistant S. Typhi,,single,True
+amrsn2025,amrsn,2025,153,table,5.1,Table 5.1: Susceptibility pattern of Aeromonas spp,Aeromonas spp,,single,True
+amrsn2025,amrsn,2025,154,table,5.2,Table 5.2: Yearly susceptibility trends of Aeromonas spp.from faeces,Aeromonas spp.from faeces,faeces,trend,True
+amrsn2025,amrsn,2025,155,figure,F5.1,Figure 5.1: Yearly susceptibility trends of Aeromonas spp.,Aeromonas spp.,,trend,False
+amrsn2025,amrsn,2025,156,table,5.3,Table 5.3: Susceptibility pattern of Shigella species,Shigella species,,single,True
+amrsn2025,amrsn,2025,157,table,5.4,Table 5.4: Yearly susceptibility trends of Shigella flexneri,Shigella flexneri,,trend,True
+amrsn2025,amrsn,2025,157,figure,F5.2,Figure 5.2: Yearly susceptibility trends of Shigella flexneri,Shigella flexneri,,trend,True
+amrsn2025,amrsn,2025,158,table,5.5,Table 5.5: Yearly susceptibility trends of Shigella sonnei,Shigella sonnei,,trend,True
+amrsn2025,amrsn,2025,158,figure,F5.3,Figure 5.3: Yearly susceptibility trends of Shigella sonnei,Shigella sonnei,,trend,True
+amrsn2025,amrsn,2025,159,table,5.6,Table 5.6: Susceptibility pattern of Vibrio cholerae,Vibrio cholerae,,single,True
+amrsn2025,amrsn,2025,160,table,5.7,Table 5.7: Yearly susceptibility trends of Vibrio cholerae,Vibrio cholerae,,trend,True
+amrsn2025,amrsn,2025,160,figure,F5.4,Figure 5.4: Yearly susceptibility trends of Vibrio cholera,Vibrio cholera,,trend,True
+amrsn2025,amrsn,2025,161,table,5.8,Table 5.8: Susceptibility pattern of DEC,DEC,,single,True
+amrsn2025,amrsn,2025,162,table,5.9,Table 5.9: Yearly susceptibility trend of DEC,DEC,,trend,True
+amrsn2025,amrsn,2025,162,figure,F5.5,Figure 5.5: Yearly susceptibility trend of DEC,DEC,,trend,True
+amrsn2025,amrsn,2025,164,table,5.10,Table 5.10: Summary of molecular characterization of antimicrobial resistance determinants,molecular characterization of antimicrobial resistance determinants,,single,False
+amrsn2025,amrsn,2025,168,table,6.1,"Table 6.1: Percentage susceptibility of S. aureus, MSSA, MRSA and SOSA isolated from all","S. aureus, MSSA, MRSA and SOSA",all,single,True
+amrsn2025,amrsn,2025,170,table,6.2,"Table 6.2: Location-wise susceptibility of S. aureus, MSSA, MRSA and SOSA from all samples (except urine and faeces)","S. aureus, MSSA, MRSA and SOSA",all samples (except urine and faeces),location,True
+amrsn2025,amrsn,2025,172,table,6.3,Table 6.3: RC-wise AMS percentages of S. aureus from all samples (except faeces and urine),S. aureus,all samples (except faeces and urine),single,True
+amrsn2025,amrsn,2025,176,table,6.4,Table 6.4: Year-wise susceptibility trends of S. aureus from all samples,S. aureus,all samples,trend,True
+amrsn2025,amrsn,2025,177,figure,F6.1,Figure 6.1: Year-wise susceptibility trends of S. aureus from all samples,S. aureus,all samples,trend,False
+amrsn2025,amrsn,2025,178,table,6.5,Table 6.5: Susceptibility percentages of staphylococci isolated from blood,staphylococci,blood,single,True
+amrsn2025,amrsn,2025,179,table,6.6,Table 6.6: Susceptibility percentages of staphylococci isolated from Superficial Infections,staphylococci,,single,True
+amrsn2025,amrsn,2025,180,table,6.7,Table 6.7: Susceptibility percentages of staphylococci isolated from Deep Infections,staphylococci,,single,True
+amrsn2025,amrsn,2025,181,table,6.8,Table 6.8: Year-wise susceptibility trends of MSSA from all samples,MSSA,all samples,trend,True
+amrsn2025,amrsn,2025,182,figure,F6.2,Figure 6.2: Year-wise susceptibility trends of MSSA from all samples,MSSA,all samples,trend,False
+amrsn2025,amrsn,2025,183,table,6.9,Table 6.9: Year-wise susceptibility trends of MRSA from all samples,MRSA,all samples,trend,True
+amrsn2025,amrsn,2025,184,figure,F6.3,Figure 6.3: Year-wise susceptibility trends of MRSA from all samples,MRSA,all samples,trend,False
+amrsn2025,amrsn,2025,185,table,6.10,Table 6.10: Susceptibility percentages of SOSA isolated from all specimens,SOSA,all specimens,single,True
+amrsn2025,amrsn,2025,186,table,6.11,Table 6.11: Year-wise susceptibility trends of SOSA from all samples,SOSA,all samples,trend,True
+amrsn2025,amrsn,2025,187,figure,F6.4,Figure 6.4: Year-wise susceptibility trends of SOSA from all samples,SOSA,all samples,trend,False
+amrsn2025,amrsn,2025,188,table,6.12,Table 6.12: Susceptibility patterns of enterococci from all samples (except urine),enterococci,all samples (except urine),single,True
+amrsn2025,amrsn,2025,189,table,6.13,Table 6.13: Susceptibility patterns of enterococci from urine,enterococci,urine,single,True
+amrsn2025,amrsn,2025,189,table,6.14,"Table 6.14: Susceptibility pattern of Enterococci from all samples across OPD, Ward and",Enterococci,"all samples across OPD, Ward and",location,True
+amrsn2025,amrsn,2025,190,table,6.15,Table 6.15: Year-wise susceptibility trends of Enterococcus faecalis from all samples,Enterococcus faecalis,all samples,trend,True
+amrsn2025,amrsn,2025,191,figure,F6.5,Figure 6.5: Year-wise susceptibility trends of Enterococcus faecalis from all samples,Enterococcus faecalis,all samples,trend,True
+amrsn2025,amrsn,2025,191,table,6.16,Table 6.16: RC-wise AMS percentages of Enterococcus faecalis from total (except faeces & urine),Enterococcus faecalis,total (except faeces & urine),single,True
+amrsn2025,amrsn,2025,193,table,6.17,Table 6.17: Year-wise susceptibility trends of Enterococcus faecium from all samples,Enterococcus faecium,all samples,trend,True
+amrsn2025,amrsn,2025,193,figure,F6.6,Figure 6.6: Year-wise susceptibility trends of Enterococcus faecium from all samples,Enterococcus faecium,all samples,trend,True
+amrsn2025,amrsn,2025,194,table,6.18,Table 6.18: RC-wise AMS percentages of Enterococcus faecium from total samples (except faeces & urine),Enterococcus faecium,total samples (except faeces & urine),single,True
+amrsn2025,amrsn,2025,199,table,7.1,Table 7.1: Susceptibility pattern of Candida species isolated from all samples,Candida species,all samples,single,True
+amrsn2025,amrsn,2025,200,table,7.2,Table 7.2: Susceptibility pattern of Candida species isolated from blood,Candida species,blood,single,True
+amrsn2025,amrsn,2025,201,table,7.3,Table 7.3: Susceptibility pattern of Candida species isolated from urine,Candida species,urine,single,True
+amrsn2025,amrsn,2025,202,table,7.4,Table 7.4: Susceptibility pattern of Aspergillus species isolated from all samples,Aspergillus species,all samples,single,True
+amrsn2025,amrsn,2025,204,table,7.5,Table 7.5: Details of fungal isolates received from different regional centres,fungal isolates received,,single,False
+amrsn2025,amrsn,2025,205,figure,F7.2,Figure 7.2: Alignment of the Cyp51protein sequence of the isolate with a raised,the Cyp51protein sequence of the isolate with a raised,,single,False
+amrsn2025,amrsn,2025,208,figure,F8.1,Figure 8.1: The serotype distribution of invasive (n=96) and non-invasive (n=188) isolates of S. pneumoniae,invasive,,single,False
+amrsn2025,amrsn,2025,209,table,8.1,Table 8.1: Serotype distribution of Streptococcus pneumoniae among invasive and non-invasive,Streptococcus pneumoniae among invasive and non-invasive,,single,False
+amrsn2025,amrsn,2025,210,table,8.2,Table 8.2: Comparison of Streptococcus pneumoniae serotype distribution between age groups,Streptococcus pneumoniae serotype distribution between age groups,,single,False
+amrsn2025,amrsn,2025,212,figure,F8.2,Figure 8.2: Penicillin and cefotaxime antimicrobial susceptibility of invasive isolates of S.,invasive isolates of S.,,single,True
+amrsn2025,amrsn,2025,212,table,8.3,Table 8.3: Number of S. pneumoniae invasive isolates susceptible to penicillin and cefotaxime,S. pneumoniae invasive isolates susceptible to penicillin and cefotaxime,,single,True
+amrsn2025,amrsn,2025,213,figure,F8.3,Figure 8.3: Antimicrobial susceptibility profile of invasive S. pneumoniae isolatesfor antibiotics other,invasive S. pneumoniae isolatesfor antibiotics other,,single,False
+amrsn2025,amrsn,2025,213,figure,F8.4,Figure 8.4: Antimicrobial susceptibility profile of non-invasive S. pneumonia isolates,non-invasive S. pneumonia isolates,,single,False
+amrsn2025,amrsn,2025,216,table,9.1,Table 9.1: Distribution of top bacterial isolates (%) from blood cultures among neonates (0– 28 days),top bacterial isolates (%),blood cultures among neonates (0– 28 days),single,False
+amrsn2025,amrsn,2025,216,table,9.2,Table 9.2: Distribution of top bacterial isolates (%) from blood cultures among infants (29 days- <12 months),top bacterial isolates (%),blood cultures among infants (29 days- <12 months),single,False
+amrsn2025,amrsn,2025,217,table,9.3,Table 9.3: Distribution of bacterial isolates (%) from blood cultures among children (1 -12 years),bacterial isolates (%),blood cultures among children (1 -12 years),single,False
+amrsn2025,amrsn,2025,221,table,10.1,Table 10.1: Distribution of isolates by site of infection across hospital bed-size categories,isolates by site of infection across hospital bed-size categories,,single,False
+amrsn2025,amrsn,2025,221,figure,F10.1,Figure 10.1: Distribution of isolates by site of infection across hospital bed-size categories,isolates by site of infection across hospital bed-size categories,,single,False
+amrsn2025,amrsn,2025,223,table,10.2,Table 10.2: Distribution of pathogens across hospital bed-size categories from all specimens,pathogens across hospital bed-size categories,all specimens,single,False
+amrsn2025,amrsn,2025,223,figure,F10.2,Figure 10.2: Distribution of pathogens across hospital bed-size categories from all specimens,pathogens across hospital bed-size categories,all specimens,single,False
+amrsn2025,amrsn,2025,224,table,10.3,Table 10.3: Distribution of pathogens across hospital bed-size categories from blood,pathogens across hospital bed-size categories,blood,single,False
+amrsn2025,amrsn,2025,224,figure,F10.3,Figure 10.3: Distribution of pathogens across hospital bed-size categories from blood,pathogens across hospital bed-size categories,blood,single,False
+amrsn2025,amrsn,2025,224,table,10.4,Table 10.4: Distribution of pathogens across hospital bed-size categories from urine,pathogens across hospital bed-size categories,urine,single,False
+amrsn2025,amrsn,2025,225,figure,F10.4,Figure 10.4: Distribution of pathogens across hospital bed-size categories from urine,pathogens across hospital bed-size categories,urine,single,False
+amrsn2025,amrsn,2025,225,table,10.5,Table 10.5: Distribution of pathogens across hospital bed-size categories from LRT samples,pathogens across hospital bed-size categories,,single,False
+amrsn2025,amrsn,2025,226,figure,F10.5,Figure 10.5: Distribution of pathogens across hospital bed-size categories from LRT samples,pathogens across hospital bed-size categories,,single,False
+amrsn2025,amrsn,2025,226,table,10.6,Table 10.6: Distribution of pathogens across hospital bed-size categories from Superficial,pathogens across hospital bed-size categories,,single,False
+amrsn2025,amrsn,2025,227,figure,F10.6,Figure 10.6: Distribution of pathogens across hospital bed-size categories from Superficial,pathogens across hospital bed-size categories,,single,False
+amrsn2025,amrsn,2025,228,table,11.1,Table 11.1: Susceptibility % of E. coli isolates from all samples except urine and feces,E. coli isolates,all samples except urine and feces,single,True
+amrsn2025,amrsn,2025,229,figure,F11.1,Figure 11.1: Comparison of antimicrobial susceptibility in E. coli isolates from all specimen,antimicrobial susceptibility in E. coli isolates,all specimen,single,True
+amrsn2025,amrsn,2025,230,table,11.2,Table 11.2: Susceptibility % of Klebsiella pneumoniae isolates from all samples except,Klebsiella pneumoniae isolates,all samples except,single,True
+amrsn2025,amrsn,2025,231,figure,F11.2,Figure 11.2: Comparison of antimicrobial susceptibility in K. pneumoniae isolates from all,antimicrobial susceptibility in K. pneumoniae isolates,all,single,True
+amrsn2025,amrsn,2025,232,table,11.3,Table 11.3: Susceptibility % E. coli isolates from urine across hospital bed-size categories,,urine across hospital bed-size categories,single,True
+amrsn2025,amrsn,2025,233,figure,F11.3,Figure 11.3: Comparison of antimicrobial susceptibility in E. coli isolates from all specimen,antimicrobial susceptibility in E. coli isolates,all specimen,single,True
+amrsn2025,amrsn,2025,233,table,11.4,Table 11.4: Susceptibility % of K. pneumoniae isolates from urine across hospital bed-size,K. pneumoniae isolates,urine across hospital bed-size,single,True
+amrsn2025,amrsn,2025,234,figure,F11.4,Figure 11.4: Comparison of antimicrobial susceptibility in K. pneumoniae isolates from all,antimicrobial susceptibility in K. pneumoniae isolates,all,single,True
+amrsn2025,amrsn,2025,236,table,12.1,Table 12.1: Susceptibility % of P. aeruginosa isolated from all specimens (except faeces),P. aeruginosa,all specimens (except faeces),single,True
+amrsn2025,amrsn,2025,236,figure,F12.1,Figure 12.1: Susceptibility % of P. aeruginosa isolated from all specimens (except faeces),P. aeruginosa,all specimens (except faeces),single,True
+amrsn2025,amrsn,2025,237,table,12.2,Table 12.2: Susceptibility % of A. baumannii isolated from all specimens (except faeces),A. baumannii,all specimens (except faeces),single,True
+amrsn2025,amrsn,2025,239,table,13.1,Table 13.1: Susceptibility % of S. aureus from all specimens except urine and faeces across,S. aureus,all specimens except urine and faeces across,single,True
+amrsn2025,amrsn,2025,240,table,13.2,Table 13.2: Susceptibility % of MSSA from all specimens except urine and faeces across,MSSA,all specimens except urine and faeces across,single,True
+amrsn2025,amrsn,2025,240,table,13.3,Table 13.3: Susceptibility % of MRSA from all specimens except urine and faeces across,MRSA,all specimens except urine and faeces across,single,True
+amrsn2025,amrsn,2025,241,table,13.4,Table 13.4: Susceptibility % of SOSA from all specimens except urine and faeces across,SOSA,all specimens except urine and faeces across,single,True
+amrsn2025,amrsn,2025,242,table,13.5,Table 13.5: Susceptibility % of Enterococcus faecalis from all specimens across hospital,Enterococcus faecalis,all specimens across hospital,single,True
+amrsn2025,amrsn,2025,243,table,13.6,Table 13.6: Susceptibility % of Enterococcus faecium from all specimens across hospital,Enterococcus faecium,all specimens across hospital,single,True

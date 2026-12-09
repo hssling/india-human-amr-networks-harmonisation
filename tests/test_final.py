@@ -1,6 +1,6 @@
 import pandas as pd
 
-from hnet.final import build_final
+from hnet.final import build_final, column_keys, table_templates
 
 
 def vals():
@@ -49,3 +49,30 @@ def test_image_only_cell_in_sample_wise_table_takes_specimen_from_its_column():
     f = build_final(vals, res)
     lrt = f[f["column_label"].str.lower() == "lrt"].iloc[0]
     assert lrt["matched_specimen"] == "lrt"
+
+
+def test_image_only_table_is_keyed_from_its_inventory_caption():
+    # AMRSN 2018 tables are images: the script read nothing, so the template comes from the table inventory
+    inv = pd.DataFrame([{"source_id": "amrsn2018", "network": "amrsn", "report_year": "2018", "pdf_page": "43",
+                         "kind": "table", "table_no": "4.2", "caption": "Table 4.2: Sample-wise susceptible percentage of A.baumanii",
+                         "organism_raw": "A.baumanii", "specimen_raw": "", "layout": "single", "has_counts": "False"}])
+    res = pd.DataFrame([{"source_id": "amrsn2018", "pdf_page": "43", "table_no": "4.2", "column": "blood",
+                         "antibiotic": "amikacin", "final_raw": "166/589 (28.2)", "resolution": "image: missed by script"}])
+    t = table_templates(vals(), res, inv)
+    assert len(t) == 1 and t.iloc[0]["status"] == "template"
+    out = build_final(pd.concat([vals(), t], ignore_index=True), res)
+    out = out[out["status"] != "template"]
+    r = out[out["source_id"] == "amrsn2018"].iloc[0]
+    assert r["organism"] == "Acinetobacter baumannii" and r["matched_specimen"] == "blood"
+    assert int(r["n_s"]) == 166 and int(r["n_tested"]) == 589 and str(r["data_year"]) == "2018"
+
+
+def test_two_level_column_labels_carry_organism_and_location_or_specimen():
+    assert column_keys("S. aureus Total", "amrsn") == {"organism": "Staphylococcus aureus", "location": "Total"}
+    assert column_keys("MRSA ICU", "amrsn") == {"organism": "MRSA", "location": "ICU"}
+    assert column_keys("Blood E.faecalis", "amrsn") == {"organism": "Enterococcus faecalis",
+                                                        "matched_specimen": "blood", "location": "all"}
+    assert column_keys("E.faecium", "amrsn") == {"organism": "Enterococcus faecium"}
+    assert column_keys("Urine", "amrsn") == {"matched_specimen": "urine", "location": "all"}
+    assert column_keys("OPD", "amrsn") == {"location": "OPD"}
+    assert column_keys("MSSA Total", "amrsn") == {"organism": "", "location": "Total"}   # MSSA is never keyed

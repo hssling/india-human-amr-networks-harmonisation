@@ -69,6 +69,13 @@ def parse_narsnet(cell: str) -> dict:
         return out
     spaced = re.sub(r"\s+", " ", cell).strip()
     c = NARSNET_COUNTS.match(spaced)
+    if c and c.group(4) and len(c.group(4)) > 2:
+        # no report prints a percentage to more than two decimals: 'N %R <long decimal>' is the 'N %R CI' layout with
+        # a misprinted CI (NARS-Net 2025 Table 9, blood), not 'N resistant %R'
+        n, pct = c.group(1), c.group(2)
+        out.update(status="value", n_tested=int(n.replace(",", "")), pct_r_printed=float(pct),
+                   pct_decimals=len(pct.split(".")[1]) if "." in pct else 0, flag=f"CI misprinted ({c.group(3)})")
+        return out
     if c:
         n, k, pct, dec = c.groups()
         n, k = int(n.replace(",", "")), int(k.replace(",", ""))

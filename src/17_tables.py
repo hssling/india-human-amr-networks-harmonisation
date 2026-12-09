@@ -11,11 +11,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pandas as pd  # noqa: E402
 
 from hnet import REPO_ROOT  # noqa: E402
+from hnet.crosswalk import is_stated  # noqa: E402
 
 OUT = REPO_ROOT / "outputs" / "tables"
 LABEL = {"governance": "Governance", "sites_number": "Sites", "level_of_care": "Level of care",
          "public_private": "Public/private sector", "specimen_groups": "Specimen groups",
-         "location_strata": "Patient location strata", "breakpoint_standard": "Breakpoint standard and edition",
+         "location_strata": "Patient location strata", "breakpoint_standard": "Breakpoint standard and edition (whole report)",
          "metric_published": "Metric published", "intermediate_handling": "Intermediate/SDD handling",
          "deduplication": "Deduplication rule", "denominators": "Denominators", "confidence_intervals":
          "Confidence intervals", "data_system": "Data system", "data_availability": "Data beyond the PDF report",
@@ -32,7 +33,8 @@ def main() -> int:
         for dim in LABEL:
             r = d[(d["source_id"] == sid) & (d["dimension"] == dim)]
             v = r.iloc[0] if len(r) else None
-            stated = rep[(rep["dimension"] == dim) & (rep["value"] != "not stated")]["source_id"].nunique()
+            sub = rep[rep["dimension"] == dim]
+            stated = sub[sub["value"].map(lambda x: is_stated(dim, x))]["source_id"].nunique()
             rows.append({"dimension": LABEL[dim], "network": net, "value_2024": v["value"] if v is not None else "",
                          "page_2024": v["pdf_page"] if v is not None else "",
                          "reports_stating": f"{stated}/{rep['source_id'].nunique()}"})

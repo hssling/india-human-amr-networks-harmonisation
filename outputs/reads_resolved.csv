@@ -1,4 +1,518 @@
 source_id,pdf_page,table_no,antibiotic,column,script,image_read,kind,final_raw,resolution
+amrsn2018,43,4.1,amikacin,icu,,186/1220 (15.2),missing_in_script,186/1220 (15.2),image: table misread by script
+amrsn2018,43,4.1,amikacin,opd,,212/479 (44.3),missing_in_script,212/479 (44.3),image: table misread by script
+amrsn2018,43,4.1,amikacin,total,,869/3768 (23.1),missing_in_script,869/3768 (23.1),image: table misread by script
+amrsn2018,43,4.1,amikacin,ward,,471/2069 (22.8),missing_in_script,471/2069 (22.8),image: table misread by script
+amrsn2018,43,4.1,cefepime,icu,,116/1434 (8.1),missing_in_script,116/1434 (8.1),image: table misread by script
+amrsn2018,43,4.1,cefepime,opd,,160/557 (28.7),missing_in_script,160/557 (28.7),image: table misread by script
+amrsn2018,43,4.1,cefepime,total,,581/4417 (13.2),missing_in_script,581/4417 (13.2),image: table misread by script
+amrsn2018,43,4.1,cefepime,ward,,305/2426 (12.6),missing_in_script,305/2426 (12.6),image: table misread by script
+amrsn2018,43,4.1,ceftazidime,icu,,122/1362 (9),missing_in_script,122/1362 (9),image: table misread by script
+amrsn2018,43,4.1,ceftazidime,opd,,140/500 (28),missing_in_script,140/500 (28),image: table misread by script
+amrsn2018,43,4.1,ceftazidime,total,,568/4124 (13.8),missing_in_script,568/4124 (13.8),image: table misread by script
+amrsn2018,43,4.1,ceftazidime,ward,,306/2262 (13.5),missing_in_script,306/2262 (13.5),image: table misread by script
+amrsn2018,43,4.1,colistin,icu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.1,colistin,opd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.1,colistin,total,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.1,colistin,ward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.1,imipenem,icu,,151/1451 (10.4),missing_in_script,151/1451 (10.4),image: table misread by script
+amrsn2018,43,4.1,imipenem,opd,,195/564 (34.6),missing_in_script,195/564 (34.6),image: table misread by script
+amrsn2018,43,4.1,imipenem,total,,809/4476 (18.1),missing_in_script,809/4476 (18.1),image: table misread by script
+amrsn2018,43,4.1,imipenem,ward,,463/2461 (18.8),missing_in_script,463/2461 (18.8),image: table misread by script
+amrsn2018,43,4.1,levofloxacin,icu,,200/1322 (15.1),missing_in_script,200/1322 (15.1),image: table misread by script
+amrsn2018,43,4.1,levofloxacin,opd,,183/506 (36.2),missing_in_script,183/506 (36.2),image: table misread by script
+amrsn2018,43,4.1,levofloxacin,total,,951/4007 (23.7),missing_in_script,951/4007 (23.7),image: table misread by script
+amrsn2018,43,4.1,levofloxacin,ward,,568/2179 (26.1),missing_in_script,568/2179 (26.1),image: table misread by script
+amrsn2018,43,4.1,meropenem,icu,,174/1358 (12.8),missing_in_script,174/1358 (12.8),image: table misread by script
+amrsn2018,43,4.1,meropenem,opd,,202/543 (37.2),missing_in_script,202/543 (37.2),image: table misread by script
+amrsn2018,43,4.1,meropenem,total,,943/4137 (22.8),missing_in_script,943/4137 (22.8),image: table misread by script
+amrsn2018,43,4.1,meropenem,ward,,567/2236 (25.4),missing_in_script,567/2236 (25.4),image: table misread by script
+amrsn2018,43,4.1,minocycline,icu,,729/1235 (59),missing_in_script,729/1235 (59),image: table misread by script
+amrsn2018,43,4.1,minocycline,opd,,312/459 (68),missing_in_script,312/459 (68),image: table misread by script
+amrsn2018,43,4.1,minocycline,total,,2371/3693 (64.2),missing_in_script,2371/3693 (64.2),image: table misread by script
+amrsn2018,43,4.1,minocycline,ward,,1330/1999 (66.5),missing_in_script,1330/1999 (66.5),image: table misread by script
+amrsn2018,43,4.1,piperacillin-tazobactam,icu,,145/1444 (10),missing_in_script,145/1444 (10),image: table misread by script
+amrsn2018,43,4.1,piperacillin-tazobactam,opd,,191/565 (33.8),missing_in_script,191/565 (33.8),image: table misread by script
+amrsn2018,43,4.1,piperacillin-tazobactam,total,,753/4452 (16.9),missing_in_script,753/4452 (16.9),image: table misread by script
+amrsn2018,43,4.1,piperacillin-tazobactam,ward,,417/2443 (17.1),missing_in_script,417/2443 (17.1),image: table misread by script
+amrsn2018,43,4.2,amikacin,blood,,166/589 (28.2),missing_in_script,166/589 (28.2),image: table misread by script
+amrsn2018,43,4.2,amikacin,csf,,12/40 (30),missing_in_script,12/40 (30),image: table misread by script
+amrsn2018,43,4.2,amikacin,deepinfection,,77/367 (21),missing_in_script,77/367 (21),image: table misread by script
+amrsn2018,43,4.2,amikacin,lrt,,238/1363 (17.5),missing_in_script,238/1363 (17.5),image: table misread by script
+amrsn2018,43,4.2,amikacin,superficialinfection,,226/967 (23.4),missing_in_script,226/967 (23.4),image: table misread by script
+amrsn2018,43,4.2,amikacin,urine,,56/112 (50),missing_in_script,56/112 (50),image: table misread by script
+amrsn2018,43,4.2,cefepime,blood,,122/671 (18.2),missing_in_script,122/671 (18.2),image: table misread by script
+amrsn2018,43,4.2,cefepime,csf,,10/49 (20.4),missing_in_script,10/49 (20.4),image: table misread by script
+amrsn2018,43,4.2,cefepime,deepinfection,,46/375 (12.3),missing_in_script,46/375 (12.3),image: table misread by script
+amrsn2018,43,4.2,cefepime,lrt,,150/1751 (8.6),missing_in_script,150/1751 (8.6),image: table misread by script
+amrsn2018,43,4.2,cefepime,superficialinfection,,143/1085 (13.2),missing_in_script,143/1085 (13.2),image: table misread by script
+amrsn2018,43,4.2,cefepime,urine,,48/118 (40.7),missing_in_script,48/118 (40.7),image: table misread by script
+amrsn2018,43,4.2,ceftazidime,blood,,114/646 (17.6),missing_in_script,114/646 (17.6),image: table misread by script
+amrsn2018,43,4.2,ceftazidime,csf,,4/41 (9.8),missing_in_script,4/41 (9.8),image: table misread by script
+amrsn2018,43,4.2,ceftazidime,deepinfection,,43/372 (11.6),missing_in_script,43/372 (11.6),image: table misread by script
+amrsn2018,43,4.2,ceftazidime,lrt,,158/1599 (9.9),missing_in_script,158/1599 (9.9),image: table misread by script
+amrsn2018,43,4.2,ceftazidime,superficialinfection,,145/1022 (14.2),missing_in_script,145/1022 (14.2),image: table misread by script
+amrsn2018,43,4.2,ceftazidime,urine,,45/107 (42.1),missing_in_script,45/107 (42.1),image: table misread by script
+amrsn2018,43,4.2,colistin,blood,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.2,colistin,csf,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.2,colistin,deepinfection,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.2,colistin,lrt,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.2,colistin,superficialinfection,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.2,colistin,urine,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,43,4.2,imipenem,blood,,171/688 (24.9),missing_in_script,171/688 (24.9),image: table misread by script
+amrsn2018,43,4.2,imipenem,csf,,12/49 (24.5),missing_in_script,12/49 (24.5),image: table misread by script
+amrsn2018,43,4.2,imipenem,deepinfection,,60/379 (15.8),missing_in_script,60/379 (15.8),image: table misread by script
+amrsn2018,43,4.2,imipenem,lrt,,189/1763 (10.7),missing_in_script,189/1763 (10.7),image: table misread by script
+amrsn2018,43,4.2,imipenem,superficialinfection,,236/1093 (21.6),missing_in_script,236/1093 (21.6),image: table misread by script
+amrsn2018,43,4.2,imipenem,urine,,62/119 (52.1),missing_in_script,62/119 (52.1),image: table misread by script
+amrsn2018,43,4.2,levofloxacin,blood,,175/602 (29.1),missing_in_script,175/602 (29.1),image: table misread by script
+amrsn2018,43,4.2,levofloxacin,csf,,12/45 (26.7),missing_in_script,12/45 (26.7),image: table misread by script
+amrsn2018,43,4.2,levofloxacin,deepinfection,,98/349 (28.1),missing_in_script,98/349 (28.1),image: table misread by script
+amrsn2018,43,4.2,levofloxacin,lrt,,231/1642 (14.1),missing_in_script,231/1642 (14.1),image: table misread by script
+amrsn2018,43,4.2,levofloxacin,superficialinfection,,298/939 (31.7),missing_in_script,298/939 (31.7),image: table misread by script
+amrsn2018,43,4.2,levofloxacin,urine,,53/109 (48.6),missing_in_script,53/109 (48.6),image: table misread by script
+amrsn2018,43,4.2,meropenem,blood,,176/592 (29.7),missing_in_script,176/592 (29.7),image: table misread by script
+amrsn2018,43,4.2,meropenem,csf,,12/45 (26.7),missing_in_script,12/45 (26.7),image: table misread by script
+amrsn2018,43,4.2,meropenem,deepinfection,,65/370 (17.6),missing_in_script,65/370 (17.6),image: table misread by script
+amrsn2018,43,4.2,meropenem,lrt,,240/1647 (14.6),missing_in_script,240/1647 (14.6),image: table misread by script
+amrsn2018,43,4.2,meropenem,superficialinfection,,286/991 (28.9),missing_in_script,286/991 (28.9),image: table misread by script
+amrsn2018,43,4.2,meropenem,urine,,68/119 (57.1),missing_in_script,68/119 (57.1),image: table misread by script
+amrsn2018,43,4.2,minocycline,blood,,350/576 (60.8),missing_in_script,350/576 (60.8),image: table misread by script
+amrsn2018,43,4.2,minocycline,csf,,14/23 (60.9),missing_in_script,14/23 (60.9),image: table misread by script
+amrsn2018,43,4.2,minocycline,deepinfection,,277/360 (76.9),missing_in_script,277/360 (76.9),image: table misread by script
+amrsn2018,43,4.2,minocycline,lrt,,839/1480 (56.7),missing_in_script,839/1480 (56.7),image: table misread by script
+amrsn2018,43,4.2,minocycline,superficialinfection,,679/906 (74.9),missing_in_script,679/906 (74.9),image: table misread by script
+amrsn2018,43,4.2,minocycline,urine,,45/65 (69.2),missing_in_script,45/65 (69.2),image: table misread by script
+amrsn2018,43,4.2,piperacillin-tazobactam,blood,,161/678 (23.7),missing_in_script,161/678 (23.7),image: table misread by script
+amrsn2018,43,4.2,piperacillin-tazobactam,csf,,12/49 (24.5),missing_in_script,12/49 (24.5),image: table misread by script
+amrsn2018,43,4.2,piperacillin-tazobactam,deepinfection,,58/379 (15.3),missing_in_script,58/379 (15.3),image: table misread by script
+amrsn2018,43,4.2,piperacillin-tazobactam,lrt,,182/1748 (10.4),missing_in_script,182/1748 (10.4),image: table misread by script
+amrsn2018,43,4.2,piperacillin-tazobactam,superficialinfection,,196/1097 (17.9),missing_in_script,196/1097 (17.9),image: table misread by script
+amrsn2018,43,4.2,piperacillin-tazobactam,urine,,65/120 (54.2),missing_in_script,65/120 (54.2),image: table misread by script
+amrsn2018,47,4.5,amikacin,blood,,458/737 (62.1),missing_in_script,458/737 (62.1),image: table misread by script
+amrsn2018,47,4.5,amikacin,csf,,18/42 (42.9),missing_in_script,18/42 (42.9),image: table misread by script
+amrsn2018,47,4.5,amikacin,deepinfection,,363/525 (69.1),missing_in_script,363/525 (69.1),image: table misread by script
+amrsn2018,47,4.5,amikacin,lrt,,2219/2860 (77.6),missing_in_script,2219/2860 (77.6),image: table misread by script
+amrsn2018,47,4.5,amikacin,superficialinfection,,1697/2544 (66.7),missing_in_script,1697/2544 (66.7),image: table misread by script
+amrsn2018,47,4.5,amikacin,urine,,450/884 (50.9),missing_in_script,450/884 (50.9),image: table misread by script
+amrsn2018,47,4.5,cefepime,blood,,440/690 (63.8),missing_in_script,440/690 (63.8),image: table misread by script
+amrsn2018,47,4.5,cefepime,csf,,15/47 (31.9),missing_in_script,15/47 (31.9),image: table misread by script
+amrsn2018,47,4.5,cefepime,deepinfection,,315/492 (64),missing_in_script,315/492 (64),image: table misread by script
+amrsn2018,47,4.5,cefepime,lrt,,1985/2754 (72.1),missing_in_script,1985/2754 (72.1),image: table misread by script
+amrsn2018,47,4.5,cefepime,superficialinfection,,1429/2386 (59.9),missing_in_script,1429/2386 (59.9),image: table misread by script
+amrsn2018,47,4.5,cefepime,urine,,357/824 (43.3),missing_in_script,357/824 (43.3),image: table misread by script
+amrsn2018,47,4.5,ceftazidime,blood,,512/737 (69.5),missing_in_script,512/737 (69.5),image: table misread by script
+amrsn2018,47,4.5,ceftazidime,csf,,16/47 (34),missing_in_script,16/47 (34),image: table misread by script
+amrsn2018,47,4.5,ceftazidime,deepinfection,,362/529 (68.4),missing_in_script,362/529 (68.4),image: table misread by script
+amrsn2018,47,4.5,ceftazidime,lrt,,2070/2829 (73.2),missing_in_script,2070/2829 (73.2),image: table misread by script
+amrsn2018,47,4.5,ceftazidime,superficialinfection,,1550/2483 (62.4),missing_in_script,1550/2483 (62.4),image: table misread by script
+amrsn2018,47,4.5,ceftazidime,urine,,370/821 (45.1),missing_in_script,370/821 (45.1),image: table misread by script
+amrsn2018,47,4.5,ciprofloxacin,blood,,397/704 (56.4),missing_in_script,397/704 (56.4),image: table misread by script
+amrsn2018,47,4.5,ciprofloxacin,csf,,14/45 (31.1),missing_in_script,14/45 (31.1),image: table misread by script
+amrsn2018,47,4.5,ciprofloxacin,deepinfection,,299/498 (60),missing_in_script,299/498 (60),image: table misread by script
+amrsn2018,47,4.5,ciprofloxacin,lrt,,1738/2567 (67.7),missing_in_script,1738/2567 (67.7),image: table misread by script
+amrsn2018,47,4.5,ciprofloxacin,superficialinfection,,1373/2308 (59.5),missing_in_script,1373/2308 (59.5),image: table misread by script
+amrsn2018,47,4.5,ciprofloxacin,urine,,351/856 (41),missing_in_script,351/856 (41),image: table misread by script
+amrsn2018,47,4.5,colistin,blood,,69/77 (89.6),missing_in_script,69/77 (89.6),image: table misread by script
+amrsn2018,47,4.5,colistin,csf,,*3/3 (-),missing_in_script,*3/3 (-),image: table misread by script
+amrsn2018,47,4.5,colistin,deepinfection,,35/36 (97.2),missing_in_script,35/36 (97.2),image: table misread by script
+amrsn2018,47,4.5,colistin,lrt,,280/304 (92.1),missing_in_script,280/304 (92.1),image: table misread by script
+amrsn2018,47,4.5,colistin,superficialinfection,,237/275 (86.2),missing_in_script,237/275 (86.2),image: table misread by script
+amrsn2018,47,4.5,colistin,urine,,122/132 (92.4),missing_in_script,122/132 (92.4),image: table misread by script
+amrsn2018,47,4.5,gentamicin,blood,,346/578 (59.9),missing_in_script,346/578 (59.9),image: table misread by script
+amrsn2018,47,4.5,gentamicin,csf,,17/39 (43.6),missing_in_script,17/39 (43.6),image: table misread by script
+amrsn2018,47,4.5,gentamicin,deepinfection,,248/398 (62.3),missing_in_script,248/398 (62.3),image: table misread by script
+amrsn2018,47,4.5,gentamicin,lrt,,1277/1798 (71),missing_in_script,1277/1798 (71),image: table misread by script
+amrsn2018,47,4.5,gentamicin,superficialinfection,,1233/1960 (62.9),missing_in_script,1233/1960 (62.9),image: table misread by script
+amrsn2018,47,4.5,gentamicin,urine,,358/793 (45.1),missing_in_script,358/793 (45.1),image: table misread by script
+amrsn2018,47,4.5,imipenem,blood,,484/695 (69.6),missing_in_script,484/695 (69.6),image: table misread by script
+amrsn2018,47,4.5,imipenem,csf,,20/42 (47.6),missing_in_script,20/42 (47.6),image: table misread by script
+amrsn2018,47,4.5,imipenem,deepinfection,,364/522 (69.7),missing_in_script,364/522 (69.7),image: table misread by script
+amrsn2018,47,4.5,imipenem,lrt,,1831/2573 (71.2),missing_in_script,1831/2573 (71.2),image: table misread by script
+amrsn2018,47,4.5,imipenem,superficialinfection,,1715/2526 (67.9),missing_in_script,1715/2526 (67.9),image: table misread by script
+amrsn2018,47,4.5,imipenem,urine,,439/872 (50.3),missing_in_script,439/872 (50.3),image: table misread by script
+amrsn2018,47,4.5,levofloxacin,blood,,379/665 (57),missing_in_script,379/665 (57),image: table misread by script
+amrsn2018,47,4.5,levofloxacin,csf,,15/47 (31.9),missing_in_script,15/47 (31.9),image: table misread by script
+amrsn2018,47,4.5,levofloxacin,deepinfection,,284/469 (60.6),missing_in_script,284/469 (60.6),image: table misread by script
+amrsn2018,47,4.5,levofloxacin,lrt,,1904/2753 (69.2),missing_in_script,1904/2753 (69.2),image: table misread by script
+amrsn2018,47,4.5,levofloxacin,superficialinfection,,1319/2402 (54.9),missing_in_script,1319/2402 (54.9),image: table misread by script
+amrsn2018,47,4.5,levofloxacin,urine,,287/783 (36.7),missing_in_script,287/783 (36.7),image: table misread by script
+amrsn2018,47,4.5,meropenem,blood,,503/698 (72.1),missing_in_script,503/698 (72.1),image: table misread by script
+amrsn2018,47,4.5,meropenem,csf,,19/46 (41.3),missing_in_script,19/46 (41.3),image: table misread by script
+amrsn2018,47,4.5,meropenem,deepinfection,,376/518 (72.6),missing_in_script,376/518 (72.6),image: table misread by script
+amrsn2018,47,4.5,meropenem,lrt,,1870/2610 (71.6),missing_in_script,1870/2610 (71.6),image: table misread by script
+amrsn2018,47,4.5,meropenem,superficialinfection,,1683/2395 (70.3),missing_in_script,1683/2395 (70.3),image: table misread by script
+amrsn2018,47,4.5,meropenem,urine,,437/881 (49.6),missing_in_script,437/881 (49.6),image: table misread by script
+amrsn2018,47,4.5,piperacillin-tazobactam,blood,,517/722 (71.6),missing_in_script,517/722 (71.6),image: table misread by script
+amrsn2018,47,4.5,piperacillin-tazobactam,csf,,18/47 (38.3),missing_in_script,18/47 (38.3),image: table misread by script
+amrsn2018,47,4.5,piperacillin-tazobactam,deepinfection,,379/517 (73.3),missing_in_script,379/517 (73.3),image: table misread by script
+amrsn2018,47,4.5,piperacillin-tazobactam,lrt,,2074/2780 (74.6),missing_in_script,2074/2780 (74.6),image: table misread by script
+amrsn2018,47,4.5,piperacillin-tazobactam,superficialinfection,,1722/2450 (70.3),missing_in_script,1722/2450 (70.3),image: table misread by script
+amrsn2018,47,4.5,piperacillin-tazobactam,urine,,475/864 (55),missing_in_script,475/864 (55),image: table misread by script
+amrsn2018,47,4.5,tobramycin,blood,,284/481 (59),missing_in_script,284/481 (59),image: table misread by script
+amrsn2018,47,4.5,tobramycin,csf,,15/35 (42.9),missing_in_script,15/35 (42.9),image: table misread by script
+amrsn2018,47,4.5,tobramycin,deepinfection,,247/345 (71.6),missing_in_script,247/345 (71.6),image: table misread by script
+amrsn2018,47,4.5,tobramycin,lrt,,1631/2033 (80.2),missing_in_script,1631/2033 (80.2),image: table misread by script
+amrsn2018,47,4.5,tobramycin,superficialinfection,,1119/1749 (64),missing_in_script,1119/1749 (64),image: table misread by script
+amrsn2018,47,4.5,tobramycin,urine,,168/388 (43.3),missing_in_script,168/388 (43.3),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,consicu,,90/460 (19.6),missing_in_script,90/460 (19.6),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,consopd,,282/806 (35),missing_in_script,282/806 (35),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,constotal,,930/3350 (27.8),missing_in_script,930/3350 (27.8),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,consward,,558/2084 (26.8),missing_in_script,558/2084 (26.8),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,mrsaicu,,1/224 (0.4),missing_in_script,1/224 (0.4),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,mrsaopd,,2/1063 (0.2),missing_in_script,2/1063 (0.2),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,mrsatotal,,3/2725 (0.1),missing_in_script,3/2725 (0.1),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,mrsaward,,0/1438 (0),missing_in_script,0/1438 (0),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,mssaicu,,322/322 (100),missing_in_script,322/322 (100),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,mssaopd,,2019/2019 (100),missing_in_script,2019/2019 (100),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,mssatotal,,4361/4361 (100),missing_in_script,4361/4361 (100),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,mssaward,,2020/2020 (100),missing_in_script,2020/2020 (100),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,s.aureusicu,,323/546 (59.2),missing_in_script,323/546 (59.2),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,s.aureusopd,,2021/3082 (65.6),missing_in_script,2021/3082 (65.6),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,s.aureustotal,,4364/7086 (61.6),missing_in_script,4364/7086 (61.6),image: table misread by script
+amrsn2018,74,6.2,cefoxitin,s.aureusward,,2020/3458 (58.4),missing_in_script,2020/3458 (58.4),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,consicu,,101/356 (28.4),missing_in_script,101/356 (28.4),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,consopd,,337/746 (45.2),missing_in_script,337/746 (45.2),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,constotal,,1040/2746 (37.9),missing_in_script,1040/2746 (37.9),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,consward,,602/1644 (36.6),missing_in_script,602/1644 (36.6),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,mrsaicu,,32/229 (14),missing_in_script,32/229 (14),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,mrsaopd,,89/1190 (7.5),missing_in_script,89/1190 (7.5),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,mrsatotal,,293/2881 (10.2),missing_in_script,293/2881 (10.2),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,mrsaward,,172/1462 (11.8),missing_in_script,172/1462 (11.8),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,mssaicu,,91/303 (30),missing_in_script,91/303 (30),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,mssaopd,,439/2045 (21.5),missing_in_script,439/2045 (21.5),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,mssatotal,,1050/4321 (24.3),missing_in_script,1050/4321 (24.3),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,mssaward,,520/1973 (26.4),missing_in_script,520/1973 (26.4),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,s.aureusicu,,124/535 (23.2),missing_in_script,124/535 (23.2),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,s.aureusopd,,530/3257 (16.3),missing_in_script,530/3257 (16.3),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,s.aureustotal,,1348/7253 (18.6),missing_in_script,1348/7253 (18.6),image: table misread by script
+amrsn2018,74,6.2,ciprofloxacin,s.aureusward,,694/3461 (20.1),missing_in_script,694/3461 (20.1),image: table misread by script
+amrsn2018,74,6.2,clindamycin,consicu,,227/510 (44.5),missing_in_script,227/510 (44.5),image: table misread by script
+amrsn2018,74,6.2,clindamycin,consopd,,536/871 (61.5),missing_in_script,536/871 (61.5),image: table misread by script
+amrsn2018,74,6.2,clindamycin,constotal,,1973/3658 (53.9),missing_in_script,1973/3658 (53.9),image: table misread by script
+amrsn2018,74,6.2,clindamycin,consward,,1210/2277 (53.1),missing_in_script,1210/2277 (53.1),image: table misread by script
+amrsn2018,74,6.2,clindamycin,mrsaicu,,128/242 (52.9),missing_in_script,128/242 (52.9),image: table misread by script
+amrsn2018,74,6.2,clindamycin,mrsaopd,,810/1226 (66.1),missing_in_script,810/1226 (66.1),image: table misread by script
+amrsn2018,74,6.2,clindamycin,mrsatotal,,1824/3019 (60.4),missing_in_script,1824/3019 (60.4),image: table misread by script
+amrsn2018,74,6.2,clindamycin,mrsaward,,886/1551 (57.1),missing_in_script,886/1551 (57.1),image: table misread by script
+amrsn2018,74,6.2,clindamycin,mssaicu,,281/317 (88.6),missing_in_script,281/317 (88.6),image: table misread by script
+amrsn2018,74,6.2,clindamycin,mssaopd,,1804/2097 (86),missing_in_script,1804/2097 (86),image: table misread by script
+amrsn2018,74,6.2,clindamycin,mssatotal,,3871/4513 (85.8),missing_in_script,3871/4513 (85.8),image: table misread by script
+amrsn2018,74,6.2,clindamycin,mssaward,,1786/2099 (85.1),missing_in_script,1786/2099 (85.1),image: table misread by script
+amrsn2018,74,6.2,clindamycin,s.aureusicu,,412/562 (73.3),missing_in_script,412/562 (73.3),image: table misread by script
+amrsn2018,74,6.2,clindamycin,s.aureusopd,,2627/3349 (78.4),missing_in_script,2627/3349 (78.4),image: table misread by script
+amrsn2018,74,6.2,clindamycin,s.aureustotal,,5726/7588 (75.5),missing_in_script,5726/7588 (75.5),image: table misread by script
+amrsn2018,74,6.2,clindamycin,s.aureusward,,2687/3677 (73.1),missing_in_script,2687/3677 (73.1),image: table misread by script
+amrsn2018,74,6.2,erythromycin,consicu,,74/425 (17.4),missing_in_script,74/425 (17.4),image: table misread by script
+amrsn2018,74,6.2,erythromycin,consopd,,203/771 (26.3),missing_in_script,203/771 (26.3),image: table misread by script
+amrsn2018,74,6.2,erythromycin,constotal,,687/3169 (21.7),missing_in_script,687/3169 (21.7),image: table misread by script
+amrsn2018,74,6.2,erythromycin,consward,,410/1973 (20.8),missing_in_script,410/1973 (20.8),image: table misread by script
+amrsn2018,74,6.2,erythromycin,mrsaicu,,47/235 (20),missing_in_script,47/235 (20),image: table misread by script
+amrsn2018,74,6.2,erythromycin,mrsaopd,,332/1163 (28.5),missing_in_script,332/1163 (28.5),image: table misread by script
+amrsn2018,74,6.2,erythromycin,mrsatotal,,735/2887 (25.5),missing_in_script,735/2887 (25.5),image: table misread by script
+amrsn2018,74,6.2,erythromycin,mrsaward,,356/1489 (23.9),missing_in_script,356/1489 (23.9),image: table misread by script
+amrsn2018,74,6.2,erythromycin,mssaicu,,190/313 (60.7),missing_in_script,190/313 (60.7),image: table misread by script
+amrsn2018,74,6.2,erythromycin,mssaopd,,1177/2042 (57.6),missing_in_script,1177/2042 (57.6),image: table misread by script
+amrsn2018,74,6.2,erythromycin,mssatotal,,2479/4342 (57.1),missing_in_script,2479/4342 (57.1),image: table misread by script
+amrsn2018,74,6.2,erythromycin,mssaward,,1112/1987 (56),missing_in_script,1112/1987 (56),image: table misread by script
+amrsn2018,74,6.2,erythromycin,s.aureusicu,,238/551 (43.2),missing_in_script,238/551 (43.2),image: table misread by script
+amrsn2018,74,6.2,erythromycin,s.aureusopd,,1515/3214 (47.1),missing_in_script,1515/3214 (47.1),image: table misread by script
+amrsn2018,74,6.2,erythromycin,s.aureustotal,,3226/7256 (44.5),missing_in_script,3226/7256 (44.5),image: table misread by script
+amrsn2018,74,6.2,erythromycin,s.aureusward,,1473/3491 (42.2),missing_in_script,1473/3491 (42.2),image: table misread by script
+amrsn2018,74,6.2,linezolid,consicu,,493/501 (98.4),missing_in_script,493/501 (98.4),image: table misread by script
+amrsn2018,74,6.2,linezolid,consopd,,849/864 (98.3),missing_in_script,849/864 (98.3),image: table misread by script
+amrsn2018,74,6.2,linezolid,constotal,,3513/3605 (97.4),missing_in_script,3513/3605 (97.4),image: table misread by script
+amrsn2018,74,6.2,linezolid,consward,,2171/2240 (96.9),missing_in_script,2171/2240 (96.9),image: table misread by script
+amrsn2018,74,6.2,linezolid,mrsaicu,,240/243 (98.8),missing_in_script,240/243 (98.8),image: table misread by script
+amrsn2018,74,6.2,linezolid,mrsaopd,,1196/1200 (99.7),missing_in_script,1196/1200 (99.7),image: table misread by script
+amrsn2018,74,6.2,linezolid,mrsatotal,,2909/2973 (97.8),missing_in_script,2909/2973 (97.8),image: table misread by script
+amrsn2018,74,6.2,linezolid,mrsaward,,1473/1530 (96.3),missing_in_script,1473/1530 (96.3),image: table misread by script
+amrsn2018,74,6.2,linezolid,mssaicu,,319/320 (99.7),missing_in_script,319/320 (99.7),image: table misread by script
+amrsn2018,74,6.2,linezolid,mssaopd,,2038/2043 (99.8),missing_in_script,2038/2043 (99.8),image: table misread by script
+amrsn2018,74,6.2,linezolid,mssatotal,,4355/4379 (99.5),missing_in_script,4355/4379 (99.5),image: table misread by script
+amrsn2018,74,6.2,linezolid,mssaward,,1998/2016 (99.1),missing_in_script,1998/2016 (99.1),image: table misread by script
+amrsn2018,74,6.2,linezolid,s.aureusicu,,561/565 (99.3),missing_in_script,561/565 (99.3),image: table misread by script
+amrsn2018,74,6.2,linezolid,s.aureusopd,,3256/3265 (99.7),missing_in_script,3256/3265 (99.7),image: table misread by script
+amrsn2018,74,6.2,linezolid,s.aureustotal,,7313/7402 (98.8),missing_in_script,7313/7402 (98.8),image: table misread by script
+amrsn2018,74,6.2,linezolid,s.aureusward,,3496/3572 (97.9),missing_in_script,3496/3572 (97.9),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,consicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,consopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,constotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,consward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,mrsaicu,,86/92 (93.5),missing_in_script,86/92 (93.5),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,mrsaopd,,506/516 (98.1),missing_in_script,506/516 (98.1),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,mrsatotal,,1193/1250 (95.4),missing_in_script,1193/1250 (95.4),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,mrsaward,,601/642 (93.6),missing_in_script,601/642 (93.6),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,mssaicu,,166/166 (100),missing_in_script,166/166 (100),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,mssaopd,,1087/1100 (98.8),missing_in_script,1087/1100 (98.8),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,mssatotal,,2367/2392 (99),missing_in_script,2367/2392 (99),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,mssaward,,1114/1126 (98.9),missing_in_script,1114/1126 (98.9),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,s.aureusicu,,253/259 (97.7),missing_in_script,253/259 (97.7),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,s.aureusopd,,1594/1617 (98.6),missing_in_script,1594/1617 (98.6),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,s.aureustotal,,3564/3646 (97.8),missing_in_script,3564/3646 (97.8),image: table misread by script
+amrsn2018,74,6.2,mupirocin high level,s.aureusward,,1717/1770 (97),missing_in_script,1717/1770 (97),image: table misread by script
+amrsn2018,74,6.2,oritavancin,consicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,consopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,constotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,consward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,mrsaicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,mrsaopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,mrsatotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,mrsaward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,mssaicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,mssaopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,mssatotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,mssaward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,s.aureusicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,s.aureusopd,,*0/1 (-),missing_in_script,*0/1 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,s.aureustotal,,*0/1 (-),missing_in_script,*0/1 (-),image: table misread by script
+amrsn2018,74,6.2,oritavancin,s.aureusward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oxacillin,consicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,oxacillin,consopd,,*7/8 (-),missing_in_script,*7/8 (-),image: table misread by script
+amrsn2018,74,6.2,oxacillin,constotal,,*11/12 (-),missing_in_script,*11/12 (-),image: table misread by script
+amrsn2018,74,6.2,oxacillin,consward,,*4/4 (-),missing_in_script,*4/4 (-),image: table misread by script
+amrsn2018,74,6.2,oxacillin,mrsaicu,,1/67 (1.5),missing_in_script,1/67 (1.5),image: table misread by script
+amrsn2018,74,6.2,oxacillin,mrsaopd,,5/438 (1.1),missing_in_script,5/438 (1.1),image: table misread by script
+amrsn2018,74,6.2,oxacillin,mrsatotal,,16/792 (2),missing_in_script,16/792 (2),image: table misread by script
+amrsn2018,74,6.2,oxacillin,mrsaward,,10/287 (3.5),missing_in_script,10/287 (3.5),image: table misread by script
+amrsn2018,74,6.2,oxacillin,mssaicu,,68/68 (100),missing_in_script,68/68 (100),image: table misread by script
+amrsn2018,74,6.2,oxacillin,mssaopd,,507/507 (100),missing_in_script,507/507 (100),image: table misread by script
+amrsn2018,74,6.2,oxacillin,mssatotal,,871/871 (100),missing_in_script,871/871 (100),image: table misread by script
+amrsn2018,74,6.2,oxacillin,mssaward,,296/296 (100),missing_in_script,296/296 (100),image: table misread by script
+amrsn2018,74,6.2,oxacillin,s.aureusicu,,69/135 (51.1),missing_in_script,69/135 (51.1),image: table misread by script
+amrsn2018,74,6.2,oxacillin,s.aureusopd,,512/945 (54.2),missing_in_script,512/945 (54.2),image: table misread by script
+amrsn2018,74,6.2,oxacillin,s.aureustotal,,887/1663 (53.3),missing_in_script,887/1663 (53.3),image: table misread by script
+amrsn2018,74,6.2,oxacillin,s.aureusward,,306/583 (52.5),missing_in_script,306/583 (52.5),image: table misread by script
+amrsn2018,74,6.2,penicillin,consicu,,14/236 (5.9),missing_in_script,14/236 (5.9),image: table misread by script
+amrsn2018,74,6.2,penicillin,consopd,,66/496 (13.3),missing_in_script,66/496 (13.3),image: table misread by script
+amrsn2018,74,6.2,penicillin,constotal,,171/1731 (9.9),missing_in_script,171/1731 (9.9),image: table misread by script
+amrsn2018,74,6.2,penicillin,consward,,91/999 (9.1),missing_in_script,91/999 (9.1),image: table misread by script
+amrsn2018,74,6.2,penicillin,mrsaicu,,2/131 (1.5),missing_in_script,2/131 (1.5),image: table misread by script
+amrsn2018,74,6.2,penicillin,mrsaopd,,8/688 (1.2),missing_in_script,8/688 (1.2),image: table misread by script
+amrsn2018,74,6.2,penicillin,mrsatotal,,24/1647 (1.5),missing_in_script,24/1647 (1.5),image: table misread by script
+amrsn2018,74,6.2,penicillin,mrsaward,,14/828 (1.7),missing_in_script,14/828 (1.7),image: table misread by script
+amrsn2018,74,6.2,penicillin,mssaicu,,17/118 (14.4),missing_in_script,17/118 (14.4),image: table misread by script
+amrsn2018,74,6.2,penicillin,mssaopd,,89/796 (11.2),missing_in_script,89/796 (11.2),image: table misread by script
+amrsn2018,74,6.2,penicillin,mssatotal,,176/1623 (10.8),missing_in_script,176/1623 (10.8),image: table misread by script
+amrsn2018,74,6.2,penicillin,mssaward,,70/709 (9.9),missing_in_script,70/709 (9.9),image: table misread by script
+amrsn2018,74,6.2,penicillin,s.aureusicu,,20/252 (7.9),missing_in_script,20/252 (7.9),image: table misread by script
+amrsn2018,74,6.2,penicillin,s.aureusopd,,98/1487 (6.6),missing_in_script,98/1487 (6.6),image: table misread by script
+amrsn2018,74,6.2,penicillin,s.aureustotal,,202/3285 (6.1),missing_in_script,202/3285 (6.1),image: table misread by script
+amrsn2018,74,6.2,penicillin,s.aureusward,,84/1546 (5.4),missing_in_script,84/1546 (5.4),image: table misread by script
+amrsn2018,74,6.2,tedizolid,consicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,consopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,constotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,consward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,mrsaicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,mrsaopd,,*1/1 (-),missing_in_script,*1/1 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,mrsatotal,,*1/1 (-),missing_in_script,*1/1 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,mrsaward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,mssaicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,mssaopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,mssatotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,mssaward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,s.aureusicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,s.aureusopd,,*1/1 (-),missing_in_script,*1/1 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,s.aureustotal,,*1/1 (-),missing_in_script,*1/1 (-),image: table misread by script
+amrsn2018,74,6.2,tedizolid,s.aureusward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,consicu,,351/368 (95.4),missing_in_script,351/368 (95.4),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,consopd,,647/676 (95.7),missing_in_script,647/676 (95.7),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,constotal,,2639/2797 (94.4),missing_in_script,2639/2797 (94.4),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,consward,,1641/1753 (93.6),missing_in_script,1641/1753 (93.6),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,mrsaicu,,202/214 (94.4),missing_in_script,202/214 (94.4),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,mrsaopd,,1107/1124 (98.5),missing_in_script,1107/1124 (98.5),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,mrsatotal,,2528/2629 (96.2),missing_in_script,2528/2629 (96.2),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,mrsaward,,1219/1291 (94.4),missing_in_script,1219/1291 (94.4),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,mssaicu,,227/228 (99.6),missing_in_script,227/228 (99.6),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,mssaopd,,1561/1580 (98.8),missing_in_script,1561/1580 (98.8),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,mssatotal,,3184/3219 (98.9),missing_in_script,3184/3219 (98.9),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,mssaward,,1396/1411 (98.9),missing_in_script,1396/1411 (98.9),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,s.aureusicu,,432/445 (97.1),missing_in_script,432/445 (97.1),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,s.aureusopd,,2692/2731 (98.6),missing_in_script,2692/2731 (98.6),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,s.aureustotal,,5763/5904 (97.6),missing_in_script,5763/5904 (97.6),image: table misread by script
+amrsn2018,74,6.2,teicoplanin,s.aureusward,,2639/2728 (96.7),missing_in_script,2639/2728 (96.7),image: table misread by script
+amrsn2018,74,6.2,telavancin,consicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,consopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,constotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,consward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,mrsaicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,mrsaopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,mrsatotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,mrsaward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,mssaicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,mssaopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,mssatotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,mssaward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,s.aureusicu,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,s.aureusopd,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,s.aureustotal,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,telavancin,s.aureusward,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,74,6.2,tetracycline,consicu,,269/330 (81.5),missing_in_script,269/330 (81.5),image: table misread by script
+amrsn2018,74,6.2,tetracycline,consopd,,603/742 (81.3),missing_in_script,603/742 (81.3),image: table misread by script
+amrsn2018,74,6.2,tetracycline,constotal,,2015/2522 (79.9),missing_in_script,2015/2522 (79.9),image: table misread by script
+amrsn2018,74,6.2,tetracycline,consward,,1143/1450 (78.8),missing_in_script,1143/1450 (78.8),image: table misread by script
+amrsn2018,74,6.2,tetracycline,mrsaicu,,169/210 (80.5),missing_in_script,169/210 (80.5),image: table misread by script
+amrsn2018,74,6.2,tetracycline,mrsaopd,,922/1047 (88.1),missing_in_script,922/1047 (88.1),image: table misread by script
+amrsn2018,74,6.2,tetracycline,mrsatotal,,2122/2526 (84),missing_in_script,2122/2526 (84),image: table misread by script
+amrsn2018,74,6.2,tetracycline,mrsaward,,1031/1269 (81.2),missing_in_script,1031/1269 (81.2),image: table misread by script
+amrsn2018,74,6.2,tetracycline,mssaicu,,263/273 (96.3),missing_in_script,263/273 (96.3),image: table misread by script
+amrsn2018,74,6.2,tetracycline,mssaopd,,1624/1746 (93),missing_in_script,1624/1746 (93),image: table misread by script
+amrsn2018,74,6.2,tetracycline,mssatotal,,3407/3698 (92.1),missing_in_script,3407/3698 (92.1),image: table misread by script
+amrsn2018,74,6.2,tetracycline,mssaward,,1520/1679 (90.5),missing_in_script,1520/1679 (90.5),image: table misread by script
+amrsn2018,74,6.2,tetracycline,s.aureusicu,,434/485 (89.5),missing_in_script,434/485 (89.5),image: table misread by script
+amrsn2018,74,6.2,tetracycline,s.aureusopd,,2568/2817 (91.2),missing_in_script,2568/2817 (91.2),image: table misread by script
+amrsn2018,74,6.2,tetracycline,s.aureustotal,,5577/6276 (88.9),missing_in_script,5577/6276 (88.9),image: table misread by script
+amrsn2018,74,6.2,tetracycline,s.aureusward,,2575/2974 (86.6),missing_in_script,2575/2974 (86.6),image: table misread by script
+amrsn2018,74,6.2,tigecycline,consicu,,43/44 (97.7),missing_in_script,43/44 (97.7),image: table misread by script
+amrsn2018,74,6.2,tigecycline,consopd,,150/151 (99.3),missing_in_script,150/151 (99.3),image: table misread by script
+amrsn2018,74,6.2,tigecycline,constotal,,292/298 (98),missing_in_script,292/298 (98),image: table misread by script
+amrsn2018,74,6.2,tigecycline,consward,,99/103 (96.1),missing_in_script,99/103 (96.1),image: table misread by script
+amrsn2018,74,6.2,tigecycline,mrsaicu,,41/43 (95.3),missing_in_script,41/43 (95.3),image: table misread by script
+amrsn2018,74,6.2,tigecycline,mrsaopd,,245/246 (99.6),missing_in_script,245/246 (99.6),image: table misread by script
+amrsn2018,74,6.2,tigecycline,mrsatotal,,428/434 (98.6),missing_in_script,428/434 (98.6),image: table misread by script
+amrsn2018,74,6.2,tigecycline,mrsaward,,142/145 (97.9),missing_in_script,142/145 (97.9),image: table misread by script
+amrsn2018,74,6.2,tigecycline,mssaicu,,47/47 (100),missing_in_script,47/47 (100),image: table misread by script
+amrsn2018,74,6.2,tigecycline,mssaopd,,377/377 (100),missing_in_script,377/377 (100),image: table misread by script
+amrsn2018,74,6.2,tigecycline,mssatotal,,603/603 (100),missing_in_script,603/603 (100),image: table misread by script
+amrsn2018,74,6.2,tigecycline,mssaward,,179/179 (100),missing_in_script,179/179 (100),image: table misread by script
+amrsn2018,74,6.2,tigecycline,s.aureusicu,,88/90 (97.8),missing_in_script,88/90 (97.8),image: table misread by script
+amrsn2018,74,6.2,tigecycline,s.aureusopd,,622/623 (99.8),missing_in_script,622/623 (99.8),image: table misread by script
+amrsn2018,74,6.2,tigecycline,s.aureustotal,,1031/1037 (99.4),missing_in_script,1031/1037 (99.4),image: table misread by script
+amrsn2018,74,6.2,tigecycline,s.aureusward,,321/324 (99.1),missing_in_script,321/324 (99.1),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,consicu,,208/459 (45.3),missing_in_script,208/459 (45.3),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,consopd,,404/839 (48.2),missing_in_script,404/839 (48.2),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,constotal,,1421/3161 (45),missing_in_script,1421/3161 (45),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,consward,,809/1863 (43.4),missing_in_script,809/1863 (43.4),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,mrsaicu,,129/221 (58.4),missing_in_script,129/221 (58.4),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,mrsaopd,,605/1082 (55.9),missing_in_script,605/1082 (55.9),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,mrsatotal,,1487/2661 (55.9),missing_in_script,1487/2661 (55.9),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,mrsaward,,753/1358 (55.4),missing_in_script,753/1358 (55.4),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,mssaicu,,219/312 (70.2),missing_in_script,219/312 (70.2),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,mssaopd,,1189/1837 (64.7),missing_in_script,1189/1837 (64.7),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,mssatotal,,2649/3985 (66.5),missing_in_script,2649/3985 (66.5),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,mssaward,,1241/1836 (67.6),missing_in_script,1241/1836 (67.6),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,s.aureusicu,,350/536 (65.3),missing_in_script,350/536 (65.3),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,s.aureusopd,,1808/2946 (61.4),missing_in_script,1808/2946 (61.4),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,s.aureustotal,,4165/6701 (62.2),missing_in_script,4165/6701 (62.2),image: table misread by script
+amrsn2018,74,6.2,trimethoprim-sulfamethoxazole,s.aureusward,,2007/3219 (62.3),missing_in_script,2007/3219 (62.3),image: table misread by script
+amrsn2018,74,6.2,vancomycin,consicu,,232/232 (100),missing_in_script,232/232 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,consopd,,429/429 (100),missing_in_script,429/429 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,constotal,,1478/1478 (100),missing_in_script,1478/1478 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,consward,,817/817 (100),missing_in_script,817/817 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,mrsaicu,,117/117 (100),missing_in_script,117/117 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,mrsaopd,,613/613 (100),missing_in_script,613/613 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,mrsatotal,,1346/1346 (100),missing_in_script,1346/1346 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,mrsaward,,616/616 (100),missing_in_script,616/616 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,mssaicu,,215/215 (100),missing_in_script,215/215 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,mssaopd,,1335 /1335 (100),missing_in_script,1335 /1335 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,mssatotal,,2749/2749 (100),missing_in_script,2749/2749 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,mssaward,,1199/1199 (100),missing_in_script,1199/1199 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,s.aureusicu,,333/333 (100),missing_in_script,333/333 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,s.aureusopd,,1953/1953 (100),missing_in_script,1953/1953 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,s.aureustotal,,4112 /4112 (100),missing_in_script,4112 /4112 (100),image: table misread by script
+amrsn2018,74,6.2,vancomycin,s.aureusward,,1826/1826 (100),missing_in_script,1826/1826 (100),image: table misread by script
+amrsn2018,85,6.12,ampicillin,allspecimens(excepturine)e.faecalis,,748/1071 (69.8),missing_in_script,748/1071 (69.8),image: table misread by script
+amrsn2018,85,6.12,ampicillin,allspecimens(excepturine)e.faecium,,149/775 (19.2),missing_in_script,149/775 (19.2),image: table misread by script
+amrsn2018,85,6.12,ampicillin,bloode.faecalis,,141/212 (66.5),missing_in_script,141/212 (66.5),image: table misread by script
+amrsn2018,85,6.12,ampicillin,bloode.faecium,,88/411 (21.4),missing_in_script,88/411 (21.4),image: table misread by script
+amrsn2018,85,6.12,ampicillin,csfe.faecalis,,*5/9 (-),missing_in_script,*5/9 (-),image: table misread by script
+amrsn2018,85,6.12,ampicillin,csfe.faecium,,*1/17 (-),missing_in_script,*1/17 (-),image: table misread by script
+amrsn2018,85,6.12,ampicillin,deepinfectione.faecalis,,165/213 (77.5),missing_in_script,165/213 (77.5),image: table misread by script
+amrsn2018,85,6.12,ampicillin,deepinfectione.faecium,,9/46 (19.6),missing_in_script,9/46 (19.6),image: table misread by script
+amrsn2018,85,6.12,ampicillin,superficialinfectione.faecalis,,319/452 (70.6),missing_in_script,319/452 (70.6),image: table misread by script
+amrsn2018,85,6.12,ampicillin,superficialinfectione.faecium,,35/185 (18.9),missing_in_script,35/185 (18.9),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,allspecimens(excepturine)e.faecalis,,558/1101 (50.7),missing_in_script,558/1101 (50.7),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,allspecimens(excepturine)e.faecium,,194/701 (27.7),missing_in_script,194/701 (27.7),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,bloode.faecalis,,91/194 (46.9),missing_in_script,91/194 (46.9),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,bloode.faecium,,74/294 (25.2),missing_in_script,74/294 (25.2),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,csfe.faecalis,,*4/9 (-),missing_in_script,*4/9 (-),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,csfe.faecium,,*0/18 (-),missing_in_script,*0/18 (-),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,deepinfectione.faecalis,,118/231 (51.1),missing_in_script,118/231 (51.1),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,deepinfectione.faecium,,27/61 (44.3),missing_in_script,27/61 (44.3),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,superficialinfectione.faecalis,,254/478 (53.1),missing_in_script,254/478 (53.1),image: table misread by script
+amrsn2018,85,6.12,gentamicin high-level,superficialinfectione.faecium,,58/206 (28.2),missing_in_script,58/206 (28.2),image: table misread by script
+amrsn2018,85,6.12,linezolid,allspecimens(excepturine)e.faecalis,,1085/1106 (98.1),missing_in_script,1085/1106 (98.1),image: table misread by script
+amrsn2018,85,6.12,linezolid,allspecimens(excepturine)e.faecium,,820/846 (96.9),missing_in_script,820/846 (96.9),image: table misread by script
+amrsn2018,85,6.12,linezolid,bloode.faecalis,,221/228 (96.9),missing_in_script,221/228 (96.9),image: table misread by script
+amrsn2018,85,6.12,linezolid,bloode.faecium,,429/441 (97.3),missing_in_script,429/441 (97.3),image: table misread by script
+amrsn2018,85,6.12,linezolid,csfe.faecalis,,*9/9 (-),missing_in_script,*9/9 (-),image: table misread by script
+amrsn2018,85,6.12,linezolid,csfe.faecium,,*18/18 (-),missing_in_script,*18/18 (-),image: table misread by script
+amrsn2018,85,6.12,linezolid,deepinfectione.faecalis,,222/223 (99.6),missing_in_script,222/223 (99.6),image: table misread by script
+amrsn2018,85,6.12,linezolid,deepinfectione.faecium,,54/54 (100),missing_in_script,54/54 (100),image: table misread by script
+amrsn2018,85,6.12,linezolid,superficialinfectione.faecalis,,465/470 (98.9),missing_in_script,465/470 (98.9),image: table misread by script
+amrsn2018,85,6.12,linezolid,superficialinfectione.faecium,,197/208 (94.7),missing_in_script,197/208 (94.7),image: table misread by script
+amrsn2018,85,6.12,oritavancin,allspecimens(excepturine)e.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,oritavancin,allspecimens(excepturine)e.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,oritavancin,bloode.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,oritavancin,bloode.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,oritavancin,csfe.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,oritavancin,csfe.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,oritavancin,deepinfectione.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,oritavancin,deepinfectione.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,oritavancin,superficialinfectione.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,oritavancin,superficialinfectione.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,allspecimens(excepturine)e.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,allspecimens(excepturine)e.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,bloode.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,bloode.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,csfe.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,csfe.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,deepinfectione.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,deepinfectione.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,superficialinfectione.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,tedizolid,superficialinfectione.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,allspecimens(excepturine)e.faecalis,,1097/1158 (94.7),missing_in_script,1097/1158 (94.7),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,allspecimens(excepturine)e.faecium,,673/879 (76.6),missing_in_script,673/879 (76.6),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,bloode.faecalis,,219/244 (89.8),missing_in_script,219/244 (89.8),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,bloode.faecium,,335/452 (74.1),missing_in_script,335/452 (74.1),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,csfe.faecalis,,*8/8 (-),missing_in_script,*8/8 (-),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,csfe.faecium,,*12/18 (-),missing_in_script,*12/18 (-),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,deepinfectione.faecalis,,231/234 (98.7),missing_in_script,231/234 (98.7),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,deepinfectione.faecium,,52/62 (83.9),missing_in_script,52/62 (83.9),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,superficialinfectione.faecalis,,460/480 (95.8),missing_in_script,460/480 (95.8),image: table misread by script
+amrsn2018,85,6.12,teicoplanin,superficialinfectione.faecium,,162/213 (76.1),missing_in_script,162/213 (76.1),image: table misread by script
+amrsn2018,85,6.12,telavancin,allspecimens(excepturine)e.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,telavancin,allspecimens(excepturine)e.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,telavancin,bloode.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,telavancin,bloode.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,telavancin,csfe.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,telavancin,csfe.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,telavancin,deepinfectione.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,telavancin,deepinfectione.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,telavancin,superficialinfectione.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,telavancin,superficialinfectione.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,85,6.12,vancomycin,allspecimens(excepturine)e.faecalis,,1113/1170 (95.1),missing_in_script,1113/1170 (95.1),image: table misread by script
+amrsn2018,85,6.12,vancomycin,allspecimens(excepturine)e.faecium,,669/880 (76),missing_in_script,669/880 (76),image: table misread by script
+amrsn2018,85,6.12,vancomycin,bloode.faecalis,,229/245 (93.5),missing_in_script,229/245 (93.5),image: table misread by script
+amrsn2018,85,6.12,vancomycin,bloode.faecium,,340/454 (74.9),missing_in_script,340/454 (74.9),image: table misread by script
+amrsn2018,85,6.12,vancomycin,csfe.faecalis,,*9/9 (-),missing_in_script,*9/9 (-),image: table misread by script
+amrsn2018,85,6.12,vancomycin,csfe.faecium,,*11/18 (-),missing_in_script,*11/18 (-),image: table misread by script
+amrsn2018,85,6.12,vancomycin,deepinfectione.faecalis,,232/236 (98.3),missing_in_script,232/236 (98.3),image: table misread by script
+amrsn2018,85,6.12,vancomycin,deepinfectione.faecium,,50/61 (82),missing_in_script,50/61 (82),image: table misread by script
+amrsn2018,85,6.12,vancomycin,superficialinfectione.faecalis,,462/485 (95.3),missing_in_script,462/485 (95.3),image: table misread by script
+amrsn2018,85,6.12,vancomycin,superficialinfectione.faecium,,156/213 (73.2),missing_in_script,156/213 (73.2),image: table misread by script
+amrsn2018,86,6.13,ampicillin,e.faecalis,,522/667 (78.3),missing_in_script,522/667 (78.3),image: table misread by script
+amrsn2018,86,6.13,ampicillin,e.faecium,,61/358 (17),missing_in_script,61/358 (17),image: table misread by script
+amrsn2018,86,6.13,ciprofloxacin,e.faecalis,,83/630 (13.2),missing_in_script,83/630 (13.2),image: table misread by script
+amrsn2018,86,6.13,ciprofloxacin,e.faecium,,25/425 (5.9),missing_in_script,25/425 (5.9),image: table misread by script
+amrsn2018,86,6.13,fosfomycin,e.faecalis,,468/535 (87.5),missing_in_script,468/535 (87.5),image: table misread by script
+amrsn2018,86,6.13,fosfomycin,e.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,86,6.13,gentamicin high-level,e.faecalis,,385/712 (54.1),missing_in_script,385/712 (54.1),image: table misread by script
+amrsn2018,86,6.13,gentamicin high-level,e.faecium,,148/453 (32.7),missing_in_script,148/453 (32.7),image: table misread by script
+amrsn2018,86,6.13,linezolid,e.faecalis,,669/679 (98.5),missing_in_script,669/679 (98.5),image: table misread by script
+amrsn2018,86,6.13,linezolid,e.faecium,,439/466 (94.2),missing_in_script,439/466 (94.2),image: table misread by script
+amrsn2018,86,6.13,nitrofurantoin,e.faecalis,,691/744 (92.9),missing_in_script,691/744 (92.9),image: table misread by script
+amrsn2018,86,6.13,nitrofurantoin,e.faecium,,256/476 (53.8),missing_in_script,256/476 (53.8),image: table misread by script
+amrsn2018,86,6.13,oritavancin,e.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,86,6.13,oritavancin,e.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,86,6.13,tedizolid,e.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,86,6.13,tedizolid,e.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,86,6.13,teicoplanin,e.faecalis,,710/728 (97.5),missing_in_script,710/728 (97.5),image: table misread by script
+amrsn2018,86,6.13,teicoplanin,e.faecium,,392/479 (81.8),missing_in_script,392/479 (81.8),image: table misread by script
+amrsn2018,86,6.13,telavancin,e.faecalis,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,86,6.13,telavancin,e.faecium,,*0/0 (-),missing_in_script,*0/0 (-),image: table misread by script
+amrsn2018,86,6.13,vancomycin,e.faecalis,,725/744 (97.4),missing_in_script,725/744 (97.4),image: table misread by script
+amrsn2018,86,6.13,vancomycin,e.faecium,,391/481 (81.3),missing_in_script,391/481 (81.3),image: table misread by script
 amrsn2019,68,4.5,amikacin,icu,1060/1844 (57.5),1060/1844 (57.5),match,1060/1844 (57.5),agreed
 amrsn2019,68,4.5,amikacin,opd,2941/3813 (77.1),2941/3813 (77.1),match,2941/3813 (77.1),agreed
 amrsn2019,68,4.5,amikacin,total,8283/12205 (67.9),8283/12205 (67.9),match,8283/12205 (67.9),agreed
@@ -2327,6 +2841,455 @@ amrsn2024,87,2.18,trimethoprim-sulfamethoxazole,year-2021,1258/3117 (40.4),1258/
 amrsn2024,87,2.18,trimethoprim-sulfamethoxazole,year-2022,1406 / 3427 (41),1406 / 3427 (41),match,1406 / 3427 (41),agreed
 amrsn2024,87,2.18,trimethoprim-sulfamethoxazole,year-2023,689 / 1722 (40.0),689 / 1722 (40.0),match,689 / 1722 (40.0),agreed
 amrsn2024,87,2.18,trimethoprim-sulfamethoxazole,year-2024,1537 / 3417 (45.0),1537 / 3417 (45.0),match,1537 / 3417 (45.0),agreed
+amrsn2025,106,2.17,amikacin,year-2017,3524/4081 (86.4),3524/4081 (86.4),match,3524/4081 (86.4),agreed
+amrsn2025,106,2.17,amikacin,year-2018,8018/9657 (83),8018/9657 (83),match,8018/9657 (83),agreed
+amrsn2025,106,2.17,amikacin,year-2019,13598/16448 (82.7),13598/16448 (82.7),match,13598/16448 (82.7),agreed
+amrsn2025,106,2.17,amikacin,year-2020,6834/8131 (84),6834/8131 (84),match,6834/8131 (84),agreed
+amrsn2025,106,2.17,amikacin,year-2021,8384/10043 (83.5),8384/10043 (83.5),match,8384/10043 (83.5),agreed
+amrsn2025,106,2.17,amikacin,year-2022,10058/11743 (85.7),10058/11743 (85.7),match,10058/11743 (85.7),agreed
+amrsn2025,106,2.17,amikacin,year-2023,4163/5858 (71.1),4163/5858 (71.1),match,4163/5858 (71.1),agreed
+amrsn2025,106,2.17,amikacin,year-2024,10221/13476 (75.8),10221/13476 (75.8),match,10221/13476 (75.8),agreed
+amrsn2025,106,2.17,amikacin,year-2025,10178 / 13627 (74.7),10178 / 13627 (74.7),match,10178 / 13627 (74.7),agreed
+amrsn2025,106,2.17,cefazolin,year-2017,448/1890 (23.7),448/1890 (23.7),match,448/1890 (23.7),agreed
+amrsn2025,106,2.17,cefazolin,year-2018,1472/5282 (27.9),1472/5282 (27.9),match,1472/5282 (27.9),agreed
+amrsn2025,106,2.17,cefazolin,year-2019,1442/6071 (23.8),1442/6071 (23.8),match,1442/6071 (23.8),agreed
+amrsn2025,106,2.17,cefazolin,year-2020,606/2720 (22.3),606/2720 (22.3),match,606/2720 (22.3),agreed
+amrsn2025,106,2.17,cefazolin,year-2021,661/3169 (20.9),661/3169 (20.9),match,661/3169 (20.9),agreed
+amrsn2025,106,2.17,cefazolin,year-2022,964/4794 (20.1),964/4794 (20.1),match,964/4794 (20.1),agreed
+amrsn2025,106,2.17,cefazolin,year-2023,255/2446 (10.4),255/2446 (10.4),match,255/2446 (10.4),agreed
+amrsn2025,106,2.17,cefazolin,year-2024,453/3727 (12.2),453/3727 (12.2),match,453/3727 (12.2),agreed
+amrsn2025,106,2.17,cefazolin,year-2025,351 / 3437 (10.2),351 / 3437 (10.2),match,351 / 3437 (10.2),agreed
+amrsn2025,106,2.17,cefotaxime,year-2017,976/3982 (24.5),976/3982 (24.5),match,976/3982 (24.5),agreed
+amrsn2025,106,2.17,cefotaxime,year-2018,2239/8981 (24.9),2239/8981 (24.9),match,2239/8981 (24.9),agreed
+amrsn2025,106,2.17,cefotaxime,year-2019,3553/14042 (25.3),3553/14042 (25.3),match,3553/14042 (25.3),agreed
+amrsn2025,106,2.17,cefotaxime,year-2020,1584/6664 (23.8),1584/6664 (23.8),match,1584/6664 (23.8),agreed
+amrsn2025,106,2.17,cefotaxime,year-2021,1933/7852 (24.6),1933/7852 (24.6),match,1933/7852 (24.6),agreed
+amrsn2025,106,2.17,cefotaxime,year-2022,3194/11123 (28.7),3194/11123 (28.7),match,3194/11123 (28.7),agreed
+amrsn2025,106,2.17,cefotaxime,year-2023,1253/5356 (23.4),1253/5356 (23.4),match,1253/5356 (23.4),agreed
+amrsn2025,106,2.17,cefotaxime,year-2024,1913/7422 (25.8),1913/7422 (25.8),match,1913/7422 (25.8),agreed
+amrsn2025,106,2.17,cefotaxime,year-2025,1905 / 9165 (20.8),1905 / 9165 (20.8),match,1905 / 9165 (20.8),agreed
+amrsn2025,106,2.17,ceftazidime,year-2017,*1/10 (-),*1/10 (-),match,*1/10 (-),agreed
+amrsn2025,106,2.17,ceftazidime,year-2018,*0/2 (-),*0/2 (-),match,*0/2 (-),agreed
+amrsn2025,106,2.17,ceftazidime,year-2019,*0/3 (-),*0/3 (-),match,*0/3 (-),agreed
+amrsn2025,106,2.17,ceftazidime,year-2020,*1/2 (-),*1/2 (-),match,*1/2 (-),agreed
+amrsn2025,106,2.17,ceftazidime,year-2021,*1/2 (-),*1/2 (-),match,*1/2 (-),agreed
+amrsn2025,106,2.17,ceftazidime,year-2022,701/3222 (21.8),701/3222 (21.8),match,701/3222 (21.8),agreed
+amrsn2025,106,2.17,ceftazidime,year-2023,727/3289 (22.1),727/3289 (22.1),match,727/3289 (22.1),agreed
+amrsn2025,106,2.17,ceftazidime,year-2024,1600/4722 (33.9),1600/4722 (33.9),match,1600/4722 (33.9),agreed
+amrsn2025,106,2.17,ceftazidime,year-2025,3012 / 7553 (39.9),3012 / 7553 (39.9),match,3012 / 7553 (39.9),agreed
+amrsn2025,106,2.17,ciprofloxacin,year-2017,952/3971 (24),952/3971 (24),match,952/3971 (24),agreed
+amrsn2025,106,2.17,ciprofloxacin,year-2018,2523/9069 (27.8),2523/9069 (27.8),match,2523/9069 (27.8),agreed
+amrsn2025,106,2.17,ciprofloxacin,year-2019,4176/15441 (27),4176/15441 (27),match,4176/15441 (27),agreed
+amrsn2025,106,2.17,ciprofloxacin,year-2020,2105/7364 (28.6),2105/7364 (28.6),match,2105/7364 (28.6),agreed
+amrsn2025,106,2.17,ciprofloxacin,year-2021,2514/8986 (28),2514/8986 (28),match,2514/8986 (28),agreed
+amrsn2025,106,2.17,ciprofloxacin,year-2022,2151/11680 (18.4),2151/11680 (18.4),match,2151/11680 (18.4),agreed
+amrsn2025,106,2.17,ciprofloxacin,year-2023,1050/5858 (17.9),1050/5858 (17.9),match,1050/5858 (17.9),agreed
+amrsn2025,106,2.17,ciprofloxacin,year-2024,3020/13476 (22.4),3020/13476 (22.4),match,3020/13476 (22.4),agreed
+amrsn2025,106,2.17,ciprofloxacin,year-2025,1983 / 13636 (14.5),1983 / 13636 (14.5),match,1983 / 13636 (14.5),agreed
+amrsn2025,106,2.17,ertapenem,year-2017,3216/3960 (81.2),3216/3960 (81.2),match,3216/3960 (81.2),agreed
+amrsn2025,106,2.17,ertapenem,year-2018,6518/9014 (72.3),6518/9014 (72.3),match,6518/9014 (72.3),agreed
+amrsn2025,106,2.17,ertapenem,year-2019,10265/13597 (75.5),10265/13597 (75.5),match,10265/13597 (75.5),agreed
+amrsn2025,106,2.17,ertapenem,year-2020,5133/6541 (78.5),5133/6541 (78.5),match,5133/6541 (78.5),agreed
+amrsn2025,106,2.17,ertapenem,year-2021,6156/7881 (78.1),6156/7881 (78.1),match,6156/7881 (78.1),agreed
+amrsn2025,106,2.17,ertapenem,year-2022,6997/9306 (75.2),6997/9306 (75.2),match,6997/9306 (75.2),agreed
+amrsn2025,106,2.17,ertapenem,year-2023,3639/4972 (73.2),3639/4972 (73.2),match,3639/4972 (73.2),agreed
+amrsn2025,106,2.17,ertapenem,year-2024,6975/9066 (76.9),6975/9066 (76.9),match,6975/9066 (76.9),agreed
+amrsn2025,106,2.17,ertapenem,year-2025,10048 / 13096 (76.7),10048 / 13096 (76.7),match,10048 / 13096 (76.7),agreed
+amrsn2025,106,2.17,fosfomycin,year-2017,678/825 (82.2),678/825 (82.2),match,678/825 (82.2),agreed
+amrsn2025,106,2.17,fosfomycin,year-2018,2739/3103 (88.3),2739/3103 (88.3),match,2739/3103 (88.3),agreed
+amrsn2025,106,2.17,fosfomycin,year-2019,7466/7657 (97.5),7466/7657 (97.5),match,7466/7657 (97.5),agreed
+amrsn2025,106,2.17,fosfomycin,year-2020,3599/3691 (97.5),3599/3691 (97.5),match,3599/3691 (97.5),agreed
+amrsn2025,106,2.17,fosfomycin,year-2021,4192/4319 (97.1),4192/4319 (97.1),match,4192/4319 (97.1),agreed
+amrsn2025,106,2.17,fosfomycin,year-2022,6862/7101 (96.6),6862/7101 (96.6),match,6862/7101 (96.6),agreed
+amrsn2025,106,2.17,fosfomycin,year-2023,3477/3711 (93.7),3477/3711 (93.7),match,3477/3711 (93.7),agreed
+amrsn2025,106,2.17,fosfomycin,year-2024,6288/6821 (92.2),6288/6821 (92.2),match,6288/6821 (92.2),agreed
+amrsn2025,106,2.17,fosfomycin,year-2025,11761 / 12188 (96.5),11761 / 12188 (96.5),match,11761 / 12188 (96.5),agreed
+amrsn2025,106,2.17,imipenem,year-2017,3533/3999 (88.3),3533/3999 (88.3),match,3533/3999 (88.3),agreed
+amrsn2025,106,2.17,imipenem,year-2018,7109/9655 (73.6),7109/9655 (73.6),match,7109/9655 (73.6),agreed
+amrsn2025,106,2.17,imipenem,year-2019,10630/14658 (72.5),10630/14658 (72.5),match,10630/14658 (72.5),agreed
+amrsn2025,106,2.17,imipenem,year-2020,6206/7785 (79.7),6206/7785 (79.7),match,6206/7785 (79.7),agreed
+amrsn2025,106,2.17,imipenem,year-2021,7398/9595 (77.1),7398/9595 (77.1),match,7398/9595 (77.1),agreed
+amrsn2025,106,2.17,imipenem,year-2022,9105/11577 (78.6),9105/11577 (78.6),match,9105/11577 (78.6),agreed
+amrsn2025,106,2.17,imipenem,year-2023,4055/5630 (72.0),4055/5630 (72.0),match,4055/5630 (72.0),agreed
+amrsn2025,106,2.17,imipenem,year-2024,5989/8708 (68.8),5989/8708 (68.8),match,5989/8708 (68.8),agreed
+amrsn2025,106,2.17,imipenem,year-2025,7876 / 11222 (70.2),7876 / 11222 (70.2),match,7876 / 11222 (70.2),agreed
+amrsn2025,106,2.17,levofloxacin,year-2017,675/2375 (28.4),675/2375 (28.4),match,675/2375 (28.4),agreed
+amrsn2025,106,2.17,levofloxacin,year-2018,1700/6440 (26.4),1700/6440 (26.4),match,1700/6440 (26.4),agreed
+amrsn2025,106,2.17,levofloxacin,year-2019,2166/8348 (25.9),2166/8348 (25.9),match,2166/8348 (25.9),agreed
+amrsn2025,106,2.17,levofloxacin,year-2020,945/3676 (25.7),945/3676 (25.7),match,945/3676 (25.7),agreed
+amrsn2025,106,2.17,levofloxacin,year-2021,1081/4408 (24.5),1081/4408 (24.5),match,1081/4408 (24.5),agreed
+amrsn2025,106,2.17,levofloxacin,year-2022,1192/5151 (23.1),1192/5151 (23.1),match,1192/5151 (23.1),agreed
+amrsn2025,106,2.17,levofloxacin,year-2023,517/2752 (18.8),517/2752 (18.8),match,517/2752 (18.8),agreed
+amrsn2025,106,2.17,levofloxacin,year-2024,951/4330 (22.0),951/4330 (22.0),match,951/4330 (22.0),agreed
+amrsn2025,106,2.17,levofloxacin,year-2025,1857 / 6565 (28.3),1857 / 6565 (28.3),match,1857 / 6565 (28.3),agreed
+amrsn2025,106,2.17,meropenem,year-2017,3234/4002 (80.8),3234/4002 (80.8),match,3234/4002 (80.8),agreed
+amrsn2025,106,2.17,meropenem,year-2018,6716/9222 (72.8),6716/9222 (72.8),match,6716/9222 (72.8),agreed
+amrsn2025,106,2.17,meropenem,year-2019,12608/15418 (81.8),12608/15418 (81.8),match,12608/15418 (81.8),agreed
+amrsn2025,106,2.17,meropenem,year-2020,6007/7279 (82.5),6007/7279 (82.5),match,6007/7279 (82.5),agreed
+amrsn2025,106,2.17,meropenem,year-2021,7443/9122 (81.6),7443/9122 (81.6),match,7443/9122 (81.6),agreed
+amrsn2025,106,2.17,meropenem,year-2022,9513/11564 (82.3),9513/11564 (82.3),match,9513/11564 (82.3),agreed
+amrsn2025,106,2.17,meropenem,year-2023,4526/5859 (77.2),4526/5859 (77.2),match,4526/5859 (77.2),agreed
+amrsn2025,106,2.17,meropenem,year-2024,7476/10241 (73),7476/10241 (73),match,7476/10241 (73),agreed
+amrsn2025,106,2.17,meropenem,year-2025,9619 / 12373 (77.7),9619 / 12373 (77.7),match,9619 / 12373 (77.7),agreed
+amrsn2025,106,2.17,nitrofurantoin,year-2017,3556/4025 (88.3),3556/4025 (88.3),match,3556/4025 (88.3),agreed
+amrsn2025,106,2.17,nitrofurantoin,year-2018,8389/9745 (86.1),8389/9745 (86.1),match,8389/9745 (86.1),agreed
+amrsn2025,106,2.17,nitrofurantoin,year-2019,13892/16727 (83.1),13892/16727 (83.1),match,13892/16727 (83.1),agreed
+amrsn2025,106,2.17,nitrofurantoin,year-2020,6572/7935 (82.8),6572/7935 (82.8),match,6572/7935 (82.8),agreed
+amrsn2025,106,2.17,nitrofurantoin,year-2021,7490/9064 (82.6),7490/9064 (82.6),match,7490/9064 (82.6),agreed
+amrsn2025,106,2.17,nitrofurantoin,year-2022,9282/10287 (90.2),9282/10287 (90.2),match,9282/10287 (90.2),agreed
+amrsn2025,106,2.17,nitrofurantoin,year-2023,4289/4999 (85.8),4289/4999 (85.8),match,4289/4999 (85.8),agreed
+amrsn2025,106,2.17,nitrofurantoin,year-2024,8981/11119 (80.8),8981/11119 (80.8),match,8981/11119 (80.8),agreed
+amrsn2025,106,2.17,nitrofurantoin,year-2025,9683 / 12239 (79.1),9683 / 12239 (79.1),match,9683 / 12239 (79.1),agreed
+amrsn2025,106,2.17,piperacillin-tazobactam,year-2017,2966/4024 (73.7),2966/4024 (73.7),match,2966/4024 (73.7),agreed
+amrsn2025,106,2.17,piperacillin-tazobactam,year-2018,6407/9586 (66.8),6407/9586 (66.8),match,6407/9586 (66.8),agreed
+amrsn2025,106,2.17,piperacillin-tazobactam,year-2019,10945/15900 (68.8),10945/15900 (68.8),match,10945/15900 (68.8),agreed
+amrsn2025,106,2.17,piperacillin-tazobactam,year-2020,5184/7660 (67.7),5184/7660 (67.7),match,5184/7660 (67.7),agreed
+amrsn2025,106,2.17,piperacillin-tazobactam,year-2021,6110/9648 (63.3),6110/9648 (63.3),match,6110/9648 (63.3),agreed
+amrsn2025,106,2.17,piperacillin-tazobactam,year-2022,6600/11723 (56.3),6600/11723 (56.3),match,6600/11723 (56.3),agreed
+amrsn2025,106,2.17,piperacillin-tazobactam,year-2023,3277/5845 (56.1),3277/5845 (56.1),match,3277/5845 (56.1),agreed
+amrsn2025,106,2.17,piperacillin-tazobactam,year-2024,5182/9269 (55.9),5182/9269 (55.9),match,5182/9269 (55.9),agreed
+amrsn2025,106,2.17,piperacillin-tazobactam,year-2025,7854 / 13575 (57.9),7854 / 13575 (57.9),match,7854 / 13575 (57.9),agreed
+amrsn2025,106,2.17,trimethoprim-sulfamethoxazole,year-2017,1396/3946 (35.4),1396/3946 (35.4),match,1396/3946 (35.4),agreed
+amrsn2025,106,2.17,trimethoprim-sulfamethoxazole,year-2018,3486/8807 (39.6),3486/8807 (39.6),match,3486/8807 (39.6),agreed
+amrsn2025,106,2.17,trimethoprim-sulfamethoxazole,year-2019,6569/15285 (43),6569/15285 (43),match,6569/15285 (43),agreed
+amrsn2025,106,2.17,trimethoprim-sulfamethoxazole,year-2020,2863/6656 (43),2863/6656 (43),match,2863/6656 (43),agreed
+amrsn2025,106,2.17,trimethoprim-sulfamethoxazole,year-2021,3621/8509 (42.6),3621/8509 (42.6),match,3621/8509 (42.6),agreed
+amrsn2025,106,2.17,trimethoprim-sulfamethoxazole,year-2022,4433/10383 (42.7),4433/10383 (42.7),match,4433/10383 (42.7),agreed
+amrsn2025,106,2.17,trimethoprim-sulfamethoxazole,year-2023,2334/4954 (47.1),2334/4954 (47.1),match,2334/4954 (47.1),agreed
+amrsn2025,106,2.17,trimethoprim-sulfamethoxazole,year-2024,4486/9094 (49.3),4486/9094 (49.3),match,4486/9094 (49.3),agreed
+amrsn2025,106,2.17,trimethoprim-sulfamethoxazole,year-2025,6126 / 12808 (47.8),6126 / 12808 (47.8),match,6126 / 12808 (47.8),agreed
+amrsn2025,108,2.18,amikacin,year-2017,758/1333 (56.9),758/1333 (56.9),match,758/1333 (56.9),agreed
+amrsn2025,108,2.18,amikacin,year-2018,1535/2555 (60.1),1535/2555 (60.1),match,1535/2555 (60.1),agreed
+amrsn2025,108,2.18,amikacin,year-2019,2924/4808 (60.8),2924/4808 (60.8),match,2924/4808 (60.8),agreed
+amrsn2025,108,2.18,amikacin,year-2020,1664/2823 (58.9),1664/2823 (58.9),match,1664/2823 (58.9),agreed
+amrsn2025,108,2.18,amikacin,year-2021,1970/3560 (55.3),1970/3560 (55.3),match,1970/3560 (55.3),agreed
+amrsn2025,108,2.18,amikacin,year-2022,2165/3808 (56.9),2165/3808 (56.9),match,2165/3808 (56.9),agreed
+amrsn2025,108,2.18,amikacin,year-2023,890/2006 (44.4),890/2006 (44.4),match,890/2006 (44.4),agreed
+amrsn2025,108,2.18,amikacin,year-2024,2435/4871 (50.0),2435/4871 (50.0),match,2435/4871 (50.0),agreed
+amrsn2025,108,2.18,amikacin,year-2025,2591/4956 (52.3),2591/4956 (52.3),match,2591/4956 (52.3),agreed
+amrsn2025,108,2.18,cefazolin,year-2017,141/531 (26.6),141/531 (26.6),match,141/531 (26.6),agreed
+amrsn2025,108,2.18,cefazolin,year-2018,371/1315 (28.2),371/1315 (28.2),match,371/1315 (28.2),agreed
+amrsn2025,108,2.18,cefazolin,year-2019,472/1756 (26.9),472/1756 (26.9),match,472/1756 (26.9),agreed
+amrsn2025,108,2.18,cefazolin,year-2020,184/893 (20.6),184/893 (20.6),match,184/893 (20.6),agreed
+amrsn2025,108,2.18,cefazolin,year-2021,1970/3560 (55.3),1970/3560 (55.3),match,1970/3560 (55.3),agreed
+amrsn2025,108,2.18,cefazolin,year-2022,347/1521 (22.8),347/1521 (22.8),match,347/1521 (22.8),agreed
+amrsn2025,108,2.18,cefazolin,year-2023,72/824 (8.7),72/824 (8.7),match,72/824 (8.7),agreed
+amrsn2025,108,2.18,cefazolin,year-2024,169/1283 (13.2),169/1283 (13.2),match,169/1283 (13.2),agreed
+amrsn2025,108,2.18,cefazolin,year-2025,332/1806 (18.4),332/1806 (18.4),match,332/1806 (18.4),agreed
+amrsn2025,108,2.18,cefotaxime,year-2017,353/1292 (27.3),353/1292 (27.3),match,353/1292 (27.3),agreed
+amrsn2025,108,2.18,cefotaxime,year-2018,646/2378 (27.2),646/2378 (27.2),match,646/2378 (27.2),agreed
+amrsn2025,108,2.18,cefotaxime,year-2019,1189/4080 (29.1),1189/4080 (29.1),match,1189/4080 (29.1),agreed
+amrsn2025,108,2.18,cefotaxime,year-2020,592/2250 (26.3),592/2250 (26.3),match,592/2250 (26.3),agreed
+amrsn2025,108,2.18,cefotaxime,year-2021,756/2653 (28.5),756/2653 (28.5),match,756/2653 (28.5),agreed
+amrsn2025,108,2.18,cefotaxime,year-2022,1017/3490 (29.1),1017/3490 (29.1),match,1017/3490 (29.1),agreed
+amrsn2025,108,2.18,cefotaxime,year-2023,390/1782 (21.9),390/1782 (21.9),match,390/1782 (21.9),agreed
+amrsn2025,108,2.18,cefotaxime,year-2024,799/2764 (28.9),799/2764 (28.9),match,799/2764 (28.9),agreed
+amrsn2025,108,2.18,cefotaxime,year-2025,853/3274 (26.1),853/3274 (26.1),match,853/3274 (26.1),agreed
+amrsn2025,108,2.18,ceftazidime,year-2017,*2/10 (-),*2/10 (-),match,*2/10 (-),agreed
+amrsn2025,108,2.18,ceftazidime,year-2018,*0/1 (-),*0/1 (-),match,*0/1 (-),agreed
+amrsn2025,108,2.18,ceftazidime,year-2019,*0/2 (-),*0/2 (-),match,*0/2 (-),agreed
+amrsn2025,108,2.18,ceftazidime,year-2020,*0/3 (-),*0/3 (-),match,*0/3 (-),agreed
+amrsn2025,108,2.18,ceftazidime,year-2021,*1/10 (-),*1/10 (-),match,*1/10 (-),agreed
+amrsn2025,108,2.18,ceftazidime,year-2022,281/1202 (23.4),281/1202 (23.4),match,281/1202 (23.4),agreed
+amrsn2025,108,2.18,ceftazidime,year-2023,214/1193 (17.9),214/1193 (17.9),match,214/1193 (17.9),agreed
+amrsn2025,108,2.18,ceftazidime,year-2024,468/1858 (25.2),468/1858 (25.2),match,468/1858 (25.2),agreed
+amrsn2025,108,2.18,ceftazidime,year-2025,1020/2778 (36.7),1020/2778 (36.7),match,1020/2778 (36.7),agreed
+amrsn2025,108,2.18,ciprofloxacin,year-2017,445/1327 (33.5),445/1327 (33.5),match,445/1327 (33.5),agreed
+amrsn2025,108,2.18,ciprofloxacin,year-2018,884/2364 (37.4),884/2364 (37.4),match,884/2364 (37.4),agreed
+amrsn2025,108,2.18,ciprofloxacin,year-2019,1766/4353 (40.6),1766/4353 (40.6),match,1766/4353 (40.6),agreed
+amrsn2025,108,2.18,ciprofloxacin,year-2020,991/2461 (40.3),991/2461 (40.3),match,991/2461 (40.3),agreed
+amrsn2025,108,2.18,ciprofloxacin,year-2021,1121/3047 (36.8),1121/3047 (36.8),match,1121/3047 (36.8),agreed
+amrsn2025,108,2.18,ciprofloxacin,year-2022,944/3787 (24.9),944/3787 (24.9),match,944/3787 (24.9),agreed
+amrsn2025,108,2.18,ciprofloxacin,year-2023,410/2005 (20.4),410/2005 (20.4),match,410/2005 (20.4),agreed
+amrsn2025,108,2.18,ciprofloxacin,year-2024,1363/4850 (28.1),1363/4850 (28.1),match,1363/4850 (28.1),agreed
+amrsn2025,108,2.18,ciprofloxacin,year-2025,1271/4957 (25.6),1271/4957 (25.6),match,1271/4957 (25.6),agreed
+amrsn2025,108,2.18,ertapenem,year-2017,714/1287 (55.5),714/1287 (55.5),match,714/1287 (55.5),agreed
+amrsn2025,108,2.18,ertapenem,year-2018,1270/2428 (52.3),1270/2428 (52.3),match,1270/2428 (52.3),agreed
+amrsn2025,108,2.18,ertapenem,year-2019,2293/4114 (55.7),2293/4114 (55.7),match,2293/4114 (55.7),agreed
+amrsn2025,108,2.18,ertapenem,year-2020,1228/2304 (53.3),1228/2304 (53.3),match,1228/2304 (53.3),agreed
+amrsn2025,108,2.18,ertapenem,year-2021,1447/2834 (51.1),1447/2834 (51.1),match,1447/2834 (51.1),agreed
+amrsn2025,108,2.18,ertapenem,year-2022,1504/3018 (49.8),1504/3018 (49.8),match,1504/3018 (49.8),agreed
+amrsn2025,108,2.18,ertapenem,year-2023,744/1712 (43.5),744/1712 (43.5),match,744/1712 (43.5),agreed
+amrsn2025,108,2.18,ertapenem,year-2024,1637/3305 (49.5),1637/3305 (49.5),match,1637/3305 (49.5),agreed
+amrsn2025,108,2.18,ertapenem,year-2025,2489/4754 (52.4),2489/4754 (52.4),match,2489/4754 (52.4),agreed
+amrsn2025,108,2.18,imipenem,year-2017,927/1310 (70.8),927/1310 (70.8),match,927/1310 (70.8),agreed
+amrsn2025,108,2.18,imipenem,year-2018,1546/2570 (60.2),1546/2570 (60.2),match,1546/2570 (60.2),agreed
+amrsn2025,108,2.18,imipenem,year-2019,2652/4386 (60.5),2652/4386 (60.5),match,2652/4386 (60.5),agreed
+amrsn2025,108,2.18,imipenem,year-2020,1603/2708 (59.2),1603/2708 (59.2),match,1603/2708 (59.2),agreed
+amrsn2025,108,2.18,imipenem,year-2021,1841/3387 (54.4),1841/3387 (54.4),match,1841/3387 (54.4),agreed
+amrsn2025,108,2.18,imipenem,year-2022,2019/3741 (54),2019/3741 (54),match,2019/3741 (54),agreed
+amrsn2025,108,2.18,imipenem,year-2023,796/1931 (41.2),796/1931 (41.2),match,796/1931 (41.2),agreed
+amrsn2025,108,2.18,imipenem,year-2024,1388/3244 (42.8),1388/3244 (42.8),match,1388/3244 (42.8),agreed
+amrsn2025,108,2.18,imipenem,year-2025,1838/4111 (44.7),1838/4111 (44.7),match,1838/4111 (44.7),agreed
+amrsn2025,108,2.18,levofloxacin,year-2017,295/662 (44.6),295/662 (44.6),match,295/662 (44.6),agreed
+amrsn2025,108,2.18,levofloxacin,year-2018,594/1631 (36.4),594/1631 (36.4),match,594/1631 (36.4),agreed
+amrsn2025,108,2.18,levofloxacin,year-2019,971/2517 (38.6),971/2517 (38.6),match,971/2517 (38.6),agreed
+amrsn2025,108,2.18,levofloxacin,year-2020,440/1348 (32.6),440/1348 (32.6),match,440/1348 (32.6),agreed
+amrsn2025,108,2.18,levofloxacin,year-2021,483/1687 (28.6),483/1687 (28.6),match,483/1687 (28.6),agreed
+amrsn2025,108,2.18,levofloxacin,year-2022,503/1771 (28.4),503/1771 (28.4),match,503/1771 (28.4),agreed
+amrsn2025,108,2.18,levofloxacin,year-2023,159/1078 (14.7),159/1078 (14.7),match,159/1078 (14.7),agreed
+amrsn2025,108,2.18,levofloxacin,year-2024,415/1656 (25.1),415/1656 (25.1),match,415/1656 (25.1),agreed
+amrsn2025,108,2.18,levofloxacin,year-2025,836/2447 (34.2),836/2447 (34.2),match,836/2447 (34.2),agreed
+amrsn2025,108,2.18,meropenem,year-2017,739/1312 (56.3),739/1312 (56.3),match,739/1312 (56.3),agreed
+amrsn2025,108,2.18,meropenem,year-2018,1305/2380 (54.8),1305/2380 (54.8),match,1305/2380 (54.8),agreed
+amrsn2025,108,2.18,meropenem,year-2019,2731/4311 (63.3),2731/4311 (63.3),match,2731/4311 (63.3),agreed
+amrsn2025,108,2.18,meropenem,year-2020,1489/2419 (61.6),1489/2419 (61.6),match,1489/2419 (61.6),agreed
+amrsn2025,108,2.18,meropenem,year-2021,1776/3180 (55.8),1776/3180 (55.8),match,1776/3180 (55.8),agreed
+amrsn2025,108,2.18,meropenem,year-2022,2096/3736 (56.1),2096/3736 (56.1),match,2096/3736 (56.1),agreed
+amrsn2025,108,2.18,meropenem,year-2023,903/2006 (45.0),903/2006 (45.0),match,903/2006 (45.0),agreed
+amrsn2025,108,2.18,meropenem,year-2024,1981/4078 (48.6),1981/4078 (48.6),match,1981/4078 (48.6),agreed
+amrsn2025,108,2.18,meropenem,year-2025,2379/4601 (51.7),2379/4601 (51.7),match,2379/4601 (51.7),agreed
+amrsn2025,108,2.18,nitrofurantoin,year-2017,491/1307 (37.6),491/1307 (37.6),match,491/1307 (37.6),agreed
+amrsn2025,108,2.18,nitrofurantoin,year-2018,954/2566 (37.2),954/2566 (37.2),match,954/2566 (37.2),agreed
+amrsn2025,108,2.18,nitrofurantoin,year-2019,1541/4856 (31.7),1541/4856 (31.7),match,1541/4856 (31.7),agreed
+amrsn2025,108,2.18,nitrofurantoin,year-2020,896/2716 (33),896/2716 (33),match,896/2716 (33),agreed
+amrsn2025,108,2.18,nitrofurantoin,year-2021,841/3123 (26.9),841/3123 (26.9),match,841/3123 (26.9),agreed
+amrsn2025,108,2.18,nitrofurantoin,year-2022,1297/3272 (39.6),1297/3272 (39.6),match,1297/3272 (39.6),agreed
+amrsn2025,108,2.18,nitrofurantoin,year-2023,607/1655 (36.7),607/1655 (36.7),match,607/1655 (36.7),agreed
+amrsn2025,108,2.18,nitrofurantoin,year-2024,736/3479 (21.2),736/3479 (21.2),match,736/3479 (21.2),agreed
+amrsn2025,108,2.18,nitrofurantoin,year-2025,1132/4487 (25.2),1132/4487 (25.2),match,1132/4487 (25.2),agreed
+amrsn2025,108,2.18,piperacillin-tazobactam,year-2017,692/1317 (52.5),692/1317 (52.5),match,692/1317 (52.5),agreed
+amrsn2025,108,2.18,piperacillin-tazobactam,year-2018,1180/2527 (46.7),1180/2527 (46.7),match,1180/2527 (46.7),agreed
+amrsn2025,108,2.18,piperacillin-tazobactam,year-2019,2290/4602 (49.8),2290/4602 (49.8),match,2290/4602 (49.8),agreed
+amrsn2025,108,2.18,piperacillin-tazobactam,year-2020,1241/2655 (46.7),1241/2655 (46.7),match,1241/2655 (46.7),agreed
+amrsn2025,108,2.18,piperacillin-tazobactam,year-2021,1405/3403 (41.3),1405/3403 (41.3),match,1405/3403 (41.3),agreed
+amrsn2025,108,2.18,piperacillin-tazobactam,year-2022,1396/3806 (36.7),1396/3806 (36.7),match,1396/3806 (36.7),agreed
+amrsn2025,108,2.18,piperacillin-tazobactam,year-2023,671/1998 (33.6),671/1998 (33.6),match,671/1998 (33.6),agreed
+amrsn2025,108,2.18,piperacillin-tazobactam,year-2024,1182/3499 (33.8),1182/3499 (33.8),match,1182/3499 (33.8),agreed
+amrsn2025,108,2.18,piperacillin-tazobactam,year-2025,1923/4942 (38.9),1923/4942 (38.9),match,1923/4942 (38.9),agreed
+amrsn2025,108,2.18,trimethoprim-sulfamethoxazole,year-2017,443/1291 (34.3),443/1291 (34.3),match,443/1291 (34.3),agreed
+amrsn2025,108,2.18,trimethoprim-sulfamethoxazole,year-2018,969/2417 (40.1),969/2417 (40.1),match,969/2417 (40.1),agreed
+amrsn2025,108,2.18,trimethoprim-sulfamethoxazole,year-2019,1962/4545 (43.2),1962/4545 (43.2),match,1962/4545 (43.2),agreed
+amrsn2025,108,2.18,trimethoprim-sulfamethoxazole,year-2020,946/2330 (40.6),946/2330 (40.6),match,946/2330 (40.6),agreed
+amrsn2025,108,2.18,trimethoprim-sulfamethoxazole,year-2021,1258/3117 (40.4),1258/3117 (40.4),match,1258/3117 (40.4),agreed
+amrsn2025,108,2.18,trimethoprim-sulfamethoxazole,year-2022,1406/3427 (41),1406/3427 (41),match,1406/3427 (41),agreed
+amrsn2025,108,2.18,trimethoprim-sulfamethoxazole,year-2023,689/1722 (40.0),689/1722 (40.0),match,689/1722 (40.0),agreed
+amrsn2025,108,2.18,trimethoprim-sulfamethoxazole,year-2024,1537/3417 (45.0),1537/3417 (45.0),match,1537/3417 (45.0),agreed
+amrsn2025,108,2.18,trimethoprim-sulfamethoxazole,year-2025,2191/4652 (47.1),2191/4652 (47.1),match,2191/4652 (47.1),agreed
+amrsn2025,178,6.5,cefoxitin,mrsa,0/654 326/1678 (0) (19.4),0/654 (0),value_differs,0/654 (0),image: table misread by script
+amrsn2025,178,6.5,cefoxitin,mssa,663/663 (100),663/663 (100),match,663/663 (100),agreed
+amrsn2025,178,6.5,cefoxitin,s.aureus,663 / 1317 (50.3),663 / 1317 (50.3),match,663 / 1317 (50.3),agreed
+amrsn2025,178,6.5,cefoxitin,sosa,,326/1678 (19.4),missing_in_script,326/1678 (19.4),image: table misread by script
+amrsn2025,178,6.5,ciprofloxacin,mrsa,156/948 1288/4883 (16.5) (26.4),156/948 (16.5),value_differs,156/948 (16.5),image: table misread by script
+amrsn2025,178,6.5,ciprofloxacin,mssa,272/784 (34.7),272/784 (34.7),match,272/784 (34.7),agreed
+amrsn2025,178,6.5,ciprofloxacin,s.aureus,428 / 1737 (24.6),428 / 1737 (24.6),match,428 / 1737 (24.6),agreed
+amrsn2025,178,6.5,ciprofloxacin,sosa,,1288/4883 (26.4),missing_in_script,1288/4883 (26.4),image: table misread by script
+amrsn2025,178,6.5,clindamycin,mrsa,560/883 1526/4425 (63.4) (34.5),560/883 (63.4),value_differs,560/883 (63.4),image: table misread by script
+amrsn2025,178,6.5,clindamycin,mssa,560/706 (79.3),560/706 (79.3),match,560/706 (79.3),agreed
+amrsn2025,178,6.5,clindamycin,s.aureus,1120 / 1608 (69.7),1120 / 1608 (69.7),match,1120 / 1608 (69.7),agreed
+amrsn2025,178,6.5,clindamycin,sosa,,1526/4425 (34.5),missing_in_script,1526/4425 (34.5),image: table misread by script
+amrsn2025,178,6.5,erythromycin,mrsa,229/946 740/4846 (24.2) (15.3),229/946 (24.2),value_differs,229/946 (24.2),image: table misread by script
+amrsn2025,178,6.5,erythromycin,mssa,371/784 (47.3),371/784 (47.3),match,371/784 (47.3),agreed
+amrsn2025,178,6.5,erythromycin,s.aureus,600 / 1732 (34.6),600 / 1732 (34.6),match,600 / 1732 (34.6),agreed
+amrsn2025,178,6.5,erythromycin,sosa,,740/4846 (15.3),missing_in_script,740/4846 (15.3),image: table misread by script
+amrsn2025,178,6.5,linezolid,mrsa,887/949 4678/4882 (93.5) (95.8),887/949 (93.5),value_differs,887/949 (93.5),image: table misread by script
+amrsn2025,178,6.5,linezolid,mssa,754/788 (95.7),754/788 (95.7),match,754/788 (95.7),agreed
+amrsn2025,178,6.5,linezolid,s.aureus,1641 / 1737 (94.5),1641 / 1737 (94.5),match,1641 / 1737 (94.5),agreed
+amrsn2025,178,6.5,linezolid,sosa,,4678/4882 (95.8),missing_in_script,4678/4882 (95.8),image: table misread by script
+amrsn2025,178,6.5,oxacillin,mrsa,0/589 665/3516 (0) (18.9),0/589 (0),value_differs,0/589 (0),image: table misread by script
+amrsn2025,178,6.5,oxacillin,mssa,567/567 (100),567/567 (100),match,567/567 (100),agreed
+amrsn2025,178,6.5,oxacillin,s.aureus,567 / 1156 (49),567 / 1156 (49),match,567 / 1156 (49),agreed
+amrsn2025,178,6.5,oxacillin,sosa,,665/3516 (18.9),missing_in_script,665/3516 (18.9),image: table misread by script
+amrsn2025,178,6.5,teicoplanin,mrsa,568/568 2142/2235 (100) (95.8),568/568 (100),value_differs,568/568 (100),image: table misread by script
+amrsn2025,178,6.5,teicoplanin,mssa,450/450 (100),450/450 (100),match,450/450 (100),agreed
+amrsn2025,178,6.5,teicoplanin,s.aureus,1018 / 1018 (100),1018 / 1018 (100),match,1018 / 1018 (100),agreed
+amrsn2025,178,6.5,teicoplanin,sosa,,2142/2235 (95.8),missing_in_script,2142/2235 (95.8),image: table misread by script
+amrsn2025,178,6.5,tetracycline,mrsa,779/902 3789/4665 (86.4) (81.2),779/902 (86.4),value_differs,779/902 (86.4),image: table misread by script
+amrsn2025,178,6.5,tetracycline,mssa,705/740 (95.3),705/740 (95.3),match,705/740 (95.3),agreed
+amrsn2025,178,6.5,tetracycline,s.aureus,1484 / 1642 (90.4),1484 / 1642 (90.4),match,1484 / 1642 (90.4),agreed
+amrsn2025,178,6.5,tetracycline,sosa,,3789/4665 (81.2),missing_in_script,3789/4665 (81.2),image: table misread by script
+amrsn2025,178,6.5,tigecycline,mrsa,318/318 600/873 (100) (68.7),318/318 (100),value_differs,318/318 (100),image: table misread by script
+amrsn2025,178,6.5,tigecycline,mssa,237/237 (100),237/237 (100),match,237/237 (100),agreed
+amrsn2025,178,6.5,tigecycline,s.aureus,555 / 555 (100),555 / 555 (100),match,555 / 555 (100),agreed
+amrsn2025,178,6.5,tigecycline,sosa,,600/873 (68.7),missing_in_script,600/873 (68.7),image: table misread by script
+amrsn2025,178,6.5,trimethoprim-sulfamethoxazole,mrsa,695/948 3278/4862 (73.3) (67.4),695/948 (73.3),value_differs,695/948 (73.3),image: table misread by script
+amrsn2025,178,6.5,trimethoprim-sulfamethoxazole,mssa,687/784 (87.6),687/784 (87.6),match,687/784 (87.6),agreed
+amrsn2025,178,6.5,trimethoprim-sulfamethoxazole,s.aureus,1382 / 1735 (79.7),1382 / 1735 (79.7),match,1382 / 1735 (79.7),agreed
+amrsn2025,178,6.5,trimethoprim-sulfamethoxazole,sosa,,3278/4862 (67.4),missing_in_script,3278/4862 (67.4),image: table misread by script
+amrsn2025,178,6.5,vancomycin,mrsa,944/944 4848/4848 100) (100),944/944 100),match,944/944 4848/4848 100) (100),agreed
+amrsn2025,178,6.5,vancomycin,mssa,735/735 (100),735/735 (100),match,735/735 (100),agreed
+amrsn2025,178,6.5,vancomycin,s.aureus,1679 / 1679 (100),1679 / 1679 (100),match,1679 / 1679 (100),agreed
+amrsn2025,178,6.5,vancomycin,sosa,,4848/4848 (100),missing_in_script,4848/4848 (100),image: table misread by script
+amrsn2025,69,2.6,amikacin,year-2017,4788/6048 (79.2),4788/6048 (79.2),match,4788/6048 (79.2),agreed
+amrsn2025,69,2.6,amikacin,year-2018,7071/8912 (79.3),7071/8912 (79.3),match,7071/8912 (79.3),agreed
+amrsn2025,69,2.6,amikacin,year-2019,9936/12549 (79.2),9936/12549 (79.2),match,9936/12549 (79.2),agreed
+amrsn2025,69,2.6,amikacin,year-2020,6451/7935 (81.3),6451/7935 (81.3),match,6451/7935 (81.3),agreed
+amrsn2025,69,2.6,amikacin,year-2021,10326/13209 (78.2),10326/13209 (78.2),match,10326/13209 (78.2),agreed
+amrsn2025,69,2.6,amikacin,year-2022,11138/14477 (76.9),11138/14477 (76.9),match,11138/14477 (76.9),agreed
+amrsn2025,69,2.6,amikacin,year-2023,5196/7611 (68.2),5196/7611 (68.2),match,5196/7611 (68.2),agreed
+amrsn2025,69,2.6,amikacin,year-2024,9024/12445 (72.5),9024/12445 (72.5),match,9024/12445 (72.5),agreed
+amrsn2025,69,2.6,amikacin,year-2025,10132 / 13877 (73),10132 / 13877 (73),match,10132 / 13877 (73),agreed
+amrsn2025,69,2.6,cefazolin,year-2017,*0/8 (-),*0/8 (-),match,*0/8 (-),agreed
+amrsn2025,69,2.6,cefazolin,year-2018,*2/6 (-),*2/6 (-),match,*2/6 (-),agreed
+amrsn2025,69,2.6,cefazolin,year-2019,*0/1 (-),*0/1 (-),match,*0/1 (-),agreed
+amrsn2025,69,2.6,cefazolin,year-2020,*0/4 (-),*0/4 (-),match,*0/4 (-),agreed
+amrsn2025,69,2.6,cefazolin,year-2021,*0/1 (-),*0/1 (-),match,*0/1 (-),agreed
+amrsn2025,69,2.6,cefazolin,year-2022,5/22 (-),5/22 (-),match,5/22 (-),agreed
+amrsn2025,69,2.6,cefazolin,year-2023,8/18 (-),8/18 (-),match,8/18 (-),agreed
+amrsn2025,69,2.6,cefazolin,year-2024,21/94 (22.3),21/94 (22.3),match,21/94 (22.3),agreed
+amrsn2025,69,2.6,cefazolin,year-2025,*2/5 (-),*2/5 (-),match,*2/5 (-),agreed
+amrsn2025,69,2.6,cefotaxime,year-2017,879/5747 (15.3),879/5747 (15.3),match,879/5747 (15.3),agreed
+amrsn2025,69,2.6,cefotaxime,year-2018,1274/7817 (16.3),1274/7817 (16.3),match,1274/7817 (16.3),agreed
+amrsn2025,69,2.6,cefotaxime,year-2019,1537/10646 (14.4),1537/10646 (14.4),match,1537/10646 (14.4),agreed
+amrsn2025,69,2.6,cefotaxime,year-2020,1063/6835 (15.6),1063/6835 (15.6),match,1063/6835 (15.6),agreed
+amrsn2025,69,2.6,cefotaxime,year-2021,1656/10613 (15.6),1656/10613 (15.6),match,1656/10613 (15.6),agreed
+amrsn2025,69,2.6,cefotaxime,year-2022,2311/12718 (18.1),2311/12718 (18.1),match,2311/12718 (18.1),agreed
+amrsn2025,69,2.6,cefotaxime,year-2023,1021/6833 (14.9),1021/6833 (14.9),match,1021/6833 (14.9),agreed
+amrsn2025,69,2.6,cefotaxime,year-2024,1629/10279 (15.9),1629/10279 (15.9),match,1629/10279 (15.9),agreed
+amrsn2025,69,2.6,cefotaxime,year-2025,1801 / 9812 (18.4),1801 / 9812 (18.4),match,1801 / 9812 (18.4),agreed
+amrsn2025,69,2.6,ceftazidime,year-2017,1295/5513 (23.5),1295/5513 (23.5),match,1295/5513 (23.5),agreed
+amrsn2025,69,2.6,ceftazidime,year-2018,1398/5956 (23.5),1398/5956 (23.5),match,1398/5956 (23.5),agreed
+amrsn2025,69,2.6,ceftazidime,year-2019,1501/7540 (19.9),1501/7540 (19.9),match,1501/7540 (19.9),agreed
+amrsn2025,69,2.6,ceftazidime,year-2020,943/5072 (18.6),943/5072 (18.6),match,943/5072 (18.6),agreed
+amrsn2025,69,2.6,ceftazidime,year-2021,1220/6786 (18),1220/6786 (18),match,1220/6786 (18),agreed
+amrsn2025,69,2.6,ceftazidime,year-2022,1697/8988 (18.8),1697/8988 (18.8),match,1697/8988 (18.8),agreed
+amrsn2025,69,2.6,ceftazidime,year-2023,935/4859 (19.2),935/4859 (19.2),match,935/4859 (19.2),agreed
+amrsn2025,69,2.6,ceftazidime,year-2024,1237/4500 (27.5),1237/4500 (27.5),match,1237/4500 (27.5),agreed
+amrsn2025,69,2.6,ceftazidime,year-2025,1444 / 5837 (24.7),1444 / 5837 (24.7),match,1444 / 5837 (24.7),agreed
+amrsn2025,69,2.6,ciprofloxacin,year-2017,1028/5368 (19.2),1028/5368 (19.2),match,1028/5368 (19.2),agreed
+amrsn2025,69,2.6,ciprofloxacin,year-2018,1889/8451 (22.4),1889/8451 (22.4),match,1889/8451 (22.4),agreed
+amrsn2025,69,2.6,ciprofloxacin,year-2019,2427/11700 (20.7),2427/11700 (20.7),match,2427/11700 (20.7),agreed
+amrsn2025,69,2.6,ciprofloxacin,year-2020,1580/7092 (22.3),1580/7092 (22.3),match,1580/7092 (22.3),agreed
+amrsn2025,69,2.6,ciprofloxacin,year-2021,2287/12013 (19),2287/12013 (19),match,2287/12013 (19),agreed
+amrsn2025,69,2.6,ciprofloxacin,year-2022,1797/14564 (12.3),1797/14564 (12.3),match,1797/14564 (12.3),agreed
+amrsn2025,69,2.6,ciprofloxacin,year-2023,969/7597 (12.76),969/7597 (12.76),match,969/7597 (12.76),agreed
+amrsn2025,69,2.6,ciprofloxacin,year-2024,1312/12361 (10.6),1312/12361 (10.6),match,1312/12361 (10.6),agreed
+amrsn2025,69,2.6,ciprofloxacin,year-2025,1256 / 13884 (9),1256 / 13884 (9),match,1256 / 13884 (9),agreed
+amrsn2025,69,2.6,ertapenem,year-2017,3104/4605 (67.4),3104/4605 (67.4),match,3104/4605 (67.4),agreed
+amrsn2025,69,2.6,ertapenem,year-2018,4528/6877 (65.8),4528/6877 (65.8),match,4528/6877 (65.8),agreed
+amrsn2025,69,2.6,ertapenem,year-2019,6633/9335 (71.1),6633/9335 (71.1),match,6633/9335 (71.1),agreed
+amrsn2025,69,2.6,ertapenem,year-2020,4067/5729 (71),4067/5729 (71),match,4067/5729 (71),agreed
+amrsn2025,69,2.6,ertapenem,year-2021,5334/7933 (67.2),5334/7933 (67.2),match,5334/7933 (67.2),agreed
+amrsn2025,69,2.6,ertapenem,year-2022,6257/9965 (62.7),6257/9965 (62.7),match,6257/9965 (62.7),agreed
+amrsn2025,69,2.6,ertapenem,year-2023,3364/5625 (59.8),3364/5625 (59.8),match,3364/5625 (59.8),agreed
+amrsn2025,69,2.6,ertapenem,year-2024,6457/10484 (61.6),6457/10484 (61.6),match,6457/10484 (61.6),agreed
+amrsn2025,69,2.6,ertapenem,year-2025,8165 / 13489 (60.5),8165 / 13489 (60.5),match,8165 / 13489 (60.5),agreed
+amrsn2025,69,2.6,imipenem,year-2017,4699/5773 (81.4),4699/5773 (81.4),match,4699/5773 (81.4),agreed
+amrsn2025,69,2.6,imipenem,year-2018,6453/8874 (72.7),6453/8874 (72.7),match,6453/8874 (72.7),agreed
+amrsn2025,69,2.6,imipenem,year-2019,6497/10254 (63.4),6497/10254 (63.4),match,6497/10254 (63.4),agreed
+amrsn2025,69,2.6,imipenem,year-2020,5176/7191 (72),5176/7191 (72),match,5176/7191 (72),agreed
+amrsn2025,69,2.6,imipenem,year-2021,7903/12338 (64.1),7903/12338 (64.1),match,7903/12338 (64.1),agreed
+amrsn2025,69,2.6,imipenem,year-2022,9211/13921 (66.1),9211/13921 (66.1),match,9211/13921 (66.1),agreed
+amrsn2025,69,2.6,imipenem,year-2023,4686/7472 (62.7),4686/7472 (62.7),match,4686/7472 (62.7),agreed
+amrsn2025,69,2.6,imipenem,year-2024,6715/11662 (57.6),6715/11662 (57.6),match,6715/11662 (57.6),agreed
+amrsn2025,69,2.6,imipenem,year-2025,7762 / 12296 (63.1),7762 / 12296 (63.1),match,7762 / 12296 (63.1),agreed
+amrsn2025,69,2.6,levofloxacin,year-2017,140/889 (15.7),140/889 (15.7),match,140/889 (15.7),agreed
+amrsn2025,69,2.6,levofloxacin,year-2018,600/3493 (17.2),600/3493 (17.2),match,600/3493 (17.2),agreed
+amrsn2025,69,2.6,levofloxacin,year-2019,1145/6050 (18.9),1145/6050 (18.9),match,1145/6050 (18.9),agreed
+amrsn2025,69,2.6,levofloxacin,year-2020,717/3762 (19.1),717/3762 (19.1),match,717/3762 (19.1),agreed
+amrsn2025,69,2.6,levofloxacin,year-2021,866/5143 (16.8),866/5143 (16.8),match,866/5143 (16.8),agreed
+amrsn2025,69,2.6,levofloxacin,year-2022,969/6199 (15.6),969/6199 (15.6),match,969/6199 (15.6),agreed
+amrsn2025,69,2.6,levofloxacin,year-2023,567/3500 (16.2),567/3500 (16.2),match,567/3500 (16.2),agreed
+amrsn2025,69,2.6,levofloxacin,year-2024,676/4269 (15.8),676/4269 (15.8),match,676/4269 (15.8),agreed
+amrsn2025,69,2.6,levofloxacin,year-2025,1105 / 6088 (18.2),1105 / 6088 (18.2),match,1105 / 6088 (18.2),agreed
+amrsn2025,69,2.6,meropenem,year-2017,4158/5678 (73.2),4158/5678 (73.2),match,4158/5678 (73.2),agreed
+amrsn2025,69,2.6,meropenem,year-2018,5873/8404 (69.9),5873/8404 (69.9),match,5873/8404 (69.9),agreed
+amrsn2025,69,2.6,meropenem,year-2019,9110/12167 (74.9),9110/12167 (74.9),match,9110/12167 (74.9),agreed
+amrsn2025,69,2.6,meropenem,year-2020,5683/7499 (75.8),5683/7499 (75.8),match,5683/7499 (75.8),agreed
+amrsn2025,69,2.6,meropenem,year-2021,8872/12774 (69.5),8872/12774 (69.5),match,8872/12774 (69.5),agreed
+amrsn2025,69,2.6,meropenem,year-2022,9980/14304 (69.7),9980/14304 (69.7),match,9980/14304 (69.7),agreed
+amrsn2025,69,2.6,meropenem,year-2023,5006/7582 (66.0),5006/7582 (66.0),match,5006/7582 (66.0),agreed
+amrsn2025,69,2.6,meropenem,year-2024,7587/12061 (62.9),7587/12061 (62.9),match,7587/12061 (62.9),agreed
+amrsn2025,69,2.6,meropenem,year-2025,9067 / 13877 (65.3),9067 / 13877 (65.3),match,9067 / 13877 (65.3),agreed
+amrsn2025,69,2.6,piperacillin-tazobactam,year-2017,3424/6030 (56.8),3424/6030 (56.8),match,3424/6030 (56.8),agreed
+amrsn2025,69,2.6,piperacillin-tazobactam,year-2018,4857/8961 (54.2),4857/8961 (54.2),match,4857/8961 (54.2),agreed
+amrsn2025,69,2.6,piperacillin-tazobactam,year-2019,6620/12121 (54.6),6620/12121 (54.6),match,6620/12121 (54.6),agreed
+amrsn2025,69,2.6,piperacillin-tazobactam,year-2020,4211/7890 (53.4),4211/7890 (53.4),match,4211/7890 (53.4),agreed
+amrsn2025,69,2.6,piperacillin-tazobactam,year-2021,6126/12935 (47.4),6126/12935 (47.4),match,6126/12935 (47.4),agreed
+amrsn2025,69,2.6,piperacillin-tazobactam,year-2022,5170/14728 (35.1),5170/14728 (35.1),match,5170/14728 (35.1),agreed
+amrsn2025,69,2.6,piperacillin-tazobactam,year-2023,3205/7559 (42.4),3205/7559 (42.4),match,3205/7559 (42.4),agreed
+amrsn2025,69,2.6,piperacillin-tazobactam,year-2024,4818/11679 (41.3),4818/11679 (41.3),match,4818/11679 (41.3),agreed
+amrsn2025,69,2.6,piperacillin-tazobactam,year-2025,5905 / 13850 (42.6),5905 / 13850 (42.6),match,5905 / 13850 (42.6),agreed
+amrsn2025,71,2.7,amikacin,year-2017,2583/5286 (48.9),2583/5286 (48.9),match,2583/5286 (48.9),agreed
+amrsn2025,71,2.7,amikacin,year-2018,4204/8276 (50.8),4204/8276 (50.8),match,4204/8276 (50.8),agreed
+amrsn2025,71,2.7,amikacin,year-2019,6507/13018 (50),6507/13018 (50),match,6507/13018 (50),agreed
+amrsn2025,71,2.7,amikacin,year-2020,4171/8828 (47.2),4171/8828 (47.2),match,4171/8828 (47.2),agreed
+amrsn2025,71,2.7,amikacin,year-2021,6174/13451 (45.9),6174/13451 (45.9),match,6174/13451 (45.9),agreed
+amrsn2025,71,2.7,amikacin,year-2022,6838/14888 (45.9),6838/14888 (45.9),match,6838/14888 (45.9),agreed
+amrsn2025,71,2.7,amikacin,year-2023,2539/7357 (34.5),2539/7357 (34.5),match,2539/7357 (34.5),agreed
+amrsn2025,71,2.7,amikacin,year-2024,4994/12517 (39.9),4994/12517 (39.9),match,4994/12517 (39.9),agreed
+amrsn2025,71,2.7,amikacin,year-2025,6293 / 14134 (44.5),6293 / 14134 (44.5),match,6293 / 14134 (44.5),agreed
+amrsn2025,71,2.7,cefazolin,year-2017,*0/3 (-),*0/3 (-),match,*0/3 (-),agreed
+amrsn2025,71,2.7,cefazolin,year-2018,*0/0 (-),*0/0 (-),match,*0/0 (-),agreed
+amrsn2025,71,2.7,cefazolin,year-2019,*0/1 (-),*0/1 (-),match,*0/1 (-),agreed
+amrsn2025,71,2.7,cefazolin,year-2020,*0/3 (-),*0/3 (-),match,*0/3 (-),agreed
+amrsn2025,71,2.7,cefazolin,year-2021,*1/3 (-),*1/3 (-),match,*1/3 (-),agreed
+amrsn2025,71,2.7,cefazolin,year-2022,5/16 (-),5/16 (-),match,5/16 (-),agreed
+amrsn2025,71,2.7,cefazolin,year-2023,*2/12 (-),*2/12 (-),match,*2/12 (-),agreed
+amrsn2025,71,2.7,cefazolin,year-2024,12/36 (33.3),12/36 (33.3),match,12/36 (33.3),agreed
+amrsn2025,71,2.7,cefazolin,year-2025,1 / 2 (-),1 / 2 (-),match,1 / 2 (-),agreed
+amrsn2025,71,2.7,cefotaxime,year-2017,1109/5092 (21.8),1109/5092 (21.8),match,1109/5092 (21.8),agreed
+amrsn2025,71,2.7,cefotaxime,year-2018,1577/7158 (22),1577/7158 (22),match,1577/7158 (22),agreed
+amrsn2025,71,2.7,cefotaxime,year-2019,2400/11292 (21.3),2400/11292 (21.3),match,2400/11292 (21.3),agreed
+amrsn2025,71,2.7,cefotaxime,year-2020,1472/7658 (19.2),1472/7658 (19.2),match,1472/7658 (19.2),agreed
+amrsn2025,71,2.7,cefotaxime,year-2021,2217/10879 (20.4),2217/10879 (20.4),match,2217/10879 (20.4),agreed
+amrsn2025,71,2.7,cefotaxime,year-2022,2754/12919 (21.3),2754/12919 (21.3),match,2754/12919 (21.3),agreed
+amrsn2025,71,2.7,cefotaxime,year-2023,1119/6479 (17.3),1119/6479 (17.3),match,1119/6479 (17.3),agreed
+amrsn2025,71,2.7,cefotaxime,year-2024,2038/10032 (20.3),2038/10032 (20.3),match,2038/10032 (20.3),agreed
+amrsn2025,71,2.7,cefotaxime,year-2025,2434 / 10218 (23.8),2434 / 10218 (23.8),match,2434 / 10218 (23.8),agreed
+amrsn2025,71,2.7,ceftazidime,year-2017,1320/4790 (27.6),1320/4790 (27.6),match,1320/4790 (27.6),agreed
+amrsn2025,71,2.7,ceftazidime,year-2018,1488/5503 (27),1488/5503 (27),match,1488/5503 (27),agreed
+amrsn2025,71,2.7,ceftazidime,year-2019,1985/7908 (25.1),1985/7908 (25.1),match,1985/7908 (25.1),agreed
+amrsn2025,71,2.7,ceftazidime,year-2020,1147/5334 (21.5),1147/5334 (21.5),match,1147/5334 (21.5),agreed
+amrsn2025,71,2.7,ceftazidime,year-2021,1452/7507 (19.3),1452/7507 (19.3),match,1452/7507 (19.3),agreed
+amrsn2025,71,2.7,ceftazidime,year-2022,1852/9500 (19.4),1852/9500 (19.4),match,1852/9500 (19.4),agreed
+amrsn2025,71,2.7,ceftazidime,year-2023,915/5063 (18.1),915/5063 (18.1),match,915/5063 (18.1),agreed
+amrsn2025,71,2.7,ceftazidime,year-2024,1280/5404 (23.7),1280/5404 (23.7),match,1280/5404 (23.7),agreed
+amrsn2025,71,2.7,ceftazidime,year-2025,1779 / 6509 (27.3),1779 / 6509 (27.3),match,1779 / 6509 (27.3),agreed
+amrsn2025,71,2.7,ciprofloxacin,year-2017,1667/5213 (32),1667/5213 (32),match,1667/5213 (32),agreed
+amrsn2025,71,2.7,ciprofloxacin,year-2018,2766/7688 (36),2766/7688 (36),match,2766/7688 (36),agreed
+amrsn2025,71,2.7,ciprofloxacin,year-2019,4144/11560 (35.8),4144/11560 (35.8),match,4144/11560 (35.8),agreed
+amrsn2025,71,2.7,ciprofloxacin,year-2020,2420/7218 (33.5),2420/7218 (33.5),match,2420/7218 (33.5),agreed
+amrsn2025,71,2.7,ciprofloxacin,year-2021,3621/11712 (30.9),3621/11712 (30.9),match,3621/11712 (30.9),agreed
+amrsn2025,71,2.7,ciprofloxacin,year-2022,3016/14827 (20.3),3016/14827 (20.3),match,3016/14827 (20.3),agreed
+amrsn2025,71,2.7,ciprofloxacin,year-2023,1258/7341 (17.1),1258/7341 (17.1),match,1258/7341 (17.1),agreed
+amrsn2025,71,2.7,ciprofloxacin,year-2024,2502/12271 (20.4),2502/12271 (20.4),match,2502/12271 (20.4),agreed
+amrsn2025,71,2.7,ciprofloxacin,year-2025,2781 / 14134 (19.7),2781 / 14134 (19.7),match,2781 / 14134 (19.7),agreed
+amrsn2025,71,2.7,ertapenem,year-2017,2022/4456 (45.4),2022/4456 (45.4),match,2022/4456 (45.4),agreed
+amrsn2025,71,2.7,ertapenem,year-2018,3189/6667 (47.8),3189/6667 (47.8),match,3189/6667 (47.8),agreed
+amrsn2025,71,2.7,ertapenem,year-2019,4362/9650 (45.2),4362/9650 (45.2),match,4362/9650 (45.2),agreed
+amrsn2025,71,2.7,ertapenem,year-2020,2560/6255 (40.9),2560/6255 (40.9),match,2560/6255 (40.9),agreed
+amrsn2025,71,2.7,ertapenem,year-2021,3526/8298 (42.5),3526/8298 (42.5),match,3526/8298 (42.5),agreed
+amrsn2025,71,2.7,ertapenem,year-2022,3978/9845 (40.4),3978/9845 (40.4),match,3978/9845 (40.4),agreed
+amrsn2025,71,2.7,ertapenem,year-2023,1803/5275 (34.18),1803/5275 (34.18),match,1803/5275 (34.18),agreed
+amrsn2025,71,2.7,ertapenem,year-2024,3762/10212 (36.8),3762/10212 (36.8),match,3762/10212 (36.8),agreed
+amrsn2025,71,2.7,ertapenem,year-2025,5385 / 13692 (39.3),5385 / 13692 (39.3),match,5385 / 13692 (39.3),agreed
+amrsn2025,71,2.7,imipenem,year-2017,3136/5360 (58.5),3136/5360 (58.5),match,3136/5360 (58.5),agreed
+amrsn2025,71,2.7,imipenem,year-2018,4257/8223 (51.8),4257/8223 (51.8),match,4257/8223 (51.8),agreed
+amrsn2025,71,2.7,imipenem,year-2019,5039/11031 (45.7),5039/11031 (45.7),match,5039/11031 (45.7),agreed
+amrsn2025,71,2.7,imipenem,year-2020,3771/8392 (44.9),3771/8392 (44.9),match,3771/8392 (44.9),agreed
+amrsn2025,71,2.7,imipenem,year-2021,5474/12660 (43.2),5474/12660 (43.2),match,5474/12660 (43.2),agreed
+amrsn2025,71,2.7,imipenem,year-2022,6115/14474 (42.2),6115/14474 (42.2),match,6115/14474 (42.2),agreed
+amrsn2025,71,2.7,imipenem,year-2023,2568/7211 (35.6),2568/7211 (35.6),match,2568/7211 (35.6),agreed
+amrsn2025,71,2.7,imipenem,year-2024,3634/11641 (31.2),3634/11641 (31.2),match,3634/11641 (31.2),agreed
+amrsn2025,71,2.7,imipenem,year-2025,4677 / 12806 (36.5),4677 / 12806 (36.5),match,4677 / 12806 (36.5),agreed
+amrsn2025,71,2.7,levofloxacin,year-2017,254/898 (28.3),254/898 (28.3),match,254/898 (28.3),agreed
+amrsn2025,71,2.7,levofloxacin,year-2018,967/3333 (29),967/3333 (29),match,967/3333 (29),agreed
+amrsn2025,71,2.7,levofloxacin,year-2019,2596/7432 (34.9),2596/7432 (34.9),match,2596/7432 (34.9),agreed
+amrsn2025,71,2.7,levofloxacin,year-2020,1391/4913 (28.3),1391/4913 (28.3),match,1391/4913 (28.3),agreed
+amrsn2025,71,2.7,levofloxacin,year-2021,1830/6101 (30),1830/6101 (30),match,1830/6101 (30),agreed
+amrsn2025,71,2.7,levofloxacin,year-2022,1712/6782 (25.2),1712/6782 (25.2),match,1712/6782 (25.2),agreed
+amrsn2025,71,2.7,levofloxacin,year-2023,647/3709 (17.4),647/3709 (17.4),match,647/3709 (17.4),agreed
+amrsn2025,71,2.7,levofloxacin,year-2024,1270/5113 (24.8),1270/5113 (24.8),match,1270/5113 (24.8),agreed
+amrsn2025,71,2.7,levofloxacin,year-2025,1960 / 6797 (28.8),1960 / 6797 (28.8),match,1960 / 6797 (28.8),agreed
+amrsn2025,71,2.7,meropenem,year-2017,2478/5147 (48.1),2478/5147 (48.1),match,2478/5147 (48.1),agreed
+amrsn2025,71,2.7,meropenem,year-2018,3832/7591 (50.5),3832/7591 (50.5),match,3832/7591 (50.5),agreed
+amrsn2025,71,2.7,meropenem,year-2019,6081/12164 (50),6081/12164 (50),match,6081/12164 (50),agreed
+amrsn2025,71,2.7,meropenem,year-2020,3660/7771 (47.1),3660/7771 (47.1),match,3660/7771 (47.1),agreed
+amrsn2025,71,2.7,meropenem,year-2021,5707/12678 (45),5707/12678 (45),match,5707/12678 (45),agreed
+amrsn2025,71,2.7,meropenem,year-2022,6404/14619 (43.8),6404/14619 (43.8),match,6404/14619 (43.8),agreed
+amrsn2025,71,2.7,meropenem,year-2023,2764/7335 (37.6),2764/7335 (37.6),match,2764/7335 (37.6),agreed
+amrsn2025,71,2.7,meropenem,year-2024,4276/12189 (35.1),4276/12189 (35.1),match,4276/12189 (35.1),agreed
+amrsn2025,71,2.7,meropenem,year-2025,5699 / 14120 (40.4),5699 / 14120 (40.4),match,5699 / 14120 (40.4),agreed
+amrsn2025,71,2.7,piperacillin-tazobactam,year-2017,2207/5179 (42.6),2207/5179 (42.6),match,2207/5179 (42.6),agreed
+amrsn2025,71,2.7,piperacillin-tazobactam,year-2018,3256/8223 (39.6),3256/8223 (39.6),match,3256/8223 (39.6),agreed
+amrsn2025,71,2.7,piperacillin-tazobactam,year-2019,4872/12502 (39),4872/12502 (39),match,4872/12502 (39),agreed
+amrsn2025,71,2.7,piperacillin-tazobactam,year-2020,3165/8669 (36.5),3165/8669 (36.5),match,3165/8669 (36.5),agreed
+amrsn2025,71,2.7,piperacillin-tazobactam,year-2021,4393/13185 (33.3),4393/13185 (33.3),match,4393/13185 (33.3),agreed
+amrsn2025,71,2.7,piperacillin-tazobactam,year-2022,3300/14953 (22.0),3300/14953 (22.0),match,3300/14953 (22.0),agreed
+amrsn2025,71,2.7,piperacillin-tazobactam,year-2023,1939/7312 (26.5),1939/7312 (26.5),match,1939/7312 (26.5),agreed
+amrsn2025,71,2.7,piperacillin-tazobactam,year-2024,3024/11650 (26.0),3024/11650 (26.0),match,3024/11650 (26.0),agreed
+amrsn2025,71,2.7,piperacillin-tazobactam,year-2025,4120 / 14098 (29.2),4120 / 14098 (29.2),match,4120 / 14098 (29.2),agreed
 narsnet2018,10,6,"abbreviations: osbf, other",blood,Pus aspirates; Sensitivity of,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,10,6,"abbreviations: osbf, other",blood+pa+osbf+urine,"sterile body fluids; PA,",,missing_in_image_read,,discarded: script label fragment
 narsnet2018,10,6,"abbreviations: osbf, other",pa+osbf,tested using broth,,missing_in_image_read,,discarded: script label fragment
@@ -2407,6 +3370,33 @@ narsnet2018,11,7,trimethoprim/,blood,1065 64%,,missing_in_image_read,,discarded:
 narsnet2018,11,7,trimethoprim/,blood+pa+osbf+urine,5595 65%,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,11,7,trimethoprim/,pa+osbf,1072 69%,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,11,7,trimethoprim/,urine,3458 64%,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,15,8,"abbreviations: osbf, other sterile",blood,against colistin is tested for only 45,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,15,8,"abbreviations: osbf, other sterile",blood+pa+osbf,"body fluids; PA, Pus aspirates;",,missing_in_image_read,,discarded: script label fragment
+narsnet2018,15,8,"abbreviations: osbf, other sterile",pa+osbf,Sensitivity of Pseudomonas spp.,,missing_in_image_read,,discarded: script label fragment
+narsnet2018,15,8,amikacin,blood,640 41%,640 41%,match,640 41%,agreed
+narsnet2018,15,8,amikacin,blood+pa+osbf,2729 43%,2729 43%,match,2729 43%,agreed
+narsnet2018,15,8,amikacin,pa+osbf,2089 44%,2089 44%,match,2089 44%,agreed
+narsnet2018,15,8,ceftazidime,blood,666 49%,666 49%,match,666 49%,agreed
+narsnet2018,15,8,ceftazidime,blood+pa+osbf,2806 51%,2806 51%,match,2806 51%,agreed
+narsnet2018,15,8,ceftazidime,pa+osbf,2140 52%,2140 52%,match,2140 52%,agreed
+narsnet2018,15,8,ciprofloxacin,blood,651 30%,651 30%,match,651 30%,agreed
+narsnet2018,15,8,ciprofloxacin,blood+pa+osbf,2756 43%,2756 43%,match,2756 43%,agreed
+narsnet2018,15,8,ciprofloxacin,pa+osbf,2105 47%,2105 47%,match,2105 47%,agreed
+narsnet2018,15,8,colistin,blood,17 0,17 0,match,17 0,agreed
+narsnet2018,15,8,colistin,blood+pa+osbf,45 4%,45 4%,match,45 4%,agreed
+narsnet2018,15,8,colistin,pa+osbf,28 7%,28 7%,match,28 7%,agreed
+narsnet2018,15,8,gentamicin,blood,386 38%,386 38%,match,386 38%,agreed
+narsnet2018,15,8,gentamicin,blood+pa+osbf,1403 39%,1403 39%,match,1403 39%,agreed
+narsnet2018,15,8,gentamicin,pa+osbf,1017 39%,1017 39%,match,1017 39%,agreed
+narsnet2018,15,8,imipenem,blood,529 28%,529 28%,match,529 28%,agreed
+narsnet2018,15,8,imipenem,blood+pa+osbf,2371 36%,2371 36%,match,2371 36%,agreed
+narsnet2018,15,8,imipenem,pa+osbf,1842 39%,1842 39%,match,1842 39%,agreed
+narsnet2018,15,8,piperacillin-tazobactam,blood,592 24%,592 24%,match,592 24%,agreed
+narsnet2018,15,8,piperacillin-tazobactam,blood+pa+osbf,2660 27%,2660 27%,match,2660 27%,agreed
+narsnet2018,15,8,piperacillin-tazobactam,pa+osbf,2068 28%,2068 28%,match,2068 28%,agreed
+narsnet2018,15,8,tobramycin,blood,196 35%,196 35%,match,196 35%,agreed
+narsnet2018,15,8,tobramycin,blood+pa+osbf,804 45%,804 45%,match,804 45%,agreed
+narsnet2018,15,8,tobramycin,pa+osbf,608 48%,608 48%,match,608 48%,agreed
 narsnet2018,16,9,"abbreviations: osbf, other sterile body fluids;",blood,colistin is not,,missing_in_image_read,,discarded: script label fragment
 narsnet2018,16,9,"abbreviations: osbf, other sterile body fluids;",blood+pa+osbf,"Sensitivity PA, Pus aspirates;",,missing_in_image_read,,discarded: script label fragment
 narsnet2018,16,9,"abbreviations: osbf, other sterile body fluids;",pa+osbf,of Acinetobacter spp. against,,missing_in_image_read,,discarded: script label fragment
@@ -3771,3 +4761,67 @@ narsnet2025,30,8,trimethoprim-sulfamethoxazole,blood,3085 58 56.0-59.5,3085 58 5
 narsnet2025,30,8,trimethoprim-sulfamethoxazole,osbf,2334 57 55.5-59.5,2334 57 55.5-59.5,match,2334 57 55.5-59.5,agreed
 narsnet2025,30,8,trimethoprim-sulfamethoxazole,pa,11332 57 56.3-58.1,11332 57 56.3-58.1,match,11332 57 56.3-58.1,agreed
 narsnet2025,30,8,trimethoprim-sulfamethoxazole,urine,39173 54 53.5-54.5,39173 54 53.5-54.5,match,39173 54 53.5-54.5,agreed
+narsnet2025,34,9,amikacin,blood,8563 63 61.7-63.7,8563 63 61.7-63.7,match,8563 63 61.7-63.7,agreed
+narsnet2025,34,9,amikacin,osbf,3113 47 45.2-48.8,3113 47 45.2-48.8,match,3113 47 45.2-48.8,agreed
+narsnet2025,34,9,amikacin,pa,14132 52 50.9-52.6,14132 52 50.9-52.6,match,14132 52 50.9-52.6,agreed
+narsnet2025,34,9,amikacin,urine,19241 45 44.0-45.4,19241 45 44.0-45.4,match,19241 45 44.0-45.4,agreed
+narsnet2025,34,9,amoxicillin-clavulanate,blood,7545 81 80.2-82.0,7545 81 80.2-82.0,match,7545 81 80.2-82.0,agreed
+narsnet2025,34,9,amoxicillin-clavulanate,osbf,2646 71 69.6-73.1,2646 71 69.6-73.1,match,2646 71 69.6-73.1,agreed
+narsnet2025,34,9,amoxicillin-clavulanate,pa,12600 73 72.0-73.6,12600 73 72.0-73.6,match,12600 73 72.0-73.6,agreed
+narsnet2025,34,9,amoxicillin-clavulanate,urine,17569 67 66.3-67.7,17569 67 66.3-67.7,match,17569 67 66.3-67.7,agreed
+narsnet2025,34,9,cefepime,blood,7620 72 71.4-73.5,7620 72 71.4-73.5,match,7620 72 71.4-73.5,agreed
+narsnet2025,34,9,cefepime,osbf,2814 63 60.7-64.3,2814 63 60.7-64.3,match,2814 63 60.7-64.3,agreed
+narsnet2025,34,9,cefepime,pa,12626 65 64.5-66.1,12626 65 64.5-66.1,match,12626 65 64.5-66.1,agreed
+narsnet2025,34,9,cefepime,urine,15348 58 57.1-58.7,15348 58 57.1-58.7,match,15348 58 57.1-58.7,agreed
+narsnet2025,34,9,cefotaxime,blood,5073 82 80.6-82.8,5073 82 80.6-82.8,match,5073 82 80.6-82.8,agreed
+narsnet2025,34,9,cefotaxime,osbf,1914 75 72.8-76.7,1914 75 72.8-76.7,match,1914 75 72.8-76.7,agreed
+narsnet2025,34,9,cefotaxime,pa,10884 75 74.6-76.3,10884 75 74.6-76.3,match,10884 75 74.6-76.3,agreed
+narsnet2025,34,9,cefotaxime,urine,16478 69 68.5-69.9,16478 69 68.5-69.9,match,16478 69 68.5-69.9,agreed
+narsnet2025,34,9,ceftriaxone,blood,6385 84 82.6-84.4,6385 84 82.6-84.4,match,6385 84 82.6-84.4,agreed
+narsnet2025,34,9,ceftriaxone,osbf,2241 77 75.4-78.9,2241 77 75.4-78.9,match,2241 77 75.4-78.9,agreed
+narsnet2025,34,9,ceftriaxone,pa,9988 75 73.9-75.6,9988 75 73.9-75.6,match,9988 75 73.9-75.6,agreed
+narsnet2025,34,9,ceftriaxone,urine,13243 66 65.5-67.1,13243 66 65.5-67.1,match,13243 66 65.5-67.1,agreed
+narsnet2025,34,9,cefuroxime,blood,4737 85 84.3-86.4,4737 85 84.3-86.4,match,4737 85 84.3-86.4,agreed
+narsnet2025,34,9,cefuroxime,osbf,1665 81 78.7-82.6,1665 81 78.7-82.6,match,1665 81 78.7-82.6,agreed
+narsnet2025,34,9,cefuroxime,pa,8761 77 76.0-77.7,8761 77 76.0-77.7,match,8761 77 76.0-77.7,agreed
+narsnet2025,34,9,cefuroxime,urine,11559 70 69.1-70.8,11559 70 69.1-70.8,match,11559 70 69.1-70.8,agreed
+narsnet2025,34,9,ciprofloxacin,blood,7739 69 68.4-70.5,7739 69 68.4-70.5,match,7739 69 68.4-70.5,agreed
+narsnet2025,34,9,ciprofloxacin,osbf,2781 65 62.9-66.5,2781 65 62.9-66.5,match,2781 65 62.9-66.5,agreed
+narsnet2025,34,9,ciprofloxacin,pa,13091 70 68.8-70.4,13091 70 68.8-70.4,match,13091 70 68.8-70.4,agreed
+narsnet2025,34,9,ciprofloxacin,urine,17394 64 63.6-65.1,17394 64 63.6-65.1,match,17394 64 63.6-65.1,agreed
+narsnet2025,34,9,colistin,blood,6132 1.0 0.8-1.3,6132 1.0 0.8-1.3,match,6132 1.0 0.8-1.3,agreed
+narsnet2025,34,9,colistin,osbf,2101 0.7 0.4-1.1,2101 0.7 0.4-1.1,match,2101 0.7 0.4-1.1,agreed
+narsnet2025,34,9,colistin,pa,9203 0.3 0.2-0.4,9203 0.3 0.2-0.4,match,9203 0.3 0.2-0.4,agreed
+narsnet2025,34,9,colistin,urine,12818 0.4 0.3-0.5,12818 0.4 0.3-0.5,match,12818 0.4 0.3-0.5,agreed
+narsnet2025,34,9,doxycycline,blood,X,X,match,X,agreed
+narsnet2025,34,9,doxycycline,osbf,1159 37 34.7-40.3,1159 37 34.7-40.3,match,1159 37 34.7-40.3,agreed
+narsnet2025,34,9,doxycycline,pa,3864 37 35.8-38.9,3864 37 35.8-38.9,match,3864 37 35.8-38.9,agreed
+narsnet2025,34,9,doxycycline,urine,X,X,match,X,agreed
+narsnet2025,34,9,ertapenem,blood,4399 69 2.068652,4399 69 2.068652,match,4399 69 2.068652,agreed
+narsnet2025,34,9,ertapenem,osbf,1698 54 51.2-56.0,1698 54 51.2-56.0,match,1698 54 51.2-56.0,agreed
+narsnet2025,34,9,ertapenem,pa,7873 53 51.8-54.0,7873 53 51.8-54.0,match,7873 53 51.8-54.0,agreed
+narsnet2025,34,9,ertapenem,urine,9925 42 41.3-43.2,9925 42 41.3-43.2,match,9925 42 41.3-43.2,agreed
+narsnet2025,34,9,gentamicin,blood,7673 56 3.375473,7673 56 3.375473,match,7673 56 3.375473,agreed
+narsnet2025,34,9,gentamicin,osbf,2830 47 45.0-48.7,2830 47 45.0-48.7,match,2830 47 45.0-48.7,agreed
+narsnet2025,34,9,gentamicin,pa,12502 51 50.0-51.8,12502 51 50.0-51.8,match,12502 51 50.0-51.8,agreed
+narsnet2025,34,9,gentamicin,urine,18584 43 42.6-44.0,18584 43 42.6-44.0,match,18584 43 42.6-44.0,agreed
+narsnet2025,34,9,imipenem,blood,7682 58 4.425931,7682 58 4.425931,match,7682 58 4.425931,agreed
+narsnet2025,34,9,imipenem,osbf,2729 46 44.2-48.0,2729 46 44.2-48.0,match,2729 46 44.2-48.0,agreed
+narsnet2025,34,9,imipenem,pa,13063 46 44.9-46.7,13063 46 44.9-46.7,match,13063 46 44.9-46.7,agreed
+narsnet2025,34,9,imipenem,urine,16804 37 36.1-37.6,16804 37 36.1-37.6,match,16804 37 36.1-37.6,agreed
+narsnet2025,34,9,meropenem,blood,6913 58 2.777376,6913 58 2.777376,match,6913 58 2.777376,agreed
+narsnet2025,34,9,meropenem,osbf,2595 48 45.6-49.5,2595 48 45.6-49.5,match,2595 48 45.6-49.5,agreed
+narsnet2025,34,9,meropenem,pa,13097 47 45.9-47.6,13097 47 45.9-47.6,match,13097 47 45.9-47.6,agreed
+narsnet2025,34,9,meropenem,urine,15612 36 35.4-37.0,15612 36 35.4-37.0,match,15612 36 35.4-37.0,agreed
+narsnet2025,34,9,nitrofurantoin,blood,X,X,match,X,agreed
+narsnet2025,34,9,nitrofurantoin,osbf,X,X,match,X,agreed
+narsnet2025,34,9,nitrofurantoin,pa,X,X,match,X,agreed
+narsnet2025,34,9,nitrofurantoin,urine,20870 58 57.1-58.4,20870 58 57.1-58.4,match,20870 58 57.1-58.4,agreed
+narsnet2025,34,9,piperacillin-tazobactam,blood,8289 68 67.4-69.4,8289 68 67.4-69.4,match,8289 68 67.4-69.4,agreed
+narsnet2025,34,9,piperacillin-tazobactam,osbf,3064 58 56.0-59.5,3064 58 56.0-59.5,match,3064 58 56.0-59.5,agreed
+narsnet2025,34,9,piperacillin-tazobactam,pa,14085 60 59.2-60.8,14085 60 59.2-60.8,match,14085 60 59.2-60.8,agreed
+narsnet2025,34,9,piperacillin-tazobactam,urine,19785 52 51.0-52.4,19785 52 51.0-52.4,match,19785 52 51.0-52.4,agreed
+narsnet2025,34,9,trimethoprim-sulfamethoxazole,blood,7533 53 52.1-54.4,7533 53 52.1-54.4,match,7533 53 52.1-54.4,agreed
+narsnet2025,34,9,trimethoprim-sulfamethoxazole,osbf,2845 52.5 50.6-54.3,2845 52.5 50.6-54.3,match,2845 52.5 50.6-54.3,agreed
+narsnet2025,34,9,trimethoprim-sulfamethoxazole,pa,12647 58 56.7-58.4,12647 58 56.7-58.4,match,12647 58 56.7-58.4,agreed
+narsnet2025,34,9,trimethoprim-sulfamethoxazole,urine,18925 52 51.4-52.8,18925 52 51.4-52.8,match,18925 52 51.4-52.8,agreed

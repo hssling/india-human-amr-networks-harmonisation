@@ -12,6 +12,7 @@ import pandas as pd  # noqa: E402
 
 from hnet import REPO_ROOT  # noqa: E402
 from hnet.extract import extract_table  # noqa: E402
+from hnet.inventory import resistant_count_layout  # noqa: E402
 from hnet.keys import add_keys  # noqa: E402
 
 inv = pd.read_csv(REPO_ROOT / "data" / "table_inventory.csv", dtype=str, keep_default_na=False)
@@ -19,7 +20,7 @@ reg = pd.read_csv(REPO_ROOT / "data" / "source_register.csv", dtype=str, keep_de
 todo = inv[(inv["kind"] == "table") & (inv["has_counts"] == "True")
            & inv["source_id"].str.match(r"^(narsnet|amrsn)20\d\d$")
            & inv["caption"].str.contains(r"suscept|resist|profile|\bAMS\b", case=False, regex=True)
-           & ~inv["caption"].str.contains(r"RC[- ]wise|region|Candida|Aspergillus|yeast|carbapenem-resistant and",
+           & ~inv["caption"].str.contains(r"RC[- ]wise|region|Candida|Aspergillus|yeast|carbapenem-resistant and|across hospital|bed[- ]size",
                                           case=False, regex=True)]
 frames, summary = [], []
 for r in todo.drop_duplicates(["source_id", "pdf_page", "table_no"]).itertuples():
@@ -29,6 +30,10 @@ for r in todo.drop_duplicates(["source_id", "pdf_page", "table_no"]).itertuples(
         df = extract_table(pdf, int(r.pdf_page), r.table_no, r.network, source_id=r.source_id)
         df = add_keys(df, {"network": r.network, "report_year": r.report_year, "organism_raw": r.organism_raw,
                            "specimen_raw": r.specimen_raw, "layout": r.layout})
+        if r.network == "amrsn" and resistant_count_layout(r.caption):
+            # resistant/tested (%R): not the AMRSN susceptible layout; kept as a record, never parsed into n_s
+            df.loc[df["status"] == "value", ["n_s", "n_tested"]] = None
+            df.loc[df["status"] != "", "status"] = "resistant-count layout"
         frames.append(df)
         rec.update(cells=len(df), unparsed=int((df["status"] == "unparsed").sum()),
                    flagged=int((df["flag"] != "").sum()), unkeyed=int((df["key_flag"] != "").sum()), error="")

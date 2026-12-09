@@ -36,3 +36,11 @@ def propose_matches(a: pd.DataFrame, b: pd.DataFrame, threshold: int = THRESHOLD
                 rows.append({"site_a": x["site_name"], "city_a": x["city"], "site_b": y["site_name"],
                              "city_b": y["city"], "score": round(s, 1)})
     return pd.DataFrame(rows, columns=["site_a", "city_a", "site_b", "city_b", "score"])
+
+
+def named_sites(s: pd.DataFrame) -> dict[int, int]:
+    """Named institutions per report year: distinct (name, city) pairs in annual reports (procedure documents are
+    excluded). Name alone undercounts: AMRSN lists 'AIIMS' in New Delhi, Jodhpur and Bhopal as separate centres."""
+    s = s[~s["source_id"].str.contains("sop")]
+    keys = s.assign(n=s["site_name"].map(_name), c=s["city"].map(_city))
+    return {int(y): len(set(zip(g["n"], g["c"]))) for y, g in keys.groupby("report_year")}

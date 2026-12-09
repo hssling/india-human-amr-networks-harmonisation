@@ -1,4 +1,4 @@
-from hnet.inventory import parse_caption
+from hnet.inventory import parse_caption, resistant_count_layout
 
 
 def test_amrsn_trend_caption():
@@ -115,3 +115,10 @@ def test_caption_with_unclosed_bracket_is_joined_with_next_line():
     page = "Table 2.7: Susceptibility of E. coli isolated from all samples (except\nfaeces and urine)\nAMA\n"
     assert caption_lines(page) == ["Table 2.7: Susceptibility of E. coli isolated from all samples (except faeces "
                                    "and urine)"]
+
+
+def test_amrsn_2017_resistance_tables_are_a_resistant_count_layout():
+    assert resistant_count_layout("Table 3.4: Resistance percentages of Staphylococci isolated from different health")
+    assert resistant_count_layout("Table 1.2: Resistance pattern of Salmonella isolates. (If number of")
+    assert not resistant_count_layout("Table 2.19: Susceptibility pattern of carbapenem-resistant (CR) and susceptible")
+    assert not resistant_count_layout("Table 6.19: Antibiotic resistance genes phenotypically resistant isolates")

@@ -77,12 +77,7 @@ def build_final(values: pd.DataFrame, resolved: pd.DataFrame) -> pd.DataFrame:
             row["column_label"] = r.column
             # keys that the column carries (specimen, location, year) come from this column, not the template row
             col = str(r.column).lower().replace(" ", "")
-            if row["network"] == "amrsn" and col in AMRSN_SPECIMEN_COLUMNS:
-                row.update(matched_specimen=AMRSN_SPECIMEN_COLUMNS[col], location="all")
-            elif row["network"] == "narsnet" and col in NARSNET_SPECIMEN:
-                row.update(matched_specimen=NARSNET_SPECIMEN[col], location="all")
-            elif col in LOCATIONS:
-                row["location"] = LOCATIONS[col]
+            row.update(column_keys(r.column, row["network"]))
             m = re.match(r"^year-?(20\d\d)$", col)
             if m:
                 row.update(data_year=m.group(1), restated=str(int(m.group(1)) < int(row["report_year"])))
@@ -94,3 +89,77 @@ def build_final(values: pd.DataFrame, resolved: pd.DataFrame) -> pd.DataFrame:
     v = v.drop(index=drop)
     out = pd.concat([v, pd.DataFrame(extra)], ignore_index=True) if extra else v.reset_index(drop=True)
     return out.drop(columns=["_k"])
+
+
+def table_templates(values: pd.DataFrame, resolved: pd.DataFrame, inventory: pd.DataFrame) -> pd.DataFrame:
+    """One placeholder row (status "template") per resolved table that has no script row, keyed from the table
+    inventory (organism and specimen from the caption), so that build_final can key cells only the image reads
+    found (image-only tables, e.g. AMRSN 2018). The caller drops the placeholders after build_final."""
+    from hnet.keys import add_keys
+
+    have = set(zip(values["source_id"].astype(str), values["pdf_page"].astype(str), values["table_no"].astype(str)))
+    inv = inventory[inventory["kind"] == "table"].astype(str)
+    rows = []
+    for k in sorted(set(zip(resolved["source_id"].astype(str), resolved["pdf_page"].astype(str),
+                            resolved["table_no"].astype(str))) - have):
+        hit = inv[(inv["source_id"] == k[0]) & (inv["table_no"] == k[2])]
+        if hit.empty:
+            continue
+        r = hit.iloc[0]
+        base = pd.DataFrame([{"source_id": k[0], "pdf_page": k[1], "table_no": k[2], "row_label": "",
+                              "column_label": "", "cell_raw": "", "status": "template", "flag": ""}])
+        keyed = add_keys(base, {"network": r["network"], "report_year": r["report_year"],
+                                "organism_raw": r["organism_raw"], "specimen_raw": r["specimen_raw"],
+                                "layout": r["layout"]})
+        rows.append(keyed.iloc[0].to_dict())
+    return pd.DataFrame(rows)
+
+
+UNKEYED_GROUPS = {"mssa", "cons", "sosa"}   # printed groups that are never paired (not in the synonym files)
+
+
+def _place(part: str, network: str) -> dict | None:
+    from hnet.keys import _amrsn_specimen
+
+    k = part.lower().replace(" ", "")
+    if network == "amrsn" and k in AMRSN_SPECIMEN_COLUMNS:
+        return {"matched_specimen": AMRSN_SPECIMEN_COLUMNS[k], "location": "all"}
+    if network == "narsnet" and k in NARSNET_SPECIMEN:
+        return {"matched_specimen": NARSNET_SPECIMEN[k], "location": "all"}
+    if k in LOCATIONS:
+        return {"location": LOCATIONS[k]}
+    if network == "amrsn" and _amrsn_specimen(part) != part.lower():   # a specimen rule fired
+        return {"matched_specimen": _amrsn_specimen(part), "location": "all"}
+    return None
+
+
+def _org(part: str) -> str | None:
+    from hnet.matching import normalise_organism
+
+    if part.lower().replace(" ", "") in UNKEYED_GROUPS:
+        return ""
+    try:
+        return normalise_organism(part)
+    except KeyError:
+        return None
+
+
+def column_keys(col: str, network: str) -> dict:
+    """Keys a column label carries in an image-only table: a location or specimen, an organism, or (two-level
+    headers transcribed as one label, e.g. "S. aureus Total", "Blood E.faecalis") both."""
+    col = re.sub(r"\s+", " ", str(col)).strip()
+    k = col.lower().replace(" ", "")
+    if k in LOCATIONS or k in (AMRSN_SPECIMEN_COLUMNS if network == "amrsn" else NARSNET_SPECIMEN):
+        return _place(col, network)
+    o = _org(col)
+    if o is not None:
+        return {"organism": o}
+    words = col.split(" ")
+    for i in range(1, len(words)):
+        left, right = " ".join(words[:i]), " ".join(words[i:])
+        for org_part, place_part in ((left, right), (right, left)):
+            o, p = _org(org_part), _place(place_part, network)
+            if o is not None and p is not None:
+                return {"organism": o} | p
+    p = _place(col, network)   # a specimen phrase such as "All Specimens (except urine)"
+    return p if p is not None else {}
