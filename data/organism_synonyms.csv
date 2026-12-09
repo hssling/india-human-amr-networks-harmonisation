@@ -1,0 +1,29 @@
+raw,canonical,level,genus
+escherichia coli,Escherichia coli,species,Escherichia
+e. coli,Escherichia coli,species,Escherichia
+klebsiella pneumoniae,Klebsiella pneumoniae,species,Klebsiella
+k. pneumoniae,Klebsiella pneumoniae,species,Klebsiella
+klebsiella species,Klebsiella species,genus,Klebsiella
+klebsiella spp.,Klebsiella species,genus,Klebsiella
+staphylococcus aureus,Staphylococcus aureus,species,Staphylococcus
+s. aureus,Staphylococcus aureus,species,Staphylococcus
+mrsa,MRSA,phenotype,Staphylococcus
+methicillin resistant s. aureus (mrsa),MRSA,phenotype,Staphylococcus
+salmonella typhi,Salmonella Typhi,species,Salmonella
+s. typhi,Salmonella Typhi,species,Salmonella
+salmonella paratyphi a,Salmonella Paratyphi A,species,Salmonella
+s. paratyphi a,Salmonella Paratyphi A,species,Salmonella
+salmonella enterica typhi and paratyphi,Salmonella Typhi and Paratyphi,genus,Salmonella
+pseudomonas aeruginosa,Pseudomonas aeruginosa,species,Pseudomonas
+p. aeruginosa,Pseudomonas aeruginosa,species,Pseudomonas
+pseudomonas species,Pseudomonas species,genus,Pseudomonas
+acinetobacter baumannii,Acinetobacter baumannii,species,Acinetobacter
+a. baumannii,Acinetobacter baumannii,species,Acinetobacter
+acinetobacter species,Acinetobacter species,genus,Acinetobacter
+enterococcus faecalis,Enterococcus faecalis,species,Enterococcus
+enterococcus faecium,Enterococcus faecium,species,Enterococcus
+enterococcus species,Enterococcus species,genus,Enterococcus
+enterococci,Enterococcus species,genus,Enterococcus
+shigella species,Shigella species,genus,Shigella
+vibrio cholerae,Vibrio cholerae,species,Vibrio
+e.coli,Escherichia coli,species,Escherichia

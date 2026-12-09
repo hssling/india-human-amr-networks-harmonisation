@@ -9,7 +9,11 @@ from __future__ import annotations
 import re
 
 AMRSN = re.compile(r"^(\*)?(\d+)/(\d+)(?:\(([-\d.]+)%?\))?$")
-NARSNET = re.compile(r"^(\d+)\((\d+(?:\.(\d+))?)\)(?:(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?))?$")
+_NUM = r"\d+(?:\.\d+)?"
+# 2024-style "2278 (86) 85.0-87.8" and 2023-style "1901 87 85.9-88.9" (no brackets; then the CI is required, so a
+# lone count never parses). Whitespace is significant in the second form, so these run on single-spaced text.
+NARSNET = re.compile(r"^(\d+) ?\((\d+(?:\.(\d+))?)\)(?: ?(" + _NUM + r") ?- ?(" + _NUM + r"))?$")
+NARSNET_BARE = re.compile(r"^(\d+) (\d+(?:\.(\d+))?) (" + _NUM + r") ?- ?(" + _NUM + r")$")
 TOL = 0.15  # printed vs computed percent susceptible (study 04 rule)
 
 
@@ -43,7 +47,8 @@ def parse_narsnet(cell: str) -> dict:
     if sq in ("", "X", "x"):
         out["status"] = "not_tested"
         return out
-    m = NARSNET.match(sq)
+    spaced = re.sub(r"\s+", " ", cell).strip()
+    m = NARSNET.match(spaced) or NARSNET_BARE.match(spaced)
     if not m:
         return out
     n, pct, dec, lo, hi = m.groups()
