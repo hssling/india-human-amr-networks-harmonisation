@@ -103,3 +103,8 @@ def test_has_counts_tested_resistant_layout_with_commas():
     page = "Antibiotic\nNumber tested\nNumber resistant\n%R\nCefoxitin\n3,650\n2,319\n64\nOxacillin\n8,203\n5,100\n62\n"
     assert _has_counts(page, "narsnet")
     assert not _has_counts("Figure 13 - Resistance profile\n89\n85\n81\n73\n", "narsnet")
+
+
+def test_has_counts_number_and_percent_sign_layout_2018():
+    from hnet.inventory import _has_counts
+    assert _has_counts("Antibiotic tested\nNumber\n%R\nCefoxitin\n10607\n63%\n6645\n60%\n3962\n69%\n", "narsnet")

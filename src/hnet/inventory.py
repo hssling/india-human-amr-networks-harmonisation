@@ -75,6 +75,8 @@ def _has_counts(page_text: str, network: str) -> bool:
     if re.search(r"\d+\s+\(?\d+(?:\.\d+)?\)?\s+\d+(?:\.\d+)?\s*-\s*\d+(?:\.\d+)?", page_text):
         return True
     num = r"\d{1,3}(?:,\d{3})+|\d+"
+    if re.search(r"\bNumber\b", page_text) and len(re.findall(rf"(?:{num})\s+\d{{1,3}}(?:\.\d+)?\s?%", page_text)) >= 3:
+        return True  # 2018 layout: number tested and %R with a percent sign
     return bool(re.search(r"\btested\b", page_text, re.I)
                 and re.search(rf"(?:{num})\s+(?:{num})\s+\d{{1,3}}(?:\.\d+)?\b", page_text))
 

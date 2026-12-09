@@ -122,3 +122,28 @@ def test_narsnet_2020_pooled_and_specimen_groups():
     assert cell(df, "Cefoxitin", "Blood+PA+OSBF") == "8,203 4,664 57"
     assert cell(df, "Doxycycline", "PA+OSBF") == "2,867 402 14"
     assert df["row_label"].nunique() == 8
+
+
+def test_amrsn_percent_printed_before_counts_is_reordered():
+    from hnet.extract import amrsn_order
+    assert amrsn_order("(55) 367/698") == "367/698 (55)"
+    assert amrsn_order("367/698 (55)") == "367/698 (55)"
+
+
+def test_narsnet_2021_rotated_subheaders_use_label_spans():
+    p = REPO_ROOT / "data_raw" / "sources" / "narsnet2021.pdf"
+    if not p.exists():
+        pytest.skip("source PDF not available")
+    df = extract_table(p, 29, "6", "narsnet")
+    assert cell(df, "Cefotaxime", "Blood") == "1380 797 77"
+    assert cell(df, "Cefotaxime", "PA") == "5302 4045 76"
+    assert cell(df, "Amikacin", "Urine") == "12006 2323 19"
+
+
+def test_narsnet_2018_number_percent_groups():
+    p = REPO_ROOT / "data_raw" / "sources" / "narsnet2018.pdf"
+    if not p.exists():
+        pytest.skip("source PDF not available")
+    df = extract_table(p, 7, "4", "narsnet")
+    assert cell(df, "Cefoxitin", "Blood") == "3962 69%"
+    assert df[(df["row_label"] == "Cefoxitin") & (df["column_label"] == "Blood")].iloc[0]["status"] == "value"

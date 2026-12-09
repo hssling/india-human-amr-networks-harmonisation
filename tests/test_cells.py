@@ -106,3 +106,10 @@ def test_narsnet_resistant_count_inconsistent_with_percent_is_flagged():
 
 def test_narsnet_older_layouts_have_no_resistant_count():
     assert parse_narsnet("2278 (86) 85.0-87.8")["n_r"] is None
+
+
+def test_narsnet_2018_number_and_percent_sign_layout():
+    r = parse_narsnet("3962 69%")
+    assert r["status"] == "value"
+    assert (r["n_tested"], r["pct_r_printed"], r["pct_decimals"], r["n_r"]) == (3962, 69, 0, None)
+    assert parse_narsnet("10,607 63%")["n_tested"] == 10607

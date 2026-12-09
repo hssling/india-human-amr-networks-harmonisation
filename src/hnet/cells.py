@@ -19,6 +19,8 @@ _NUM = r"\d+(?:\.\d+)?"
 NARSNET = re.compile(r"^(\d+) ?\((\d+(?:\.(\d+))?)\)(?: ?(" + _NUM + r") ?- ?(" + _NUM + r"))?$")
 # 2018-2021 layout: number tested, number resistant, %R, with thousands commas ("3,650 2,319 64") (DEV-2)
 NARSNET_COUNTS = re.compile(r"^(\d{1,3}(?:,\d{3})+|\d+) (\d{1,3}(?:,\d{3})+|\d+) (\d+(?:\.(\d+))?)$")
+# 2018 layout: number tested and %R with a percent sign ("3962 69%") (DEV-3)
+NARSNET_PCT = re.compile(r"^(\d{1,3}(?:,\d{3})+|\d+) (\d+(?:\.(\d+))?) ?%$")
 NARSNET_BARE = re.compile(r"^(\d+) (\d+(?:\.(\d+))?) (" + _NUM + r") ?- ?(" + _NUM + r")$")
 # printed vs computed percent susceptible: consistent when the count lies in the rounding interval of the printed
 # percentage at its printed precision (hnet.rules.count_interval)
@@ -77,6 +79,12 @@ def parse_narsnet(cell: str) -> dict:
         lo, hi = count_interval(n, float(pct), d)
         flag = "" if lo <= k <= hi else f"printed {float(pct):g} != computed {100 * k / n:.1f}"
         out.update(status="value", n_tested=n, n_r=k, pct_r_printed=float(pct), pct_decimals=d, flag=flag)
+        return out
+    q = NARSNET_PCT.match(spaced)
+    if q:
+        n, pct, dec = q.groups()
+        out.update(status="value", n_tested=int(n.replace(",", "")), pct_r_printed=float(pct),
+                   pct_decimals=len(dec) if dec else 0)
         return out
     m = NARSNET.match(spaced) or NARSNET_BARE.match(spaced)
     if not m:

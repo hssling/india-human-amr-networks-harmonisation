@@ -1,0 +1,469 @@
+key_flag,cells
+"unmapped organism 'S. aureus, MSSA, MRSA and CoNS'",800
+unmapped organism 'MSSA',653
+unmapped organism 'CoNS',518
+unmapped organism 'Enterobacter species',366
+unmapped organism 'Citrobacter species',358
+unmapped organism 'Burkholderia cepacia',347
+unmapped organism 'Stenotrophomonas maltophilia',254
+"unmapped organism 'MRSA, MSSA, CoNS'",208
+unmapped organism 'DEC',85
+unmapped organism 'Klebseilla pneumoniae isolates',84
+unmapped antibiotic 'Mupirocin High Level',75
+unmapped antibiotic 'in',64
+unmapped organism 'Shigella sonnei',60
+unmapped organism 'Klebsiella pneumonia',60
+unmapped organism 'Shigella flexneri',60
+unmapped antibiotic 'Norfloxacin',57
+unmapped organism 'Klebsellia pneumoniae',56
+unmapped organism 'Aeromonas spp',55
+unmapped organism 'Salmonella species',51
+unmapped organism 'Susceptibility of Klebsiella pneumoniae',44
+unmapped antibiotic 'Piperacillin/ Tazobactam',42
+unmapped organism 'Klebsellia pnemoniae',40
+unmapped organism 'susceptibility of Citrobacter koseri',40
+unmapped organism 'Susceptibility of Citrobacter koserii',36
+unmapped organism 'Susceptibility of Enterobacter cloacae',36
+unmapped organism 'susceptibility of Enterobacter cloacae',36
+unmapped organism 'Aeromonas sppfrom Faeces',36
+unmapped organism 'S.Paratyphi A',35
+unmapped antibiotic 'Erythrom',32
+unmapped antibiotic 'ycin',32
+unmapped antibiotic 'Teicoplan',32
+unmapped antibiotic 'ne',32
+unmapped antibiotic 'e',32
+unmapped antibiotic 'Tigecyclin',32
+unmapped antibiotic 'Tetracycli',32
+unmapped antibiotic 'Vancomyc',32
+unmapped antibiotic '*Colistin represents percentage',31
+unmapped organism 'susceptibility of Klebsiella pneumoniae',28
+unmapped antibiotic 'n',28
+unmapped antibiotic 'Tested',27
+unmapped organism 'Shigella flexneri isolates',24
+unmapped antibiotic 'Cefuroxime',24
+unmapped antibiotic '*Colistin represents',22
+unmapped organism 'Aeromonas spp. isolates',18
+unmapped antibiotic 'AMA',18
+unmapped antibiotic 'Erythromyci',16
+unmapped antibiotic 'Mupirocin HL',16
+unmapped organism 'Salmonella spp faecal isolates',16
+unmapped antibiotic 'Tazobactam',15
+unmapped antibiotic 'Piperacillin/',15
+unmapped organism 'Burkholderia cepacia complex',14
+unmapped antibiotic 'Trimethoprim-sulfamethoxazo le',14
+unmapped antibiotic 'Ciprofloxaci n',12
+unmapped antibiotic 'Ciprofloxaci',12
+"unmapped antibiotic 'Abbreviations: OSBF, Other'",12
+unmapped organism 'Stenotrophomonas maltophilia.',12
+unmapped antibiotic '*Colistin',9
+unmapped antibiotic 'Amoxicillin/ Clavulanic acid',8
+unmapped organism 'Escherichia coli Diarrhoeagenic isolates',8
+unmapped organism 'Salmonella Typhimurium Faecal isolates',8
+unmapped antibiotic 'Amp-Sul',8
+unmapped antibiotic 'Piperacillin tazobactam',8
+unmapped antibiotic 'acid',8
+unmapped antibiotic 'Pefloxacin',8
+unmapped organism 'Salmonella enterica Typhi and Paratyphi',8
+unmapped antibiotic 'le',7
+unmapped antibiotic 'Trimethoprim-sulfamethoxazo',7
+unmapped antibiotic 'Piperacillin/Tazobactam',6
+"unmapped antibiotic 'Abbreviations: OSBF, Other sterile body fluids;'",6
+unmapped antibiotic '38/40 Nitrofurantoin (95)',5
+unmapped antibiotic '176/226 Tetracycline (77.9)',5
+unmapped antibiotic '297/488 Clindamycin (60.9)',5
+unmapped antibiotic '173/490 Cefoxitin (35.3)',5
+unmapped antibiotic '58/224 Penicillin (25.9)',5
+unmapped antibiotic '86/86 Vancomycin (100)',5
+unmapped antibiotic '335/336 Teicoplanin (99.7)',5
+unmapped antibiotic '375/381 Linezolid (98.4)',5
+unmapped antibiotic '159/335 Ciprofloxacin (47.5)',5
+unmapped antibiotic 'Trimethoprim-513/852 sulfamethoxazole (60.2)',5
+unmapped antibiotic 'Clindamycin 729/921 (79.2)',5
+unmapped antibiotic 'Ciprofloxacin 191/838 (22.8)',5
+unmapped antibiotic 'Tigecycline *0/0',5
+unmapped antibiotic 'Tetracycline 669/738 (90.7)',5
+unmapped antibiotic '860/863 Linezolid (99.7)',5
+unmapped antibiotic 'Mupirocin High 573/584 Level (98.1)',5
+unmapped antibiotic 'Tigecycline *0/1',5
+unmapped antibiotic 'Oxacillin *0/0',5
+unmapped antibiotic 'Erythromycin 492/955 (51.5)',5
+unmapped antibiotic 'Penicillin 60/737 (8.1)',5
+unmapped antibiotic 'Teicoplanin 877/880 (99.7)',5
+unmapped antibiotic 'Cefoxitin 686/958 (71.6)',5
+unmapped antibiotic 'Vancomycin 565/565 (100)',5
+unmapped antibiotic '148/488 Erythromycin (30.3)',5
+unmapped antibiotic '82/123 Ampicillin (66.7)',5
+unmapped antibiotic 'Sulfamethoxazole',5
+unmapped antibiotic '123/125 Vancomycin (98.4)',5
+unmapped antibiotic '124/126 Teicoplanin (98.4)',5
+unmapped antibiotic 'Fosfomycin *0/0',5
+unmapped antibiotic '3/40 Ciprofloxacin (7.5)',5
+unmapped antibiotic '123/126 Linezolid (97.6)',5
+unmapped antibiotic '73/119 Gentamicin HL (61.3)',5
+unmapped antibiotic 'Trimethoprim-199/379 sulfamethoxazol (52.5) e',5
+unmapped antibiotic 'Trimethoprim/',5
+unmapped antibiotic '56/178 172/860 Ampicillin (31.5) (20)',4
+unmapped antibiotic 'Trimethoprim/Sul famethoxazole',4
+unmapped antibiotic 'Trimethoprim/ Sulfamethoxazo le',4
+unmapped antibiotic 'Gentamicin-H',4
+unmapped antibiotic 'Trimethopri m/ Sulfamethoxa zole',4
+unmapped antibiotic 'Piperacillin/T azobactam',4
+unmapped antibiotic 'Trimethoprim/ Sulfamethoxazole',4
+unmapped antibiotic '* Colistin',4
+unmapped antibiotic 'Ticarcillin-clavulanic',4
+unmapped antibiotic '158/179 740/926 Teicoplanin (88.3) (79.9)',4
+unmapped antibiotic '156/178 697/914 Vancomycin (87.6) (76.3)',4
+unmapped antibiotic '2016 2017 Total Total AMA n=180 n=937 (S%) (S%)',4
+unmapped antibiotic 'High Level Gentamicin',4
+unmapped antibiotic 'Ofloxacin',4
+unmapped antibiotic '122',4
+unmapped antibiotic 'AMR Research and',4
+unmapped antibiotic '16/33 181/251 Nitrofurantoin (48.5) (72.1)',4
+unmapped antibiotic '2/34 10/230 Ciprofloxacin (5.9) (4.3)',4
+unmapped antibiotic '27/102 208/812 Gentamicin HL (26.5) (25.6)',4
+unmapped antibiotic '170/179 860/910 Linezolid (95) (94.5)',4
+unmapped antibiotic '383/556 Amikacin (68.9)',3
+unmapped antibiotic '681/1025 Ceftazidime (66.4)',3
+unmapped antibiotic '230/448 Levofloxacin (51.3)',3
+unmapped antibiotic 'Piperacillin-974/1465 tazobactam (66.5)',3
+unmapped antibiotic '692 / 1104 Gentamicin (62.7)',3
+unmapped antibiotic '976/1476 Amikacin (66.1)',3
+unmapped antibiotic '810/824 Colistin* (98.3)',3
+unmapped antibiotic '891/1447 Meropenem (61.6)',3
+unmapped antibiotic '876/1441 Imipenem (60.8)',3
+unmapped antibiotic '858/1440 Ceftazidime (59.6)',3
+unmapped antibiotic '887/1442 Cefepime (61.5)',3
+unmapped antibiotic 'Piperacillin-tazobactam 598/805 (74.3)',3
+unmapped antibiotic 'Imipenem 431/635 (67.9)',3
+unmapped antibiotic 'Cefepime 567/835 (67.9)',3
+unmapped antibiotic 'Ceftazidime 571/846 (67.5)',3
+unmapped antibiotic 'Minocycline 754/1141 (66.1)',3
+unmapped antibiotic 'Colistin 0/0 (-)',3
+unmapped antibiotic 'Amikacin 350/1187 (29.5)',3
+unmapped antibiotic 'Levofloxacin 389/1297 (30)',3
+unmapped antibiotic 'Gentamicin 480/674 (71.2)',3
+unmapped antibiotic 'Tobramycin 306/428 (71.5)',3
+unmapped antibiotic 'Meropenem 613/855 (71.7)',3
+unmapped antibiotic 'Amikacin 616/850 (72.5)',3
+unmapped antibiotic 'Ciprofloxacin 425/644 (66)',3
+unmapped antibiotic 'Levofloxacin 505/758 (66.6)',3
+unmapped antibiotic '456 / 2397 Meropenem (19)',3
+unmapped antibiotic '1354 / Minocycline (63.7)',3
+unmapped antibiotic '409 / 2403 Imipenem (17)',3
+unmapped antibiotic '322 / 2314 Ceftazidime (13.9)',3
+unmapped antibiotic 'Piperacillin-434 / 2413 tazobactam (18)',3
+unmapped antibiotic '385 / 2373 Cefepime (16.2)',3
+unmapped antibiotic '645/1196 Levofloxacin (53.9)',3
+unmapped antibiotic '645 / 1407 Ciprofloxacin (45.8)',3
+unmapped antibiotic '414 / 660 Tobramycin (62.7)',3
+unmapped antibiotic 'Colistin 180/194 (92.8)',3
+unmapped antibiotic 'Meropenem 429/1419 (30.2)',3
+unmapped antibiotic 'ctam',3
+unmapped antibiotic 'Antibiotics',3
+unmapped antibiotic 'Imipenem 319/1234 (25.9)',3
+unmapped antibiotic 'TMP / SMX',3
+unmapped antibiotic 'Piperacillin-343/1333 tazobactam (25.7)',3
+unmapped antibiotic 'Cefepime 314/1392 (22.6)',3
+unmapped antibiotic 'Ceftazidime 277/1333 (20.8)',3
+unmapped antibiotic '448 / 1891 Levofloxacin (23.7)',3
+unmapped antibiotic '518 / 2361 Amikacin (21.9)',3
+unmapped antibiotic '1618/1666 Colistin* (97.1)',3
+unmapped antibiotic 'Piperacillin-265/2139 tazobactam (12.4)',3
+unmapped antibiotic '470/717 Levofloxacin (65.6)',3
+unmapped antibiotic '634/826 Amikacin (76.8)',3
+unmapped antibiotic '717/742 Colistin* (96.6)',3
+unmapped antibiotic '365/583 Ceftazidime (62.6)',3
+unmapped antibiotic '922/948 Colistin* (97.3)',3
+unmapped antibiotic '299/1270 Amikacin (23.5)',3
+unmapped antibiotic '846/1136 Minocycline (74.5)',3
+unmapped antibiotic '143/831 Levofloxacin (17.2)',3
+unmapped antibiotic 'Piperacillin-395/583 tazobactam (67.8)',3
+"unmapped antibiotic 'Abbreviations: OSBF, Other sterile'",3
+unmapped antibiotic 'Piperacillin/Tazoba',3
+unmapped antibiotic '372/576 Cefepime (64.6)',3
+unmapped antibiotic '379/583 Meropenem (65)',3
+unmapped antibiotic '312/322 Colistin* (96.9)',3
+unmapped antibiotic '361/583 Imipenem (61.9)',3
+unmapped antibiotic 'Piperacillin-206/1270 tazobactam (16.2)',3
+unmapped antibiotic '186/1270 Meropenem (14.6)',3
+unmapped antibiotic '158/1270 Imipenem (12.4)',3
+unmapped antibiotic '152/1270 Ceftazidime (12)',3
+unmapped antibiotic '193/1264 Cefepime (15.3)',3
+unmapped antibiotic '212/1125 Levofloxacin (18.8)',3
+unmapped antibiotic '1374/1775 Minocycline (77.4)',3
+unmapped antibiotic '402/2142 Amikacin (18.8)',3
+unmapped antibiotic '683/1022 Meropenem (66.8)',3
+unmapped antibiotic '634/1020 Imipenem (62.2)',3
+unmapped antibiotic '213/2121 Cefepime (10)',3
+unmapped antibiotic '199/2142 Ceftazidime (9.3)',3
+unmapped antibiotic '178/2139 Imipenem (8.3)',3
+unmapped antibiotic '208/2142 Meropenem (9.7)',3
+unmapped antibiotic '1672/1736 Colistin* (96.3)',3
+unmapped antibiotic '695/1011 Cefepime (68.7)',3
+unmapped antibiotic 'Piperacillin-665/1020 tazobactam (65.2)',3
+unmapped antibiotic '222/1443 Imipenem (15.4)',3
+unmapped antibiotic '220/1448 Meropenem (15.2)',3
+unmapped antibiotic '402/614 Ciprofloxacin (65.5)',3
+unmapped antibiotic '278/401 Tobramycin (69.3)',3
+unmapped antibiotic 'Piperacillin-245/1446 tazobactam (16.9)',3
+unmapped antibiotic '424/669 Levofloxacin (63.4)',3
+unmapped antibiotic '311/1254 Amikacin (24.8)',3
+unmapped antibiotic '27/29 Colistin* (93.1%)',3
+unmapped antibiotic '416/637 Gentamicin (65.3)',3
+unmapped antibiotic '557/784 Amikacin (71)',3
+unmapped antibiotic '595/629 Colistin* (94.6%)',3
+unmapped antibiotic '506/769 Meropenem (65.8)',3
+unmapped antibiotic '419/652 Imipenem (64.3)',3
+unmapped antibiotic '498/757 Ceftazidime (65.8)',3
+unmapped antibiotic '474/731 Cefepime (64.8)',3
+unmapped antibiotic 'Piperacillin-524/745 tazobactam (70.3)',3
+unmapped antibiotic '259/1310 Levofloxacin (19.8)',3
+unmapped antibiotic '726/1267 Minocycline (57.3)',3
+unmapped antibiotic '195/1401 Cefepime (13.9)',3
+unmapped antibiotic '187/1410 Ceftazidime (13.3)',3
+unmapped antibiotic '845/1271',3
+unmapped antibiotic '(66.5%)',3
+unmapped antibiotic '302/311',3
+unmapped antibiotic '407/2563 Imipenem (15.9)',3
+unmapped antibiotic 'Piperacillin-397/2593 tazobactam (15.3)',3
+unmapped antibiotic '320/2574 Cefepime (12.4)',3
+unmapped antibiotic '292/2426 Ceftazidime (12)',3
+unmapped antibiotic '(64.5%)',3
+unmapped antibiotic '421/2140 Levofloxacin (19.7)',3
+unmapped antibiotic '717/1112',3
+unmapped antibiotic '(65.5%)',3
+unmapped antibiotic '833/1272',3
+unmapped antibiotic '(67.3%)',3
+unmapped antibiotic '877/1304',3
+unmapped antibiotic '(73.1%)',3
+unmapped antibiotic '903/1236',3
+unmapped antibiotic '625/1130',3
+unmapped antibiotic '(55.3%)',3
+unmapped antibiotic '*Colistin represents percentage Intermediate',3
+unmapped antibiotic '410/2611 Meropenem (15.7)',3
+unmapped antibiotic '1056/1124 Colistin* (94%)',3
+unmapped antibiotic '497/2281 Amikacin (21.8)',3
+unmapped antibiotic '1439/2352 Minocycline (61.2)',3
+unmapped antibiotic '(63.8%)',3
+unmapped antibiotic '944/1325',3
+unmapped antibiotic '(71.2%)',3
+unmapped antibiotic '604/962',3
+unmapped antibiotic '(62.8%)',3
+unmapped antibiotic '474/712',3
+unmapped antibiotic '(66.6%)',3
+unmapped antibiotic '708/1110',3
+unmapped antibiotic '(97.1%)',3
+unmapped antibiotic 'Ampicillin 3011 85.1',2
+unmapped antibiotic 'Trimethoprim-174/200 91/107 sulfamethoxazole (87) (85)',2
+unmapped antibiotic '*4/4 *0/0 Chloramphenicol (-) (-)',2
+unmapped antibiotic '81/125 42/67 Levofloxacin (64.8) (62.7)',2
+unmapped antibiotic 'Gentamicin 621/1084 345/994 125/252 HL (57.3) (34.7) (49.6)',2
+unmapped antibiotic '945/1124 123/1071 219/284 (84.1) (11.5) (77.1)',2
+unmapped antibiotic '1195/1549 1421/1467 468/654 Teicoplanin (76.9) (96.9) (71.6)',2
+unmapped antibiotic 'Gentamicin 405/1126 683/1208 161/463 HL (35.9) (56.5) (34.8)',2
+unmapped antibiotic '1481/1546 1429/1437 624/661 Linezolid (95.5) (99.4) (94.4)',2
+unmapped antibiotic 'Linezolid 1152/1169 1136/1198 305/316 (98.5) (94.8) (96.5)',2
+unmapped antibiotic 'Vancomycin 1137/1170 916/1185 300/312 (97.2) (77.3) (96.2)',2
+unmapped antibiotic 'Teicoplanin 1146/1170 952/1188 303/312 (97.9) (80.1) (97.1)',2
+unmapped antibiotic '1169/1569 1419/1475 454/671 Vancomycin (74.3) (96.2) (67.7)',2
+unmapped antibiotic '162/1424 1143/1394 46/573 Ampicillin (11.4) (82) (8)',2
+unmapped antibiotic 'Levofloxacin 49/90 35/57 (54.4%) (61.4%)',2
+unmapped antibiotic 'Trimethoprim-193/234 117/136 sulfamethoxazole (82.5%) (86%)',2
+unmapped antibiotic 'Chloramphenicol *3/3 *0/0 (-)',2
+unmapped antibiotic '932/1100 310/1463 208/256 Ampicillin (84.7) (21.2) (81.3)',2
+unmapped antibiotic 'Minocycline 191/225 108/131 (84.9%) (82.4%)',2
+unmapped antibiotic 'Meropenem 199/241 123/143 (82.6%) (86%)',2
+unmapped antibiotic 'Ceftazidime 180/237 101/140 (75.9%) (72.1%)',2
+unmapped antibiotic 'Ticarcillin-13/58 10/42 clavulanic acid (22.4%) (23.8%)',2
+unmapped antibiotic 'Ceftazidime 173/226 115/146 (76.5) (78.8)',2
+unmapped antibiotic 'Minocycline 516/533 216/220 (96.8) (98.2)',2
+unmapped antibiotic 'Levofloxacin 487/533 206/220 (91.4) (93.6)',2
+unmapped antibiotic 'Trimethoprim-379/416 151/161 sulfamethoxazole (91.1) (93.8)',2
+unmapped antibiotic 'Chloramphenicol 21/35 *8/17 (60) (-)',2
+unmapped antibiotic 'Vancomyci 1756 / 1866 1269 / 1804 488 / 545 n (94.1) (70.3) (89.5)',2
+unmapped antibiotic '1655 / 1779 1130 / 1567 440 / 502 Teicoplanin (93) (72.1) (87.6)',2
+unmapped antibiotic 'Gentamicin 975 / 1763 594 / 1691 271 / 527 HL (55.3) (35.1) (51.4)',2
+unmapped antibiotic '1394 / 1804 334 / 1699 340 / 524 Ampicillin (77.3) (19.7) (64.9)',2
+unmapped antibiotic '1823 / 1866 1676 / 1804 532 / 545 Linezolid (97.7) (92.9) (97.6)',2
+unmapped antibiotic '2 / 36 *0 / Ceftazidime (5.6) (-)',2
+unmapped antibiotic '698/731 167/173 Minocycline (95.5) (96.5)',2
+unmapped antibiotic 'Ticarcillin-*1/4 *1/2 clavulanic acid (-) (-)',2
+unmapped antibiotic '936/990 1011/1511 241/264 Teicoplanin (94.5) (66.9) (91.3)',2
+unmapped antibiotic '27/50 *1/3 Chloramphenicol (54) (-)',2
+unmapped antibiotic 'Gentamicin 480/839 486/1362 136/249 HL (57.2) (35.7) (54.6)',2
+unmapped antibiotic 'TMP/SMX 4241 71.3',2
+"unmapped antibiotic 'Abbreviations: OSBF, Other sterile body fluids",2
+"PA, Pus Cotrimoxazole)'",2
+"unmapped antibiotic 'Ciprofloxacin 13,866 9,886 71 4,164 3,094 74'",2
+"unmapped antibiotic '12,336 5,761 47 3,973 2,066 52 Amikacin'",2
+"unmapped antibiotic 'Meropenem 2,746 1,519 55 877 526 60'",2
+unmapped antibiotic '1825/1975 805/1836 796/872 Linezolid (92.4) (98.3) (91.3)',2
+unmapped antibiotic '688/1808 972/1674 280/829 Gentamicin HL (38.1) (58.1) (33.8)',2
+"unmapped antibiotic 'Cefotaxime 12,178 9,560 79 3,859 3,076 80'",2
+"unmapped antibiotic 'Cefepime 10,973 7,495 68 3,703 2,588 70'",2
+"unmapped antibiotic 'Piperacillin/ 12,013 6,151 51 4,199 2,330 56 Tazobactam'",2
+"unmapped antibiotic 'Imipenem 13,854 5,930 43 4,386 2,057 47'",2
+"unmapped antibiotic 'Ertapenem 3,529 1,881 53 1,004 494 49'",2
+unmapped antibiotic 'Ticarcillin-*1/2 *0/1 clavulanic acid (-) (-)',2
+"unmapped antibiotic '11,614 7,224 62 3,095 2,080 67 TMP/SMX'",2
+"unmapped antibiotic 'Colistin 2,119 59 3 438 11 3'",2
+unmapped antibiotic 'Meropenem 84 / 116 44 / 60 (72.4) (73.3)',2
+unmapped antibiotic 'Minocycline 90 / 117 52 / 63 (76.9) (82.5)',2
+unmapped antibiotic 'Levofloxacin 27 / 68 18 / 42 (39.7) (42.9)',2
+unmapped antibiotic 'Trimethoprim-98 / 115 50 / 59 sulfamethoxazole (85.2) (84.7)',2
+unmapped antibiotic 'Chloramphenicol *1 / 1 *0 / 0',2
+unmapped antibiotic '262/1764 1253/1650 113/810 Ampicillin (14.9) (75.9) (14)',2
+unmapped antibiotic '1497/2050 1755/1854 643/945 Vancomycin (73) (94.7) (68)',2
+unmapped antibiotic '1516/2023 1759/1845 673/944 Teicoplanin (74.9) (95.3) (71.3)',2
+unmapped antibiotic 'Trimethoprim-326/364 109/114 sulfamethoxazole (89.6) (95.6)',2
+unmapped antibiotic 'Ticarcillin-clavulanic 58/67 9/11 acid (86.6) (-)',2
+unmapped antibiotic 'Minocycline 330/349 105/109 (94.6) (96.3)',2
+unmapped antibiotic 'Levofloxacin 217/253 65/72 (85.8) (90.3)',2
+unmapped antibiotic 'Chloramphenicol 3/3 1/1 (-) (-)',2
+unmapped antibiotic 'Ceftazidime 45/72 6/15 (62.5) (-)',2
+unmapped antibiotic 'Ceftazidime 101 / 112 54 / 58 (90.2) (93.1)',2
+unmapped antibiotic 'Ticarcillin-*1 / 1 *1 / 1 clavulanic acid',2
+unmapped antibiotic 'Ticarcillin-clavulanic 36/102 19/49 acid (35.3) (38.8)',2
+unmapped antibiotic 'Trimethoprim-163/176 77/82 sulfamethoxazole (92.6) (93.9)',2
+unmapped antibiotic 'Minocycline 132/173 62/81 (76.3) (76.5)',2
+unmapped antibiotic 'Meropenem 160/180 72/84 (88.9) (85.7)',2
+unmapped antibiotic 'Ceftazidime 155/177 74/83 (87.6) (89.2)',2
+unmapped antibiotic 'Vancomycin 1367/1407 1156/1430 290/299 (97.2) (80.8) (97)',2
+unmapped antibiotic 'Levofloxacin 70/124 37/56 (56.5) (66.1)',2
+unmapped antibiotic 'Chloramphenicol 3/3 0/0 (-) (-)',2
+unmapped antibiotic '1358/1374 1381/1425 284/291 Linezolid (98.8) (96.9) (97.6)',2
+unmapped antibiotic 'Teicoplanin 1293/1322 1156/1410 255/262 (97.8) (82) (97.3)',2
+unmapped antibiotic '749/1320 441/1243 99/252 Gentamicin (56.7) (35.5) (39.3) HL',2
+unmapped antibiotic 'Ampicillin 1001/1248 183/1195 166/246 (80.2) (15.3) (67.5)',2
+unmapped antibiotic '166/198 90/106 Meropenem (83.8) (84.9)',2
+unmapped antibiotic '163/191 84/102 Minocycline (85.3) (82.4)',2
+unmapped antibiotic 'Ticarcillin-clavulanic 36/80 18/44 acid (45) (40.9)',2
+unmapped antibiotic '172/198 89/105 Ceftazidime (86.9) (84.8)',2
+unmapped antibiotic '1142/1164 1479/1630 264/276 Linezolid (98.1) (90.7) (95.7)',2
+unmapped antibiotic '977/1011 1006/1529 258/276 Vancomycin (96.6) (65.8) (93.5)',2
+unmapped antibiotic '646/730 166/173 Levofloxacin (88.5) (96)',2
+unmapped antibiotic 'Trimethoprim-501/573 151/169 sulfamethoxazole (87.4) (89.3)',2
+unmapped antibiotic 'Ceftazidime 1437 68.7',2
+unmapped antibiotic 'Imipenem 2365 48.4',2
+unmapped antibiotic 'Ertapenem 2969 53',2
+unmapped antibiotic '2304 82.3 Cefepime',2
+unmapped antibiotic 'Imipenem 2147 30.5',2
+unmapped antibiotic 'Ciprofloxacin 4312 73.2',2
+unmapped antibiotic 'Cefotaxime 4371 82.8',2
+unmapped antibiotic 'Ertapenem 2846 30.9',2
+unmapped antibiotic 'Cefotaxime 5568 80.2',2
+unmapped antibiotic 'Ceftazidime 2648 66',2
+unmapped antibiotic 'Cefepime 2427 72.1',2
+unmapped antibiotic 'Rifampicin',2
+unmapped antibiotic '4039 65.2 Cipro',2
+unmapped antibiotic '814/843 Teicoplanin (96.6)',1
+unmapped antibiotic '332/617 Gentamicin HL (53.8)',1
+unmapped antibiotic '466/733 Ampicillin (63.6)',1
+unmapped antibiotic '121/633 Ciprofloxacin (19.1)',1
+unmapped antibiotic '720/742 218/222 Minocycline (97%) (98.2%)',1
+unmapped antibiotic '42/84 16/31 Ceftazidime (50%) (51.6%)',1
+unmapped antibiotic '34/39 *14/16 Ticarcillin-clavulanic acid (87.2%) (-)',1
+unmapped antibiotic '(21.7)',1
+unmapped antibiotic '697/767 220/234 Levofloxacin (90.9%) (94%)',1
+unmapped antibiotic 'Nitrofurantoin 811/894',1
+unmapped antibiotic '(90.7)',1
+unmapped antibiotic '(97)',1
+unmapped antibiotic 'Fosfomycin 482/497',1
+unmapped antibiotic '(99.2)',1
+unmapped antibiotic 'Linezolid 722/728',1
+unmapped antibiotic '8/132 31/1009 85/1578 40/769 Oxacillin (6.1) (3.1) (5.4) (5.2)',1
+unmapped antibiotic '667/667 1581/1581 2960/2960 1676/1676 Vancomycin (100) (100) (100) (100)',1
+unmapped antibiotic '0/1867 0/3062 0/4578 0/2399 Cefoxitin (0) (0) (0) (0)',1
+unmapped antibiotic '165/1718 323/3222 397/4654 204/2417 Ciprofloxacin (9.6) (10) (8.5) (8.4)',1
+unmapped antibiotic '133/133 627/634 1280/1286 694/694 Tigecycline (100) (98.9) (99.5) (100)',1
+unmapped antibiotic '983/1193 2397/2859 3829/4473 1885/2223 Tetracycline (82.4) (83.8) (85.6) (84.8)',1
+unmapped antibiotic '1067/1802 2083/3373 3248/5044 1598/2497 Clindamycin (59.2) (61.8) (64.4) (64)',1
+unmapped antibiotic 'Trimethoprim-677/768 213/234 sulfamethoxazole (88.2%) (91%)',1
+unmapped antibiotic '1719/1735 2848/2956 2729/2775 948/953 Teicoplanin (99.1) (96.3) (98.3) (99.5)',1
+unmapped antibiotic '*2/2 *1/1 Chloramphenicol (-) (-)',1
+unmapped antibiotic '494/1813 822/3228 1251/4988 621/2490 Erythromycin (27.2) (25.5) (25.1) (24.9)',1
+unmapped antibiotic '1719 58.1 571 63 Ampicillin',1
+unmapped antibiotic 'Gentamicin (High) 2180 56.1 688 50.6',1
+unmapped antibiotic '1178 73.4 754 68.8 Ciprofloxacin',1
+unmapped antibiotic 'Linezolid 2459 5.7 754 8.6',1
+unmapped antibiotic 'Erythromycin 1206 72.3 590 73.1',1
+unmapped antibiotic 'Tetracycline* 1068 44.9 359 43.5',1
+unmapped antibiotic 'Cefoxitin 3732 55.7 2159',1
+unmapped antibiotic 'Clindamycin 2841 31.5 1857',1
+unmapped antibiotic 'Erythromycin 3256 63.4 2180',1
+unmapped antibiotic 'Gentamycin 3370 32 1834',1
+unmapped antibiotic 'Ciprofloxacin 3259 55.9 2141',1
+unmapped antibiotic 'Linezolid 3396 1.7 1885',1
+unmapped antibiotic 'TMP/SMX 2825 45.8 1423',1
+unmapped antibiotic 'Doxycycline 695 11.1 418',1
+unmapped antibiotic 'Tetracycline 1546 19.5 918',1
+unmapped antibiotic '300 / 334 171 / 190 Meropenem (89.8) (90.0)',1
+unmapped antibiotic '238 / 334 140 / 190 Minocycline (71.3) (73.7)',1
+unmapped antibiotic '172 / 334 105 / 190 Levofloxacin (51.5) (55.3)',1
+unmapped antibiotic 'Trimethoprim-285 / 326 168 / 190 sulfamethoxazole (87.4) (88.4)',1
+unmapped antibiotic 'Chloramphenicol 13 / 26 (-) 5 / 10 (-)',1
+unmapped antibiotic '2017 2018 2019 AMA N=1870 N=3445 N=5185 N=2582 (S%) (S%) (S%) (S%)',1
+unmapped antibiotic '324/358 86/89 Levofloxacin (90.5) (96.6)',1
+unmapped antibiotic '332/346 85/88 Minocycline (96) (96.6)',1
+unmapped antibiotic '41/73 *10/18 Ceftazidime (56.2) (-)',1
+unmapped antibiotic '28/33 *7/7 Ticarcillin-clavulanic acid (84.8) (-)',1
+unmapped antibiotic 'Ciprofloxacin 127/585',1
+unmapped antibiotic '(98.4)',1
+unmapped antibiotic 'Gentamicin HL 438/734',1
+unmapped antibiotic '(59.7)',1
+unmapped antibiotic '(97.6)',1
+unmapped antibiotic 'Vancomycin 881/903',1
+unmapped antibiotic '(80.8)',1
+unmapped antibiotic 'Teicoplanin 855/869',1
+unmapped antibiotic 'Ampicillin 661/818',1
+unmapped antibiotic '778/785 Linezolid (99.1)',1
+unmapped antibiotic '737/856 Nitrofurantoin (86.1)',1
+unmapped antibiotic '476/520 Fosfomycin (91.5)',1
+unmapped antibiotic '823/860 Vancomycin (95.7)',1
+unmapped antibiotic 'Trimethoprim-318/359 83/90 sulfamethoxazole (88.6) (92.2)',1
+unmapped antibiotic 'Ticarcillin-*11/12 *5/6 clavulanic acid (-) (-)',1
+unmapped antibiotic '*8/9 *0/0 Chloramphenicol (-) (-)',1
+unmapped antibiotic 'Trimethoprim-901/927 sulfamethoxazole (97.2%)',1
+unmapped antibiotic 'Cefixime 582/601 (96.8%)',1
+unmapped antibiotic 'Ceftriaxone 845/863 (97.9%)',1
+unmapped antibiotic 'Chloramphenicol 771/799 (96.5%)',1
+unmapped antibiotic 'Azithromycin 536/556 (96.4%)',1
+unmapped antibiotic 'Ampicillin 843/906 (93%)',1
+unmapped antibiotic '722 Fosfomycin',1
+unmapped antibiotic '159/211 97/116 Ceftazidime (75.4) (83.6)',1
+unmapped antibiotic '741/817 328/356 Levofloxacin (90.7) (92.1)',1
+unmapped antibiotic '776/801 348/353 Minocycline (96.9) (98.6)',1
+unmapped antibiotic '*4/5 *3/4 Chloramphenicol (-) (-)',1
+unmapped antibiotic 'Trimethoprim-704/816 320/362 sulfamethoxazole (86.3) (88.4)',1
+unmapped antibiotic 'Pefloxacin 52/338 (15.4%)',1
+unmapped antibiotic 'Ofloxacin 0/9 (-)',1
+unmapped antibiotic 'Levofloxacin 3/58 (5.2%)',1
+unmapped antibiotic 'Ciprofloxacin 50/635 (7.9%)',1
+unmapped antibiotic 'Ciprofloxacin 1301 45.3 350',1
+unmapped antibiotic '265 38.9 76 Tobramycin',1
+unmapped antibiotic 'Ceftazidime 1216 79.4 655',1
+unmapped antibiotic '1677 66.1 825 Imipenem',1
+unmapped antibiotic 'Amikacin 1828 65.6 881',1
+unmapped antibiotic '866 84.1 331 Cefotaxime',1
+unmapped antibiotic '174 / Ciprofloxacin (11.4)',1
+unmapped antibiotic '603 / Gentamicin HL (44.2)',1
+unmapped antibiotic '1425 / Teicoplanin (92)',1
+unmapped antibiotic '1511 / Vancomycin (94.7)',1
+unmapped antibiotic '1019 / Ampicillin (66)',1
+unmapped antibiotic 'Minocycline 81 / 109 58 / 74 (74.3%) (78.4%)',1
+unmapped antibiotic 'Ceftazidime 91 / 103 64 / 68 (88.3%) (94.1%)',1
+unmapped antibiotic 'Levofloxacin 77 / 102 60 / 68 (75.5%) (88.2%)',1
+unmapped antibiotic 'Trimethoprim-99 / 102 68 / 68 sulfamethoxazole (97.1%) (100%)',1
+unmapped antibiotic 'Chloramphenicol 5 / 11 2 / 6',1
+unmapped antibiotic 'Meropenem 91 / 105 64 / 69 (86.7%) (92.8%)',1
+unmapped antibiotic 'Ticarcillin-clavulanic 2 / 3 1 / 2 acid',1
+unmapped antibiotic 'Amikacin 1240 39.3 319',1
+unmapped antibiotic 'Imipenem 1168 29.9 311',1
+unmapped antibiotic '1268 50.7 340 Ceftazidime',1
+unmapped antibiotic '1220 / Nitrofurantoin (79.7)',1
+unmapped antibiotic '268 53 137 Minocycline',1
+unmapped antibiotic '1537 / Linezolid (96.4)',1
+unmapped antibiotic 'Gentamycin 1045 59.5 509',1
+unmapped antibiotic 'Piperacillin-1144 31.6 304 tazobactam',1
+unmapped antibiotic '306 / 334 175 / 190 Ceftazidime (91.6) (92.1)',1
+unmapped antibiotic '2 / 11 (-) 1 / 7 (-) clavulanic acid',1

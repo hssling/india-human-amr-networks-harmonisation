@@ -1,0 +1,412 @@
+source_id,pdf_page,table_no,caption,cells,unparsed,flagged,unkeyed,error
+narsnet2017,5,3,Table 3: Resistance (%) in Enterococcus species,6,6,0,6,
+narsnet2017,6,4,Table 4: Resistance (%) in Staphylococcus aureus**,9,9,0,9,
+narsnet2017,7,5,Table 5: Resistance (%) in Escherichia coli,14,14,0,14,
+narsnet2017,9,6,Table 6: Resistance (%) in Klebsiella species,16,16,0,16,
+narsnet2017,12,7,Table 7: Resistance (%) in Pseudomonas species,6,4,2,6,
+narsnet2017,13,8,Table 8: Resistance (%) in Acinetobacter species,6,5,1,6,
+narsnet2018,7,4,Table 4: Resistance (%) in Staph. aureus observed in the year 2018,33,3,0,3,
+narsnet2018,7,5,Table 5: Resistance (%) in Enterococcus species observed in the year 2018,36,2,0,4,
+narsnet2018,10,6,Table 6: Resistance (%) in E. coli observed in year 2018,36,4,0,8,
+narsnet2018,11,7,Table 7: Resistance (%) in Klebsiella species observed in year 2018,36,4,0,12,
+narsnet2018,15,8,Table 8: Resistance (%) in Pseudomonas species,27,4,0,6,
+narsnet2018,16,9,Table 9: Resistance (%) in Acinetobacter species observed in year 2018,27,3,0,6,
+narsnet2018,17,10,Table 10: Resistance (%) in Salmonella enterica serotypes Typhi and Paratyphi isolated fro,0,0,0,0,KeyError: 'key_flag'
+narsnet2019,24,4,Table 4 Resistance profile of Staphylococcus aureus,24,0,1,0,
+narsnet2019,26,5,Table 5: Resistance profile of Enterococcus species,24,6,0,0,
+narsnet2019,29,6,Table 6: Resistance profile of E. coli,36,0,0,0,
+narsnet2019,32,7,Table 7: Resistance profile of Klebsiella species,20,0,1,20,
+narsnet2019,37,8,Table 8 Resistance profile of Salmonella enterica serotypes Typhi and Paratyphi isolated f,0,0,0,0,StopIteration: 
+narsnet2019,38,9,Table 9: Resistance profile observed in Pseudomonas species,32,0,0,4,
+narsnet2019,40,10,Table 10 Resistance profile observed in Acinetobacter species,40,0,1,4,
+narsnet2020,25,5,"Table 5. Resistance profile of Staphylococcus aureus (N= 9,639)",24,0,4,0,
+narsnet2020,29,7,Table 7. Specimen wise resistance profile of Enterococcus species,32,24,8,0,
+narsnet2020,33,8,"Table 8. Specimen wise resistance profile of E. coli (N=17,271 )",27,1,3,0,
+narsnet2020,35,9,"Table 9. Specimen wise resistance profile of Klebsiella species (N= 11,597)",30,0,2,3,
+narsnet2020,38,10,Table 10 Resistance profile of Salmonella enterica serotype Typhi and Paratyphi isolated,0,0,0,0,KeyError: 'key_flag'
+narsnet2020,39,11,"Table 11 Specimen wise resistance profile of Pseudomonas species (N = 6,220)",24,0,0,3,
+narsnet2020,42,12,"Table 12. Specimen wise resistance profile of Acinetobacter species (N= 4,959)",57,18,0,18,
+narsnet2021,24,4,Table 4: Resistance profile observed in Staphylococcus aureus,27,0,0,3,
+narsnet2021,26,5,Table 5- Resistance profile of Enterococcus species,40,0,0,0,
+narsnet2021,29,6,Table 6: Resistance profile of Escherichia coli,68,1,13,16,
+narsnet2021,32,7,Table 7: Resistance profile of Klebsiella species,60,4,0,16,
+narsnet2021,35,8,Table 8: Resistance profile of Salmonella enterica Typhi and Paratyphi,0,0,0,0,ValueError: no column anchors found for Table 8
+narsnet2021,36,9,Table 9: Resistance profile of Pseudomonas species,40,4,0,4,
+narsnet2021,38,10,Table 10: Resistance profile of Acinetobacter species,44,4,0,8,
+narsnet2022,36,5,"Table 5: Resistance profile of Staphylococcus aureus (N=17,707)",27,0,0,0,
+narsnet2022,40,6,"Table 6- Resistance profile of Enterococcus species (N=11,072)",40,0,0,4,
+narsnet2022,44,7,"Table 7: Resistance profile of Escherichia coli (N=39,620)",68,0,0,8,
+narsnet2022,47,8,"Table 8: Resistance profile of Klebsiella species (N=24,377)",64,4,0,12,
+narsnet2022,51,9,Table 9: Resistance profile of Salmonella enterica Typhi and Paratyphi (N=444),0,0,0,0,ValueError: no column anchors found for Table 9
+narsnet2022,53,10,Table 10: Resistance profile of Pseudomonas species (N=14684),44,10,0,8,
+narsnet2022,56,11,"Table 11: Resistance profile of Acinetobacter species (N=11,782)",48,4,0,8,
+narsnet2023,30,6,"Table 6 - Resistance profile of Staphylococcus aureus (N=17,337)",27,0,0,0,
+narsnet2023,34,7,"Table 7 - Resistance profile of Enterococcus species (N=11,072)",44,0,0,0,
+narsnet2023,38,8,"Table 8- Resistance profile of Escherichia coli (N=48,239)",68,0,0,0,
+narsnet2023,41,9,"Table 9 - Resistance profile of Klebsiella species (N=24,377)",60,0,0,0,
+narsnet2023,45,10,Table 10 - Resistance profile of Salmonella enterica Typhi and Paratyphi (N=623) from bloo,8,7,0,8,
+narsnet2023,47,11,"Table 11 - Resistance profile of Pseudomonas species (N=16,037)",48,4,0,12,
+narsnet2023,50,12,"Table 12 - Resistance profile of Acinetobacter species (N=14,700)",48,0,0,0,
+narsnet2024,25,6,"Table 6: Resistance profile of Staphylococcus aureus (N=23,909)",27,0,0,0,
+narsnet2024,29,7,"Table 7: Resistance profile of Enterococcus species (N=19,976)",44,0,0,0,
+narsnet2024,34,8,"Table 8: Resistance profile of Escherichia coli (N=64,254)",68,0,0,0,
+narsnet2024,38,9,"Table 9: Resistance profile of Klebsiella species (N=44,725)",60,0,0,0,
+narsnet2024,40,10,Table 10: Resistance profile of Salmonella enterica Typhi and Paratyphi (N=942) from blood,0,0,0,0,ValueError: no column anchors found for Table 10
+narsnet2024,41,11,Table 11: Resistance profile of Shigella species (N=81) from stool specimen,0,0,0,0,ValueError: no column anchors found for Table 11
+narsnet2024,43,12,"Table 12: Resistance profile of Pseudomonas species (N=21,808)",48,4,0,12,
+narsnet2024,46,13,"Table 13: Resistance profile of Acinetobacter species (N=19,122)",48,0,0,4,
+narsnet2024,48,14,Table 14: Resistance profile of Vibrio cholerae (N=240),0,0,0,0,ValueError: no column anchors found for Table 14
+narsnet2025,22,6,"Table 6: Resistance profile of Staphylococcus aureus (N=23,507)",27,0,0,0,
+narsnet2025,26,7,"Table 7: Resistance profile of Enterococcus species (N=22,318)",44,0,0,0,
+narsnet2025,30,8,"Table 8: Resistance profile of Escherichia coli (N=68,341)",72,0,0,4,
+narsnet2025,34,9,"Table 9: Resistance profile of Klebsiella species (N=52,597)",64,0,4,4,
+narsnet2025,36,10,Table 10: Resistance profile of Salmonella enterica Typhi and Paratyphi (N=1145) from,0,0,0,0,KeyError: 'key_flag'
+narsnet2025,37,11,Table 11: Resistance profile of Salmonella enterica Typhi and Paratyphi (N=31) from stool,0,0,0,0,ValueError: no column anchors found for Table 11
+narsnet2025,39,12,"Table 12: Resistance profile of Pseudomonas species (N=26,637)",48,4,0,12,
+narsnet2025,42,13,"Table 13: Resistance profile of Acinetobacter species (N=22,711)",48,0,0,4,
+narsnet2025,44,14,Table 14: Resistance profile of Vibrio cholerae (N=106),0,0,0,0,ValueError: no column anchors found for Table 14
+amrsn2019,33,2.4.1,Table 2.4.1: Yearly susceptibility trend of E. coli isolated from all samples (except faec,56,0,4,0,
+amrsn2019,34,2.4.2,Table 2.4.2: Yearly susceptibility trend of Klebsellia pneumoniae isolated from all sample,56,0,6,56,
+amrsn2019,35,2.4.3,Table 2.4.3: Yearly susceptibility trend of Citrobacter species isolated from all samples,56,0,14,56,
+amrsn2019,36,2.4.4,Table 2.4.4: Yearly susceptibility trend of Enterobacter species isolated from all samples,56,0,13,56,
+amrsn2019,45,3.2,Table 3.2: Susceptibility pattern of Salmonella species isolated from Blood,10,10,10,10,
+amrsn2019,48,3.5,Table 3.5: Susceptibility pattern of Salmonella Paratyphi A from Blood across different,0,0,0,0,ValueError: no column anchors found for Table 3.5
+amrsn2019,65,4.1,Table 4.1: Location-wise susceptible percentage of A. baumannii isolated from all samples,36,0,4,0,
+amrsn2019,65,4.2,Table 4.2: Sample-wise susceptible percentage of A. baumannii,27,9,27,27,
+amrsn2019,66,4.3,Table 4.3: Yearly susceptible trend of A. baumannii isolated from all samples,36,0,5,0,
+amrsn2019,68,4.5,Table 4.5: Location-wise susceptible percentage of Pseudomonas aeruginosa isolated from,44,0,0,0,
+amrsn2019,68,4.6,Table 4.6: Sample-wise susceptible percentage of Pseudomonas aeruginosa,33,11,33,33,
+amrsn2019,69,4.7,Table 4.7: Yearly susceptible trend of Pseudomonas aeruginosa isolated from all samples,44,0,0,0,
+amrsn2019,71,4.9,Table 4.9: Location-wise susceptible percentage of Burkholderia cepacia isolated from all,28,0,1,28,
+amrsn2019,71,4.10,Table 4.10: Sample-wise susceptible percentage of Burkholderia cepacia,14,7,14,14,
+amrsn2019,72,4.11,Table 4.11: Yearly susceptible trend of Burkholderia cepacia isolated from all samples.,28,0,4,28,
+amrsn2019,73,4.12,Table 4.12: Location-wise susceptible percentage of Stenotrophomonas maltophilia isolated,24,0,2,24,
+amrsn2019,73,4.13,Table 4.13: Sample-wise susceptible percentage of Stenotrophomonas maltophilia.,12,6,12,12,
+amrsn2019,74,4.14,Table 4.14: Yearly susceptible trend of Stenotrophomonas maltophilia isolated from all,24,0,4,24,
+amrsn2019,81,5.2,Table 5.2: Susceptible pattern of Aeromonas spp,0,0,0,0,ValueError: no column anchors found for Table 5.2
+amrsn2019,81,5.3,Table 5.3: Yearly susceptible trends of Aeromonas spp,24,0,6,24,
+amrsn2019,81,5.4,Table 5.4: Susceptible pattern of Shigella species,0,0,0,0,ValueError: no column anchors found for Table 5.4
+amrsn2019,82,5.5,Table 5.5: Yearly susceptible trends of Shigella flexneri,15,0,0,15,
+amrsn2019,83,5.6,Table 5.6: Yearly susceptible trends of Shigella sonnei,15,0,0,15,
+amrsn2019,84,5.8,Table 5.8: Susceptible pattern of Vibrio cholerae and Vibrio spp,0,0,0,0,ValueError: no column anchors found for Table 5.8
+amrsn2019,84,5.9,Table 5.9: Yearly susceptible trends of Vibrio cholerae,15,0,0,3,
+amrsn2019,90,6.1,"Table 6.1: Percentage susceptibility of S. aureus, MRSA, MSSA and CoNS isolated from all",52,0,2,28,
+amrsn2019,91,6.2,"Table 6.2: Location-wise susceptibility of MRSA, MSSA, CoNS from all samples",208,208,0,208,
+amrsn2019,92,6.3,Table 6.3: Susceptibility pattern of Staphylococcus aureus isolated from all samples excep,0,0,0,0,ValueError: no column anchors found for Table 6.3
+amrsn2019,93,6.4,Table 6.4: Year wise susceptibility trends of Staphylococcus aureus from all samples,52,0,2,4,
+amrsn2019,95,6.6,Table 6.6: Year wise susceptibility trends of MRSA from all samples,52,0,2,4,
+amrsn2019,97,6.8,Table 6.8: Year wise susceptibility trends of MSSA from All Samples,52,0,2,52,
+amrsn2019,98,6.9,Table 6.9: Susceptibility percentages of CoNS isolated from all specimens,0,0,0,0,ValueError: no column anchors found for Table 6.9
+amrsn2019,100,6.11,Table 6.11: Year wise susceptibility trends of CoNS from All Samples,48,0,1,48,
+amrsn2019,101,6.12,Table 6.12: Susceptibility pattern of Enterococci from all samples except urine,10,10,10,10,
+amrsn2019,102,6.13,Table 6.13: Susceptibility pattern of Enterococci from Urine,8,8,0,0,
+amrsn2019,103,6.14,"Table 6.14: Susceptibility pattern of Enterococci from all samples across OPD, Ward and",64,64,0,0,
+amrsn2019,103,6.15,Table 6.15: Year wise susceptibility trends of Enterococcus faecalis from all samples,32,0,1,0,
+amrsn2019,104,6.16,Table 6.16: Year wise susceptibility trends of Enterococcus faecium from all samples,28,0,0,0,
+amrsn2019,105,6.17,Table 6.17: Susceptibility Percentage of Enterococcus faecalis from Total (Except Faeces &,0,0,0,0,ValueError: no column anchors found for Table 6.17
+amrsn2019,105,6.18,Table 6.18: Susceptibility Percentage of Enterococcus faecium from Total (Except Faeces & ,0,0,0,0,ValueError: no column anchors found for Table 6.18
+amrsn2019,106,6.19,"Table 6.19: Antibiotic resistance genes phenotypically resistant isolates of S. aureus, Co",0,0,0,0,ValueError: no column anchors found for Table 6.19
+amrsn2020,75,3.6,Table 3.6. Yearly susceptibility trend of E. coli isolated from all samples (except faeces,50,0,6,0,
+amrsn2020,76,3.7,Table 3.7. Yearly susceptibility trend of Klebsiella pneumoniae isolated from all samples,50,0,6,0,
+amrsn2020,77,3.8,Table 3.8. Yearly susceptibility trend of Citrobacter species isolated from all samples (e,50,0,6,50,
+amrsn2020,78,3.9,Table 3.9. Yearly susceptibility trend of Enterobacter species isolated from all samples,50,0,6,50,
+amrsn2020,95,4.1,Table 4.1: Susceptibility pattern of Salmonella species from blood,20,20,0,20,
+amrsn2020,97,4.4,Table 4.4: Yearly susceptibility trends of Salmonella Typhi from Blood,45,0,6,5,
+amrsn2020,98,4.5,Table 4.5: Yearly susceptibility trends of Salmonella Paratyphi A from Blood,28,0,3,0,
+amrsn2020,112,5.1,Table 5.1: Location-wise susceptible percentage of Pseudomonas aeruginosa isolated from,48,4,0,4,
+amrsn2020,113,5.2,Table 5.2: Sample-wise susceptible percentage of Pseudomonas aeruginosa,36,14,33,36,
+amrsn2020,114,5.3,Table 5.3: Yearly susceptibility trend of Pseudomonas aeruginosa isolated from all samples,60,5,0,5,
+amrsn2020,116,5.4,Table 5.4: Location-wise susceptible percentage of A. baumannii isolated from all samples,40,4,1,4,
+amrsn2020,116,5.5,Table 5.5: Sample-wise susceptible percentage of A. baumannii,30,12,27,30,
+amrsn2020,117,5.6,Table 5.6: Yearly susceptible trend of A. baumannii isolated from all samples except faece,0,0,0,0,ValueError: no column anchors found for Table 5.6
+amrsn2020,119,5.7,Table 5.7: Location-wise susceptible percentage of Stenotrophomonas maltophilia isolated,24,1,8,24,
+amrsn2020,120,5.8,Table 5.8: Sample-wise susceptible percentage of Stenotrophomonas maltophilia,6,6,6,6,
+amrsn2020,120,5.9,Table 5.9: Yearly susceptible trend of Stenotrophomonas maltophilia isolated from,24,0,4,24,
+amrsn2020,121,5.10,Table 5.10: Location-wise susceptible percentage of Burkholderia cepacia isolated,28,0,6,28,
+amrsn2020,122,5.11,Table 5.11: Sample-wise susceptible percentage of Burkholderia cepacia,14,7,14,14,
+amrsn2020,122,5.12,Table 5.12: Yearly susceptible trend of Burkholderia cepacia isolated from all samples,40,12,6,40,
+amrsn2020,130,6.1,Table 6.1: Susceptibility pattern of Aeromonas spp,6,0,3,6,
+amrsn2020,130,6.2,Table 6.2: Yearly susceptibility trend of Aeromonas spp,25,0,8,25,
+amrsn2020,131,6.3,Table 6.3: Susceptibility pattern of Shigella species,0,0,0,0,ValueError: no column anchors found for Table 6.3
+amrsn2020,132,6.4,Table 6.4: Yearly susceptibility trend of Shigella flexneri,20,0,4,20,
+amrsn2020,132,6.5,Table 6.5: Yearly susceptibility trend of Shigella sonnei,20,0,11,20,
+amrsn2020,133,6.6,Table 6.6: Susceptibility pattern of Vibrio cholerae and Vibrio spp,0,0,0,0,ValueError: no column anchors found for Table 6.6
+amrsn2020,133,6.7,Table 6.7: Yearly susceptibility trend of Vibrio cholerae,20,0,7,4,
+amrsn2020,134,6.8,Table 6.8 Susceptibility pattern of DEC in 2020,0,0,0,0,ValueError: no column anchors found for Table 6.8
+amrsn2020,135,6.9,Table 6.9 Yearly susceptibility trend of DEC,10,0,0,10,
+amrsn2020,140,7.1,"Table 7.1: Percentage susceptibility of S. aureus, MSSA, MRSA and CoNS isolated from all",52,0,2,28,
+amrsn2020,141,7.2,"Table 7.2: Location-wise susceptibility of S. aureus, MSSA, MRSA and CoNS from all samples",208,208,0,208,
+amrsn2020,146,7.4,Table 7.4: Year wise susceptibility trends of Staphylococcus aureus from all samples,65,0,2,5,
+amrsn2020,147,7.5,Table 7.5 Susceptible percentages of staphylococci isolated from blood,52,0,2,28,
+amrsn2020,148,7.6,Table 7.6 Susceptible percentages of staphylococci isolated from Superficial Infections,52,0,2,28,
+amrsn2020,149,7.7,Table 7.7 Susceptible percentages of staphylococci isolated from Deep Infections,52,0,6,28,
+amrsn2020,150,7.8,Table 7.8: Year wise susceptibility trends of MSSA from All Samples,65,0,2,65,
+amrsn2020,151,7.9,Table 7.9: Year wise susceptibility trends of MRSA from all samples,65,0,2,5,
+amrsn2020,152,7.10,Table 7.10: Susceptibility percentages of CoNS isolated from all specimens,0,0,0,0,ValueError: no column anchors found for Table 7.10
+amrsn2020,153,7.11,Table 7.11: Year wise susceptibility trends of CoNS from all Samples,55,0,1,55,
+amrsn2020,157,7.13,Table 7.13: Susceptibility pattern of enterococci from all samples except urine,10,10,10,10,
+amrsn2020,158,7.14,Table 7.14: Susceptibility pattern of enterococci from Urine,16,9,16,16,
+amrsn2020,158,7.15,"Table 7.15: Susceptibility pattern of enterococci from all samples across OPD, Ward and",64,64,0,0,
+amrsn2020,159,7.16,Table 7.16: Year wise susceptibility trends of Enterococcus faecalis from all samples,40,0,1,0,
+amrsn2020,160,7.17,Table 7.17: Year wise susceptibility trends of Enterococcus faecium from all samples,35,0,0,0,
+amrsn2020,171,8.4,Table 8.4- Susceptibility pattern of Klebsellia pnemoniae from all specimens,40,0,9,40,
+amrsn2020,172,8.5,Table 8.5- Susceptibiliy pattern of Acinetobacter baumanii from all specimens,36,0,15,0,
+amrsn2020,173,8.6,Table 8.6- Susceptibiliy pattern of Escherichia coli from all specimens,40,1,13,0,
+amrsn2020,173,8.7,Table 8.7- Susceptibiliy pattern of Pseudomonas aeruginosa from all specimens,32,0,13,0,
+amrsn2020,175,8.8,Table 8.8- Susceptibiliy pattern of Enterococcus faecium from all specimens,32,0,17,4,
+amrsn2020,175,8.9,Table 8.9- Susceptibiliy pattern of Staphylococcus aureus from all specimens,44,0,10,0,
+amrsn2020,177,8.11,Table 8.11- Susceptible pattern of Stenotrophomonas maltophilia from all specimens,20,0,9,20,
+amrsn2020,177,8.12,Table 8.12- Susceptible pattern of Burkholderia cepacia from all specimens,24,0,7,24,
+amrsn2021,61,2.6,Table 2.6. Yearly susceptibility trend of E. coli isolated from all samples (except faeces,66,13,8,12,
+amrsn2021,62,2.7,Table 2.7. Yearly susceptibility trend of Klebsiella pneumoniae isolated from all samples ,66,6,7,12,
+amrsn2021,63,2.8,Table 2.8. Yearly susceptibility trend of Citrobacter species isolated from all samples (e,60,0,7,60,
+amrsn2021,64,2.9,Table 2.9. Yearly susceptibility trend of Enterobacter species isolated from all samples (,60,0,7,60,
+amrsn2021,83,3.1,Table 3.1: Location-wise susceptible percentage of A. baumannii isolated from all samples ,40,4,0,4,
+amrsn2021,84,3.2,Table 3.2: Sample-wise susceptible percentage of A. baumannii,30,12,27,30,
+amrsn2021,84,3.3,Table 3.3: Yearly susceptible trend of A. baumannii isolated from all samples except faece,0,0,0,0,ValueError: no column anchors found for Table 3.3
+amrsn2021,86,3.4,Table 3.4: Location-wise susceptible percentage of Pseudomonas aeruginosa isolated from al,48,4,0,4,
+amrsn2021,87,3.5,Table 3.5: Sample-wise susceptible percentage of Pseudomonas aeruginosa,102,80,66,69,
+amrsn2021,88,3.6,Table 3.6: Yearly susceptible trend,0,0,0,0,ValueError: no column anchors found for Table 3.6
+amrsn2021,89,3.7,Table 3.7. Location-wise susceptible percentage of Stenotrophomonas maltophilia isolated f,24,0,8,24,
+amrsn2021,90,3.8,Table 3.8: Sample-wise susceptible percentage of Stenotrophomonas maltophilia,6,6,6,6,
+amrsn2021,90,3.9,Table 3.9: Yearly susceptible trend of Stenotrophomonas maltophilia isolated from all samp,0,0,0,0,ValueError: no column anchors found for Table 3.9
+amrsn2021,92,3.10,Table 3.10: Location-wise susceptible percentage of Burkholderia cepacia isolated from all,28,0,6,28,
+amrsn2021,92,3.11,Table 3.11: Sample-wise susceptible percentage of Burkholderia cepacia,14,7,14,14,
+amrsn2021,93,3.12,Table 3.12: Yearly susceptible trend of Burkholderia cepacia isolated from all samples,35,0,7,35,
+amrsn2021,100,4.1,"Table 4.1: Percentage susceptibility of S. aureus, MSSA, MRSA and CoNS isolated from all s",52,0,4,28,
+amrsn2021,101,4.2,"Table 4.2: Location-wise susceptibility of S. aureus, MSSA, MRSA and CoNS from all samples",128,128,0,128,
+amrsn2021,106,4.4,Table 4.4: Year wise susceptibility trends of Staphylococcus aureus from all samples,65,0,65,65,
+amrsn2021,107,4.5,Table 4.5 Susceptible percentages of staphylococci isolated from blood,52,0,1,28,
+amrsn2021,108,4.6,Table 4.6 Susceptible percentages of staphylococci isolated from Superficial Infections,52,0,2,28,
+amrsn2021,109,4.7,Table 4.7 Susceptible percentages of staphylococci isolated from Deep Infections,52,0,4,28,
+amrsn2021,110,4.8,Table 4.8: Year wise susceptibility trends of MSSA from All samples,78,0,2,78,
+amrsn2021,111,4.9,Table 4.9: Year wise susceptibility trends of MRSA from all samples,78,0,2,6,
+amrsn2021,112,4.10,Table 4.10: Susceptibility percentages of CoNS isolated from all specimens,0,0,0,0,ValueError: no column anchors found for Table 4.10
+amrsn2021,113,4.11,Table 4.11: Year wise susceptibility trends of CoNS from all Samples,55,0,55,55,
+amrsn2021,116,4.12,Table 4.12: Susceptibility pattern of enterococci from all samples except urine,10,10,10,10,
+amrsn2021,117,4.13,Table 4.13: Susceptibility pattern of enterococci from Urine,8,1,8,8,
+amrsn2021,118,4.14,"Table 4.14: Susceptibility pattern of enterococci from all samples across OPD, Ward and IC",64,64,0,0,
+amrsn2021,119,4.15,Table 4.15: Year wise susceptibility trends of Enterococcus faecium from all samples,32,4,28,32,
+amrsn2021,121,4.17,Table 4.17: Year wise susceptibility trends of Enterococcus faecalis from all samples,40,0,40,40,
+amrsn2021,144,6.1,Table 6.1: Susceptibility pattern of Salmonella species from blood,0,0,0,0,ValueError: no column anchors found for Table 6.1
+amrsn2021,145,6.3,Table 6.3: Yearly susceptibility trends of S. Typhi from Blood,0,0,0,0,ValueError: no column anchors found for Table 6.3
+amrsn2021,149,6.4,Table 6.4: Yearly susceptibility trends of S.Paratyphi A from Blood,35,0,4,35,
+amrsn2021,172,7.1,Table 7.1: Susceptible pattern of Aeromonas spp,0,0,0,0,ValueError: no column anchors found for Table 7.1
+amrsn2021,172,7.2,Table 7.2: Yearly susceptible trends of Aeromonas sppfrom Faeces,36,0,14,36,
+amrsn2021,173,7.3,Table 7.3: Susceptible pattern of Shigella species,0,0,0,0,ValueError: no column anchors found for Table 7.3
+amrsn2021,173,7.4,Table 7.4: Yearly susceptible trends of Shigella flexneri,25,0,5,25,
+amrsn2021,174,7.5,Table 7.5: Yearly susceptible trends of Shigella sonnei,25,0,12,25,
+amrsn2021,175,7.6,Table 7.6: Susceptible pattern of Vibrio cholerae and Vibrio spp,0,0,0,0,ValueError: no column anchors found for Table 7.6
+amrsn2021,175,7.7,Table 7.7: Yearly susceptible trends of Vibrio cholerae,25,0,8,5,
+amrsn2021,176,7.8,Table 7.8. Susceptible pattern of DEC,0,0,0,0,ValueError: no column anchors found for Table 7.8
+amrsn2021,176,7.9,Table 7.9 Yearly susceptible trend of DEC,15,0,0,15,
+amrsn2021,196,9.27,Table 9.27: AMS Pattern for Gram Negative Organisms causing BSIs in HAI Surveillance Netwo,0,0,0,0,StopIteration: 
+amrsn2021,197,9.28,"Table 9.28: AMS Pattern for Enterococcus species causing BSI, 2021",0,0,0,0,ValueError: no column anchors found for Table 9.28
+amrsn2021,197,9.29,"Table 9.29: AMS pattern for Staphylococcus aureus causing BSIs, 2021",3,3,0,0,
+amrsn2022,56,2.7,Table 2.7: Susceptibility percentages of E. coli isolates from blood,36,0,0,0,
+amrsn2022,57,2.8,Table 2.8: % Susceptibility of Klebsiella pneumoniae isolates from blood,36,0,0,0,
+amrsn2022,58,2.9,Table 2.9: % Susceptibility of Acinetobacter baumannii isolates from blood,27,0,0,0,
+amrsn2022,59,2.10,Table 2.10: % Susceptibility of P. aeruginosa isolates from blood,33,0,0,0,
+amrsn2022,60,2.11,Table 2.11: % Susceptibility of S. aureus isolates from blood,36,0,1,0,
+amrsn2022,61,2.12,Table 2.12: % Susceptibility of Salmonella Typhi isolates from blood,18,0,0,0,
+amrsn2022,62,2.13,Table 2.13: % Susceptibility of E. coli isolates from urine,42,0,0,0,
+amrsn2022,63,2.14,Table 2.14:% Susceptibility of Klebseilla pneumoniae isolates from urine,42,0,0,42,
+amrsn2022,64,2.15,Table 2.15: % Susceptibility of Pseudomonas aeruginosa isolates from urine,33,0,0,0,
+amrsn2022,65,2.16,Table 2.16: % Susceptibility of Enterococcus faecalis isolates from urine,27,0,0,0,
+amrsn2022,66,2.17,Table 2.17: % Susceptibility of Enterococcus faecium isolates from urine,27,0,0,0,
+amrsn2022,67,2.18,Table 2.18: % Susceptibility of E.coli isolates from Pus/exudates,39,0,1,0,
+amrsn2022,68,2.19,Table 2.19: % Susceptibility of S. aureus isolates from Pus/exudates,36,0,0,0,
+amrsn2022,69,2.20,Table 2.20 % Susceptibility of K. pneumoniae isolates from Pus/exudates,36,0,0,0,
+amrsn2022,70,2.21,Table 2.21: % Susceptibility of A. baumannii isolates from Pus/exudates,27,27,0,0,
+amrsn2022,71,2.22,Table 2.22: % Susceptibility of P. aeruginosa isolates from Pus/exudates,33,33,0,0,
+amrsn2022,72,2.23,Table 2.23: % Susceptibility of Salmonella spp faecal isolates from faecal samples,8,0,0,8,
+amrsn2022,72,2.24,Table 2.24: % Susceptibility of Aeromonas spp. isolates from faecal samples,10,0,0,10,
+amrsn2022,72,2.25,Table 2.25: % Susceptibility of Escherichia coli Diarrhoeagenic isolates from faecal sampl,8,0,0,8,
+amrsn2022,73,2.26,Table 2.26: % Susceptibility of Shigella flexneri isolates from faecal,12,0,1,12,
+amrsn2022,73,2.27,Table 2.27: % Susceptibility of Salmonella Typhimurium Faecal isolates from faecal,8,0,0,8,
+amrsn2022,81,3.6,Table 3.6: Yearly susceptibility trend of E. coli isolated from all samples (except faeces,60,0,10,0,
+amrsn2022,82,3.7,Table 3.7: Yearly susceptibility trend of Klebsiella pneumonia isolated from all samples (,60,0,7,60,
+amrsn2022,83,3.8,Table 3.8: Yearly susceptibility trend of Citrobacter species isolated from all samples (e,50,10,8,50,
+amrsn2022,84,3.9,Table 3.9: Yearly susceptibility trend of Enterobacter species isolated from all samples (,60,0,8,60,
+amrsn2022,100,4.1,Table 4.1: Susceptibility pattern of Salmonella species from blood,0,0,0,0,ValueError: no column anchors found for Table 4.1
+amrsn2022,102,4.3,Table 4.3: Yearly susceptibility trends of S. Typhi from Blood,0,0,0,0,ValueError: no column anchors found for Table 4.3
+amrsn2022,105,4.4,Table 4.4: Yearly susceptibility trends of S.Paratyphi A from blood,0,0,0,0,ValueError: no column anchors found for Table 4.4
+amrsn2022,128,5.1,Table 5.1: Location-wise susceptible percentage of Pseudomonas aeruginosa isolated from al,48,4,3,4,
+amrsn2022,128,5.2,Table 5.2: Sample-wise susceptible percentage of Pseudomonas aeruginosa,36,14,33,36,
+amrsn2022,129,5.3,Table 5.3: Yearly susceptible trend of Pseudomonas aeruginosa isolated from all samples,72,6,6,6,
+amrsn2022,130,5.4,Table 5.4: Location-wise susceptible percentage of A. baumannii isolated from all samples ,40,12,28,4,
+amrsn2022,131,5.5,Table 5.5: Sample-wise susceptible percentage of A. baumannii,30,13,27,30,
+amrsn2022,131,5.6,Table 5.6: Yearly susceptible trend of A. baumannii isolated from all samples except faece,0,0,0,0,ValueError: no column anchors found for Table 5.6
+amrsn2022,132,5.7,Table 5.7. Location-wise susceptible percentage of Stenotrophomonas maltophilia isolated f,24,0,16,24,
+amrsn2022,133,5.8,Table 5.8: Sample-wise susceptible percentage of Stenotrophomonas maltophilia,6,6,6,6,
+amrsn2022,133,5.9,Table 5.9: Yearly susceptible trend of Stenotrophomonas maltophilia isolated from all samp,0,0,0,0,ValueError: no column anchors found for Table 5.9
+amrsn2022,134,5.10,Table 5.10: Location-wise susceptible percentage of Burkholderia cepacia isolated from all,24,0,18,24,
+amrsn2022,134,5.11,Table 5.11: Sample-wise susceptible percentage of Burkholderia cepacia,14,7,14,14,
+amrsn2022,135,5.12,Table 5.12: Yearly susceptible trend of Burkholderia cepacia isolated from all samples,0,0,0,0,ValueError: no column anchors found for Table 5.12
+amrsn2022,145,6.1,"Table 6.1: Percentage susceptibility of S. aureus, MSSA, MRSA and CoNS isolated from all s",44,0,0,22,
+amrsn2022,146,6.2,"Table 6.2: Location-wise susceptibility of S. aureus, MSSA, MRSA and CoNS from all samples",128,128,0,128,
+amrsn2022,151,6.4,Table 6.4: Year wise susceptibility trends of Staphylococcus aureus from all samples,66,0,0,0,
+amrsn2022,153,6.5,Table 6.5: Susceptibility percentages of staphylococci isolated from blood,44,0,0,22,
+amrsn2022,153,6.6,Table 6.6: Susceptible percentages of staphylococci isolated from Superficial Infections,44,0,0,22,
+amrsn2022,154,6.7,Table 6.7 Susceptibility percentages of staphylococci isolated from Deep Infections,44,0,1,22,
+amrsn2022,155,6.8,Table 6.8: Year wise susceptibility trends of MSSA from all samples,66,0,0,66,
+amrsn2022,156,6.9,Table 6.9: Year wise susceptibility trends of MRSA from all samples,66,0,0,0,
+amrsn2022,157,6.10,Table 6.10: Susceptibility percentages of CoNS isolated from all specimens,0,0,0,0,ValueError: no column anchors found for Table 6.10
+amrsn2022,158,6.11,Table 6.11: Year wise susceptibility trends of CoNS from all samples,54,0,0,54,
+amrsn2022,160,6.12,Table 6.12: Susceptibility pattern of enterococci from all samples except urine,10,10,10,10,
+amrsn2022,161,6.13,Table 6.13: Susceptibility pattern of enterococci from urine,8,8,0,1,
+amrsn2022,162,6.14,"Table 6.14: Susceptibility pattern of enterococci from all samples across OPD, Ward and IC",64,64,0,0,
+amrsn2022,163,6.15,Table 6.15: Year wise susceptibility trends of Enterococcus faecium from all samples,42,0,0,0,
+amrsn2022,166,6.17,Table 6.17: Year wise susceptibility trends of Enterococcus faecalis from all samples,48,0,0,0,
+amrsn2022,187,8.1,Table 8.1: Susceptible pattern of Aeromonas spp,0,0,0,0,ValueError: no column anchors found for Table 8.1
+amrsn2022,188,8.2,Table 8.2: Yearly susceptible trends of Aeromonas spp from faeces,0,0,0,0,ValueError: no column anchors found for Table 8.2
+amrsn2022,189,8.1,Table 8.1: Susceptible pattern of Shigella species,0,0,0,0,ValueError: no column anchors found for Table 8.1
+amrsn2022,189,8.2,Table 8.2: Yearly susceptible trends of Shigella flexneri,0,0,0,0,ValueError: no column anchors found for Table 8.2
+amrsn2022,190,8.4,Table 8.4: Yearly susceptible trends of Shigella sonnei,0,0,0,0,ValueError: no column anchors found for Table 8.4
+amrsn2022,191,8.5,Table 8.5: Susceptible pattern of DEC,0,0,0,0,ValueError: no column anchors found for Table 8.5
+amrsn2022,191,8.6,Table 8.6: Yearly susceptible trend of DEC,16,0,0,16,
+amrsn2022,192,8.7,Table 8.7: Susceptible pattern of Vibrio cholerae and Vibrio spp,0,0,0,0,ValueError: no column anchors found for Table 8.7
+amrsn2022,192,8.8,Table 8.8: Yearly susceptible trends of Vibrio cholerae,0,0,0,0,ValueError: no column anchors found for Table 8.8
+amrsn2022,213,10.28,"Table 10.28: % Susceptibility of Enterococcus species causing BSI, 2022",0,0,0,0,ValueError: no column anchors found for Table 10.28
+amrsn2022,213,10.29,"Table 10.29: % Susceptibility of Staphylococcus aureus causing BSIs, 2022",2,2,0,0,
+amrsn2022,217,10.39,Table 10.39: % Susceptibility of Gram-negative organisms causing UTIs in HAI Surveillance ,0,0,0,0,ValueError: no column anchors found for Table 10.39
+amrsn2023,60,2.7,Table 2.7: Susceptibility percentages of E. coli isolates from blood,36,0,0,0,
+amrsn2023,61,2.8,Table 2.8: % Susceptibility of Klebsiella pneumoniae isolates from blood,36,0,0,0,
+amrsn2023,62,2.9,Table 2.9: % Susceptibility of Acinetobacter baumannii isolates from blood,27,0,0,0,
+amrsn2023,63,2.10,Table 2.10: % Susceptibility of Salmonella Typhi isolates from blood,18,0,0,0,
+amrsn2023,64,2.11,Table 2.11: % Susceptibility of E. coli isolates from urine,42,0,3,0,
+amrsn2023,65,2.12,Table 2.12:% Susceptibility of Klebseilla pneumoniae isolates from urine,42,0,3,42,
+amrsn2023,66,2.13,Table 2.13: % Susceptibility of Pseudomonas aeruginosa isolates from urine,33,0,3,0,
+amrsn2023,67,2.14,Table 2.14: % Susceptibility of Enterococcus faecalis isolates from urine,27,0,0,0,
+amrsn2023,68,2.15,Table 2.15: % Susceptibility of Enterococcus faecium isolates from urine,27,0,0,0,
+amrsn2023,69,2.16,Table 2.16: % Susceptibility of E.coli isolates from pus/exudates,39,0,3,0,
+amrsn2023,70,2.17,Table 2.17: % Susceptibility of S. aureus isolates from pus/exudates,36,0,0,0,
+amrsn2023,71,2.18,Table 2.18 % Susceptibility of K. pneumoniae isolates from pus/exudates,36,0,1,0,
+amrsn2023,72,2.19,Table 2.19: % Susceptibility of A. baumannii isolates from pus/exudates,27,0,0,0,
+amrsn2023,73,2.20,Table 2.20: % Susceptibility of P. aeruginosa isolates from pus/exudates,33,0,0,0,
+amrsn2023,74,2.21,Table 2.21: % Susceptibility of Salmonella spp faecal isolates from faecal samples,8,0,0,8,
+amrsn2023,74,2.22,Table 2.22: % Susceptibility of Aeromonas spp. isolates from faecal samples,8,0,0,8,
+amrsn2023,75,2.23,Table 2.23: % Susceptibility of Shigella flexneri isolates from faecal specimen,12,0,0,12,
+amrsn2023,77,3.1,Table 3.1: Species-wise Susceptibility of Enterobacterales isolated from all specimens exc,0,0,0,0,ValueError: no column anchors found for Table 3.1
+amrsn2023,78,3.2,Table 3.2 Location-wise susceptible percentages of Escherichia coli isolated from all,44,4,0,4,
+amrsn2023,79,3.3,"Table 3.3: Comparison of Susceptibility of Klebsiella pneumoniae isolated from OPD,",44,4,0,44,
+amrsn2023,80,3.4,"Table 3.4: Comparison of Susceptibility of Enterobacter cloacae isolated from OPD, ward,",36,0,0,36,
+amrsn2023,80,3.5,"Table 3.5: Comparison of Susceptibility of Citrobacter koserii isolated from OPD, ward,",36,0,0,36,
+amrsn2023,81,3.6,Table 3.6: Yearly susceptibility trend of E. coli isolated from all samples (except faeces,70,0,11,0,
+amrsn2023,82,3.7,Table 3.7: Yearly susceptibility trend of Klebsiella pneumoniae isolated from all samples,70,0,8,0,
+amrsn2023,83,3.8,Table 3.8: Yearly susceptibility trend of Enterobacter species isolated from all samples,60,10,8,60,
+amrsn2023,84,3.9,Table 3.9: Yearly susceptibility trend of Citrobacter species isolated from all samples,70,0,15,70,
+amrsn2023,95,3.14,Table 3.14: Species-wise Susceptibility of Enterobacterales isolated from urine,0,0,0,0,ValueError: no column anchors found for Table 3.14
+amrsn2023,100,3.17,Table 3.17: Yearly susceptibility trend of E. coli isolated from urine,98,7,12,14,
+amrsn2023,101,3.18,Table 3.18: Yearly susceptibility trend of Klebsiella pneumoniae isolated from urine,84,0,5,7,
+amrsn2023,114,4.1,Table 4.1: Location-wise susceptible percentage of A. baumannii isolated from all,36,0,0,0,
+amrsn2023,114,4.2,Table 4.2: Sample-wise susceptible percentage of A. baumannii,27,9,27,27,
+amrsn2023,115,4.3,Table 4.3: Yearly susceptibility trend of A. baumannii isolated from all samples except,0,0,0,0,ValueError: no column anchors found for Table 4.3
+amrsn2023,117,4.4,Table 4.4: Location-wise susceptible percentage of Pseudomonas aeruginosa isolated,48,0,3,0,
+amrsn2023,117,4.5,Table 4.5: Sample-wise susceptible percentage of Pseudomonas aeruginosa,24,8,24,24,
+amrsn2023,118,4.6,Table 4.6: Yearly susceptibility trend of Pseudomonas aeruginosa isolated from all,77,0,7,0,
+amrsn2023,119,4.7,Table 4.7: Location-wise susceptible percentage of Stenotrophomonas maltophilia,24,0,3,24,
+amrsn2023,119,4.8,Table 4.8: Sample-wise susceptible percentage of Stenotrophomonas maltophilia,12,6,12,12,
+amrsn2023,120,4.9,Table 4.9: Yearly susceptibility trend of Stenotrophomonas maltophilia isolated from all,0,0,0,0,ValueError: no column anchors found for Table 4.9
+amrsn2023,121,4.10,Table 4.10: Location-wise susceptible percentage of Burkholderia cepacia isolated from,28,0,1,28,
+amrsn2023,121,4.11,Table 4.11: Sample-wise susceptible percentage of Burkholderia cepacia complex,7,7,7,7,
+amrsn2023,122,4.12,Table 4.12: Yearly susceptibility trend of Burkholderia cepacia isolated from all samples,0,0,0,0,ValueError: no column anchors found for Table 4.12
+amrsn2023,132,5.1,Table 5.1: Susceptibility pattern of Salmonella species from blood,11,11,0,11,
+amrsn2023,134,5.3,Table 5.3: Yearly susceptibility trends of S. Typhi from blood,0,0,0,0,ValueError: no column anchors found for Table 5.3
+amrsn2023,140,5.4,Table 5.4: Yearly susceptibility trends of S.Paratyphi A from blood,0,0,0,0,ValueError: no column anchors found for Table 5.4
+amrsn2023,154,6.1,Table 6.1: Susceptibility pattern of Aeromonas spp,0,0,0,0,ValueError: no column anchors found for Table 6.1
+amrsn2023,155,6.2,Table 6.2: Yearly susceptibility trends of Aeromonas spp from faeces,0,0,0,0,ValueError: no column anchors found for Table 6.2
+amrsn2023,156,6.3,Table 6.3: Susceptibility pattern of Shigella species,0,0,0,0,ValueError: no column anchors found for Table 6.3
+amrsn2023,156,6.4,Table 6.4: Yearly susceptibility trends of Shigella flexneri,0,0,0,0,ValueError: no column anchors found for Table 6.4
+amrsn2023,157,6.5,Table 6.5: Yearly susceptibility trends of Shigella sonnei,0,0,0,0,ValueError: no column anchors found for Table 6.5
+amrsn2023,158,6.6,Table 6.6: Susceptibility pattern of Vibrio cholerae and Vibrio spp,0,0,0,0,ValueError: no column anchors found for Table 6.6
+amrsn2023,159,6.7,Table 6.7: Yearly susceptibility trends of Vibrio cholerae,0,0,0,0,ValueError: no column anchors found for Table 6.7
+amrsn2023,160,6.8,Table 6.8: Susceptibility pattern of DEC,0,0,0,0,ValueError: no column anchors found for Table 6.8
+amrsn2023,161,6.9,Table 6.9: Yearly susceptibility trend of DEC,20,0,0,20,
+amrsn2023,164,7.1,"Table 7.1: Percentage susceptibility of S. aureus, MSSA, MRSA and CoNS isolated from all s",44,1,3,22,
+amrsn2023,165,7.2,"Table 7.2: Location-wise susceptibility of S. aureus, MSSA, MRSA and CoNS from all samples",192,192,0,192,
+amrsn2023,171,7.4,Table 7.4: Year wise susceptibility trends of Staphylococcus aureus from all samples,77,0,0,7,
+amrsn2023,172,7.5,Table 7.5: Susceptible percentages of staphylococci isolated from blood,44,1,0,22,
+amrsn2023,172,7.6,Table 7.6: Susceptible percentages of staphylococci isolated from Superficial Infections,44,0,4,22,
+amrsn2023,173,7.7,Table 7.7: Susceptible percentages of staphylococci isolated from Deep Infections,44,20,19,22,
+amrsn2023,174,7.8,Table 7.8: Year wise susceptibility trends of MSSA from all samples,77,0,0,77,
+amrsn2023,175,7.9,Table 7.9: Year wise susceptibility trends of MRSA from all samples,77,0,0,0,
+amrsn2023,176,7.10,Table 7.10: Susceptibility percentages of CoNS isolated from all specimens,0,0,0,0,ValueError: no column anchors found for Table 7.10
+amrsn2023,177,7.11,Table 7.11: Year wise susceptibility trends of CoNS from all samples,63,0,2,63,
+amrsn2023,178,7.12,Table 7.12: Susceptibility pattern of enterococci from all samples except urine,10,10,10,10,
+amrsn2023,179,7.13,Table 7.13: Susceptibility pattern of enterococci from urine,7,7,7,7,
+amrsn2023,180,7.14,"Table 7.14: Susceptibility pattern of enterococci from all samples across OPD, Ward and IC",64,64,0,0,
+amrsn2023,181,7.15,Table 7.15: Year wise susceptibility trends of Enterococcus faecium from all samples,49,0,0,0,
+amrsn2023,182,7.16,Table 7.16. In Enterococcus faecium the susceptibility rates to vancomycin ranged from,0,0,0,0,ValueError: no column anchors found for Table 7.16
+amrsn2023,183,7.17,Table 7.17: Year wise susceptibility trends of Enterococcus faecalis from all samples,0,0,0,0,ValueError: no column anchors found for Table 7.17
+amrsn2023,198,8.4,Table 8.4: Susceptibility pattern,0,0,0,0,ValueError: no column anchors found for Table 8.4
+amrsn2023,210,9.2,Table 9.2: Number of S. pneumoniae invasive isolates susceptible to penicillin and,0,0,0,0,StopIteration: 
+amrsn2023,226,10.27,Table 10.27: Antimicrobial susceptibility (AMS) pattern for Gram-negative organisms,0,0,0,0,ValueError: no column anchors found for Table 10.27
+amrsn2023,226,10.28,"Table 10.28: AMS pattern for Enterococcus species causing BSI, 2023",0,0,0,0,ValueError: no column anchors found for Table 10.28
+amrsn2023,227,10.29,"Table 10.29: AMS pattern for Staphylococcus aureus causing BSIs, 2023",9,0,1,0,
+amrsn2023,235,10.39,Table 10.39: AMS pattern for Gram-negative organisms causing UTIs in HAI surveillance,0,0,0,0,ValueError: no column anchors found for Table 10.39
+amrsn2023,235,10.40,"Table 10.40: AMS pattern for Enterococcus species causing UTI, 2023",0,0,0,0,ValueError: no column anchors found for Table 10.40
+amrsn2023,236,10.41,"Table 10.41: AMS pattern for Staphylococcus aureus causing UTI, 2023",9,2,0,1,
+amrsn2023,241,10.45,Table 10.45: AMS pattern for Gram-negative organisms isolated from VAP patients (2023),0,0,0,0,ValueError: no column anchors found for Table 10.45
+amrsn2024,56,2.1,Table 2.1: Species-wise susceptibility of Enterobacterales isolated from all specimens (ex,0,0,0,0,ValueError: no column anchors found for Table 2.1
+amrsn2024,57,2.2,"Table 2.2: Location-wise susceptibility percentages of Escherichia coli isolated from OPD,",44,4,0,4,
+amrsn2024,58,2.3,"Table 2.3: Comparison of susceptibility of Klebsiella pneumoniae isolated from OPD, ward,",28,0,1,28,
+amrsn2024,59,2.4,"Table 2.4: Comparison of susceptibility of Enterobacter cloacae isolated from OPD, ward,",36,1,0,36,
+amrsn2024,60,2.5,"Table 2.5: Comparison of susceptibility of Citrobacter koseri isolated from OPD, ward, and",40,4,0,40,
+amrsn2024,62,2.6,Table 2.6: Yearly susceptibility trend of E. coli isolated from all samples (except faeces,80,0,12,0,
+amrsn2024,64,2.7,Table 2.7: Yearly susceptibility trend of K. pneumoniae isolated from all samples (except ,80,0,9,0,
+amrsn2024,66,2.8,Table 2.8: Yearly susceptibility trend of Enterobacter species isolated from all samples (,80,0,11,80,
+amrsn2024,68,2.9,Table 2.9: Yearly susceptibility trend of Citrobacter species isolated from all samples (e,72,0,11,72,
+amrsn2024,79,2.14,Table 2.14: Species-wise susceptibility of Enterobacterales isolated from urine,0,0,0,0,ValueError: no column anchors found for Table 2.14
+amrsn2024,85,2.17,Table 2.17: Yearly susceptibility trend of E. coli isolated from urine,104,0,5,0,
+amrsn2024,87,2.18,Table 2.18: Yearly susceptibility trends of K. pneumoniae isolated from urine,96,0,5,0,
+amrsn2024,89,2.19,Table 2.19: Susceptibility pattern of carbapenem-resistant (CR) and susceptible (CS) E.,0,0,0,0,ValueError: no column anchors found for Table 2.19
+amrsn2024,93,2.21,Table 2.21: Percentage positivity of resistant genes in E. coli from each centre,0,0,0,0,ValueError: no column anchors found for Table 2.21
+amrsn2024,97,2.22,Table 2.22: Percentage positivity of resistant genes in K. pneumoniae from each centre,0,0,0,0,ValueError: no column anchors found for Table 2.22
+amrsn2024,102,3.1,Table 3.1: Location-wise susceptibility percentages of Pseudomonas aeruginosa isolated,52,4,0,4,
+amrsn2024,102,3.2,Table 3.2: Sample-wise susceptibility percentages of Pseudomonas aeruginosa,24,8,24,24,
+amrsn2024,103,3.3,Table 3.3: Yearly susceptibility trend of Pseudomonas aeruginosa isolated from all samples,88,0,6,0,
+amrsn2024,105,3.4,Table 3.4: Location-wise susceptibility percentages of A. baumannii isolated from all,36,0,2,0,
+amrsn2024,105,3.5,Table 3.5: Sample-wise susceptibility percentages of A. baumannii,27,9,27,27,
+amrsn2024,106,3.6,Table 3.6: Yearly susceptibility trend of A. baumannii isolated from all samples (except f,80,8,3,16,
+amrsn2024,108,3.7,Table 3.7: Location-wise susceptibility percentages of Stenotrophomonas maltophilia,24,0,10,24,
+amrsn2024,108,3.8,Table 3.8: Sample-wise susceptibility percentages of Stenotrophomonas maltophilia,12,6,12,12,
+amrsn2024,109,3.9,Table 3.9: Yearly susceptibility trend of Stenotrophomonas maltophilia isolated from all,0,0,0,0,ValueError: no column anchors found for Table 3.9
+amrsn2024,110,3.10,Table 3.10: Location-wise susceptibility percentages of Burkholderia cepacia isolated from,28,0,8,28,
+amrsn2024,111,3.11,Table 3.11: Sample-wise susceptibility percentages of Burkholderia cepacia complex,7,7,7,7,
+amrsn2024,111,3.12,Table 3.12: Yearly susceptibility trend of Burkholderia cepacia isolated from all samples,0,0,0,0,ValueError: no column anchors found for Table 3.12
+amrsn2024,118,4.1,Table 4.1: Susceptibility pattern of Salmonella species from blood,10,10,0,10,
+amrsn2024,120,4.3,Table 4.3: Yearly susceptibility trends of S. Typhi from blood,0,0,0,0,ValueError: no column anchors found for Table 4.3
+amrsn2024,127,4.4,Table 4.4: Yearly susceptibility trends of S. Paratyphi A from blood,0,0,0,0,ValueError: no column anchors found for Table 4.4
+amrsn2024,131,5.1,Table 5.1: Susceptibility pattern of Aeromonas spp.,0,0,0,0,ValueError: no column anchors found for Table 5.1
+amrsn2024,132,5.2,Table 5.2: Yearly susceptibility trends of Aeromonas spp. from faeces,0,0,0,0,ValueError: no column anchors found for Table 5.2
+amrsn2024,133,5.3,Table 5.3: Susceptibility pattern of Shigella species,0,0,0,0,ValueError: no column anchors found for Table 5.3
+amrsn2024,134,5.4,Table 5.4: Yearly susceptibility trends of Shigella sonnei,0,0,0,0,ValueError: no column anchors found for Table 5.4
+amrsn2024,135,5.5,Table 5.5: Yearly susceptibility trends of Shigella flexneri,0,0,0,0,ValueError: no column anchors found for Table 5.5
+amrsn2024,136,5.6,Table 5.6: Susceptibility pattern of Vibrio cholerae,0,0,0,0,ValueError: no column anchors found for Table 5.6
+amrsn2024,136,5.7,Table 5.7: Yearly susceptibility trends of Vibrio cholerae,0,0,0,0,ValueError: no column anchors found for Table 5.7
+amrsn2024,137,5.8,Table 5.8: Susceptibility pattern of DEC,0,0,0,0,ValueError: no column anchors found for Table 5.8
+amrsn2024,138,5.9,Table 5.9: Yearly susceptibility trend of DEC,24,0,0,24,
+amrsn2024,141,6.1,"Table 6.1: Percentage susceptibility of S. aureus, MSSA, MRSA and CoNS isolated from all",20,1,0,10,
+amrsn2024,143,6.2,"Table 6.2: Location-wise susceptibility of S. aureus, MSSA, MRSA and CoNS from all samples",144,144,0,144,
+amrsn2024,148,6.4,Table 6.4: Year-wise susceptibility trends of S. aureus from all samples,88,0,0,0,
+amrsn2024,149,6.5,Table 6.5: Susceptibility percentages of staphylococci isolated from blood,44,14,23,22,
+amrsn2024,150,6.6,Table 6.6: Susceptibility percentages of staphylococci isolated from Superficial Infection,44,1,0,22,
+amrsn2024,151,6.7,Table 6.7: Susceptibility percentages of staphylococci isolated from Deep Infections,44,1,1,22,
+amrsn2024,152,6.8,Table 6.8: Year-wise susceptibility trends of MSSA from all samples,72,17,0,72,
+amrsn2024,153,6.9,Table 6.9: Year-wise susceptibility trends of MRSA from all samples,10,10,9,10,
+amrsn2024,155,6.10,Table 6.10: Susceptibility percentages of CoNS isolated from all specimens,0,0,0,0,ValueError: no column anchors found for Table 6.10
+amrsn2024,156,6.11,Table 6.11: Year-wise susceptibility trends of CoNS from all samples,0,0,0,0,ValueError: no column anchors found for Table 6.11
+amrsn2024,157,6.12,Table 6.12: Susceptibility patterns of enterococci from all samples (except urine),10,10,10,10,
+amrsn2024,158,6.13,Table 6.13: Susceptibility patterns of enterococci from urine,6,6,0,0,
+amrsn2024,159,6.14,"Table 6.14: Susceptibility pattern of Enterococci from all samples across OPD, Ward and IC",64,64,0,0,
+amrsn2024,160,6.15,Table 6.15: Year-wise susceptibility trends of Enterococcus faecalis from all samples,64,0,0,0,
+amrsn2024,162,6.17,Table 6.17: Year-wise susceptibility trends of Enterococcus faecium from all samples,56,1,1,0,
+amrsn2024,176,8.3,Table 8.3: Number of S. pneumoniae invasive isolates susceptible to penicillin and,0,0,0,0,ValueError: no column anchors found for Table 8.3
+amrsn2024,190,9.27,Table 9.27: Antimicrobial susceptibility (AMS) pattern for Gram-negative organisms,0,0,0,0,ValueError: no column anchors found for Table 9.27
+amrsn2024,191,9.28,Table 9.28: AMS pattern for Enterococcus species causing BSI (2024),0,0,0,0,ValueError: no column anchors found for Table 9.28
+amrsn2024,191,9.29,Table 9.29: AMS pattern for Staphylococcus aureus causing BSIs (2024),9,0,0,0,
+amrsn2024,199,9.39,Table 9.39: AMS pattern for Gram-negative organisms causing UTIs (2024),0,0,0,0,ValueError: no column anchors found for Table 9.39
+amrsn2024,200,9.40,Table 9.40: AMS pattern for Enterococcus species causing UTI (2024),0,0,0,0,ValueError: no column anchors found for Table 9.40
+amrsn2024,200,9.41,Table 9.41: AMS pattern for Staphylococcus aureus causing UTI (2024),9,2,1,1,
+amrsn2024,204,9.44,Table 9.44: AMS pattern for Gram-negative organisms isolated from VAP patients (2024),0,0,0,0,ValueError: no column anchors found for Table 9.44

@@ -89,6 +89,13 @@ def _subheader_groups(head_words: list, head_lines: list):
     return groups
 
 
+def amrsn_order(raw: str) -> str:
+    """AMRSN cells whose percent line sits above the count line in the text layer read "(55) 367/698": put the
+    bracketed percent after the counts, as printed on the page."""
+    m = re.match(r"^\s*(\([^)]*\))\s+(.+/.+)$", raw)
+    return f"{m.group(2).strip()} {m.group(1)}" if m else raw
+
+
 def extract_table(pdf: Path, pdf_page: int, table_no: str, network: str, source_id: str | None = None,
                   anchors: list[str] | None = None) -> pd.DataFrame:
     import fitz
@@ -114,6 +121,7 @@ def extract_table(pdf: Path, pdf_page: int, table_no: str, network: str, source_
             w = (p[0], p[1], w[2], w[3], p[4] + w[4])
         merged.append(w)
     groups = _subheader_groups(merged, lines[:first_data]) if network == "narsnet" and not anchors else None
+    from_subheader = bool(groups)
     anchor_words = [w for w in merged if pattern.match(w[4])]
     if groups:
         anchor_words = [(lo, 0, hi, 0, lab) for lo, hi, lab in groups]
@@ -123,7 +131,7 @@ def extract_table(pdf: Path, pdf_page: int, table_no: str, network: str, source_
     # ICU" also contains anchor words); most distinct anchors first ("Year-2017 ... Year-2023" beats seven
     # "Total" words beneath them), then most anchors, then the lower line
     if not groups:
-        anchor_lines = _lines(anchor_words)
+        anchor_lines = _lines(anchor_words, tol=8.0)  # a two-line label ("Pus Aspirate" / "(N=6434)") sits higher
         anchor_words = max(anchor_lines,
                            key=lambda ln: (len({w[4].lower() for w in ln}), len(ln), min(w[1] for w in ln)))
     # centre each column on its whole header group ("Blood (N=5,278)", "Pus Aspirate (N=11,340)"): the anchor word
@@ -132,14 +140,21 @@ def extract_table(pdf: Path, pdf_page: int, table_no: str, network: str, source_
         centres = [((lo + hi) / 2, lab) for lo, hi, lab in groups]
     else:
         yc_a = sum((w[1] + w[3]) / 2 for w in anchor_words) / len(anchor_words)
-        line_words = sorted([w for w in head_words if abs((w[1] + w[3]) / 2 - yc_a) <= 3], key=lambda w: w[0])
+        line_words = sorted([w for w in head_words if abs((w[1] + w[3]) / 2 - yc_a) <= 8], key=lambda w: w[0])
         starts = sorted(w[0] for w in anchor_words)
-        centres = []
+        centres, edges = [], []
         for w in sorted(anchor_words, key=lambda w: w[0]):
             nxt = min([s for s in starts if s > w[0]], default=float("inf"))
             right = max([v[2] for v in line_words if w[0] <= v[0] < nxt] + [w[2]])
             centres.append(((w[0] + right) / 2, w[4]))
-    labels = [c[1] if groups else LABEL_MAP.get(c[1].lower(), c[1]) for c in centres]
+            edges.append((w[0], right))
+        if len(edges) > 1:
+            # column borders lie midway between neighbouring header labels (labels are centred over their columns)
+            cuts = [(edges[i][1] + edges[i + 1][0]) / 2 for i in range(len(edges) - 1)]
+            half_first = cuts[0] - centres[0][0]
+            bounds = [centres[0][0] - half_first] + cuts + [cuts[-1] + 2 * (centres[-1][0] - cuts[-1])]
+            groups = [(bounds[i], bounds[i + 1], centres[i][1]) for i in range(len(centres))]
+    labels = [c[1] if from_subheader else LABEL_MAP.get(c[1].lower(), c[1]) for c in centres]
     xs = [c[0] for c in centres]
     half = (xs[1] - xs[0]) / 2 if len(xs) > 1 else 80.0
     left_edge = xs[0] - half
@@ -188,6 +203,8 @@ def extract_table(pdf: Path, pdf_page: int, table_no: str, network: str, source_
         for lab in labels:
             ws = sorted(cells[lab], key=lambda w: (round((w[1] + w[3]) / 2), w[0]))
             raw = " ".join(w[4] for w in ws)
+            if network == "amrsn":
+                raw = amrsn_order(raw)
             p = parse(raw)
             if label_has_values(r["label"]):
                 p["flag"] = "; ".join(x for x in (p["flag"], "extraction: row label holds value tokens") if x)

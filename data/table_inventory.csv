@@ -33,18 +33,18 @@ narsnet2018,narsnet,2018,8,figure,F4a,"Figure 4a. Resistance profile of Staph. a
 narsnet2018,narsnet,2018,8,figure,F4b,Figure 4b. Resistance profile of Staph. aureus from pus aspirates and other sterile body fluids,Staph. aureus,pus aspirates and other sterile body fluids,specimen,False
 narsnet2018,narsnet,2018,9,figure,F5a,"Figure 5a. Resistance profile of Enterococcus spp. from blood, pus aspirates, other sterile body",Enterococcus spp.,"blood, pus aspirates, other sterile body",specimen,False
 narsnet2018,narsnet,2018,9,figure,F5b,Figure 5b: Resistance profile of Enterococcus species from urine specimens obtained from,Enterococcus species,urine specimens obtained from,specimen,False
-narsnet2018,narsnet,2018,10,table,6,Table 6: Resistance (%) in E. coli observed in year 2018,E. coli observed in year 2018,,single,False
-narsnet2018,narsnet,2018,11,table,7,Table 7: Resistance (%) in Klebsiella species observed in year 2018,Klebsiella species observed in year 2018,,single,False
-narsnet2018,narsnet,2018,11,figure,F6,Figure 6. Resistance profile of Escherichia coli and Klebsiella species obtained from blood,Escherichia coli and Klebsiella species obtained,blood,specimen,False
+narsnet2018,narsnet,2018,10,table,6,Table 6: Resistance (%) in E. coli observed in year 2018,E. coli observed in year 2018,,single,True
+narsnet2018,narsnet,2018,11,table,7,Table 7: Resistance (%) in Klebsiella species observed in year 2018,Klebsiella species observed in year 2018,,single,True
+narsnet2018,narsnet,2018,11,figure,F6,Figure 6. Resistance profile of Escherichia coli and Klebsiella species obtained from blood,Escherichia coli and Klebsiella species obtained,blood,specimen,True
 narsnet2018,narsnet,2018,12,figure,F7,Figure 7. Resistance profile of E. coli and Klebsiella species obtained from urine specimens,E. coli and Klebsiella species obtained,urine specimens,specimen,False
 narsnet2018,narsnet,2018,12,figure,F8a,Figure 8a. Resistance (%) in E. coli in different location types,E. coli,,single,False
 narsnet2018,narsnet,2018,13,figure,F8b,Figure 8b. Resistance (%) in Klebsiella species in different location types,Klebsiella species,,single,False
 narsnet2018,narsnet,2018,13,figure,F9,Figure 9. Resistance profile of Escherichia coli in blood specimens obtained from different location,Escherichia coli,blood specimens obtained from different location,specimen,False
 narsnet2018,narsnet,2018,14,figure,F10,Figure 10. Resistance profile of Klebsiella spp. from blood specimens obtained from different,Klebsiella spp.,blood specimens obtained from different,specimen,False
-narsnet2018,narsnet,2018,15,table,8,Table 8: Resistance (%) in Pseudomonas species,Pseudomonas species,,single,False
-narsnet2018,narsnet,2018,15,figure,F11,Figure 11. Resistance profile of Pseudomonas species obtained from different location types,Pseudomonas species obtained,,specimen,False
-narsnet2018,narsnet,2018,16,table,9,Table 9: Resistance (%) in Acinetobacter species observed in year 2018,Acinetobacter species observed in year 2018,,single,False
-narsnet2018,narsnet,2018,16,figure,F12,Figure 12. Resistance profile of Acinetobacter species obtained from different location types,Acinetobacter species obtained,,specimen,False
+narsnet2018,narsnet,2018,15,table,8,Table 8: Resistance (%) in Pseudomonas species,Pseudomonas species,,single,True
+narsnet2018,narsnet,2018,15,figure,F11,Figure 11. Resistance profile of Pseudomonas species obtained from different location types,Pseudomonas species obtained,,specimen,True
+narsnet2018,narsnet,2018,16,table,9,Table 9: Resistance (%) in Acinetobacter species observed in year 2018,Acinetobacter species observed in year 2018,,single,True
+narsnet2018,narsnet,2018,16,figure,F12,Figure 12. Resistance profile of Acinetobacter species obtained from different location types,Acinetobacter species obtained,,specimen,True
 narsnet2018,narsnet,2018,17,table,10,Table 10: Resistance (%) in Salmonella enterica serotypes Typhi and Paratyphi isolated from,Salmonella enterica serotypes Typhi and Paratyphi,,single,True
 narsnet2019,narsnet,2019,13,figure,F1,Fig. 1 National AMR Surveillance Network Laboratories that have reported AMR,,,single,False
 narsnet2019,narsnet,2019,15,table,1,Table 1 Pathogens and specimens included under surveillance,,,single,False
