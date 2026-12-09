@@ -29,3 +29,16 @@ Date: 9 Dec 2026.
 - Method as reported by the author (9 Dec 2026): each extracted value was compared with the selectable text of
   the specified table on the referenced PDF page.
 - Result: 300 of 300 matched (100%; Wilson 95% CI 98.7% to 100%). No corrections and no notes.
+
+## Design crosswalk (G1) and site lists (G4)
+
+- One Claude Opus reader per network extracted the 21 crosswalk dimensions per report with verbatim quotes and pages
+  (`docs/CROSSWALK_EXTRACTION.md`; `data/crosswalk_narsnet.csv` 231 rows, `data/crosswalk_amrsn.csv` 147 rows) and
+  every named site (`data/sites_narsnet.csv` 369 rows, `data/sites_amrsn.csv` 177 rows). All 827 quotes were verified
+  verbatim on the cited page by `hnet.quotes.verify_quote` (after fixing the verifier's handling of line-end dashes).
+  State names not printed in the report were removed (the AMRSN reader had added them from general knowledge).
+- Site overlap: fuzzy matching found no candidates (AMRSN names institutions mostly by acronym), so every pair of
+  sites in the cities both networks cover (Bhopal, Chandigarh, Chennai, Hyderabad, Kolkata, Mumbai, New Delhi,
+  Puducherry, Pune, Srinagar) was compared by hand: no institution appears in both networks
+  (`data/site_matches_checked.csv` empty by decision; `outputs/site_overlap.csv`). NARS-Net 2020's site list is printed
+  only as an image (recorded "site list not published" in the text layer).

@@ -13,7 +13,7 @@ TEXT = REPO_ROOT / "data_local" / "text"
 def _norm(s: str) -> str:
     s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
     s = s.replace("–", "-").replace("—", "-").replace(" ", " ")
-    s = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", s)
+    s = re.sub(r"([A-Za-z])-[ \t]*\n\s*([a-z])", r"\1\2", s)  # only a word hyphenated across a line end
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
@@ -26,9 +26,16 @@ def verify_quote(quote: str, source_id: str, page: int, root: Path = TEXT) -> st
     q = _norm(quote)
     if not q:
         return "not found"
-    if q in _norm(_page(root, source_id, page)):
+    # a quote may keep a line-end hyphen ("semi- annual") where the page text joins it ("semiannual")
+    variants = {q, re.sub(r"([a-z])- ([a-z])", r"\1\2", q)}
+
+    def found(text: str) -> bool:
+        t = _norm(text)
+        return any(v in t for v in variants)
+
+    if found(_page(root, source_id, page)):
         return "ok"
     for p in (int(page) - 1, int(page) + 1):
-        if p > 0 and q in _norm(_page(root, source_id, p)):
+        if p > 0 and found(_page(root, source_id, p)):
             return f"on adjacent page {p}"
     return "not found"
